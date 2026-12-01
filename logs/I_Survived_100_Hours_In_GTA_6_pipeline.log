@@ -1,0 +1,1538 @@
+2026-12-01 22:45:05,573 | INFO | Dynamic frame interval selected: 61s (video duration: 1820.8s)
+2026-12-01 22:45:05,575 | INFO | ============================================================
+2026-12-01 22:45:05,575 | INFO | STARTING: Audio transcription
+2026-12-01 22:45:05,576 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\audio_processor.py D:\AI Journey\LocalVideoAI\input\I_Survived_100_Hours_In_GTA_6.mp4
+2026-12-01 22:51:56,000 | INFO | 
+===== AUDIO EXTRACTION =====
+Audio extracted: D:\AI Journey\LocalVideoAI\output\audio\I_Survived_100_Hours_In_GTA_6.wav
+
+===== SPEECH TRANSCRIPTION =====
+Loading Whisper Small INT8 model...
+Whisper model loaded.
+Starting transcription...
+[0.00s - 6.54s] Finally, after 13 years, we will be surviving 100 hours in GTA VI.
+[7.32s - 9.38s] Wow, this game looks so amazing.
+[9.78s - 14.98s] We have 100 hours in front of us, and my goal for this video is to find the most expensive car I can and buy.
+[15.30s - 18.80s] But right now I have $0, so we need to make some money and get started.
+[19.34s - 23.94s] This somehow looks better than I imagined. I mean, look how real all these NPCs look. This is crazy.
+[24.94s - 27.00s] Whoa. Boys, come check this out.
+[27.68s - 28.60s] This looks crazy.
+[28.60s - 30.30s] This map is huge.
+[31.04s - 34.46s] We even found a place to get burgers, but we ran into our first big problem.
+[35.40s - 37.34s] Oh, we literally have $0, boys.
+[37.60s - 39.34s] This is like genuinely like real life.
+[39.66s - 41.16s] We gotta go get some money first.
+[41.38s - 42.36s] We have to go get money.
+[42.50s - 43.20s] How are we making money?
+[43.48s - 44.22s] We can just rob someone.
+[44.76s - 46.04s] I just need money.
+[46.56s - 47.30s] Oh, this guy's reading?
+[47.48s - 48.38s] Yeah, he surely has money.
+[48.70s - 49.68s] We'll suspect this thing.
+[52.87s - 53.45s] Whatever you say.
+[53.77s - 54.29s] Yeah, there you go.
+[56.63s - 57.07s] $20.
+[57.51s - 58.79s] That's a good payday.
+[58.79s - 60.79s] All right, boys, we're so poor.
+[60.99s - 63.99s] We had to mug people to get a burger, which was a lot.
+[64.31s - 65.17s] Jimmy, you need to get rich.
+[65.45s - 66.13s] How do we make money?
+[66.45s - 67.99s] I think you should strategically rob.
+[68.33s - 69.39s] I mean, what do we rob?
+[70.13s - 71.57s] Start small, maybe a gas station.
+[71.87s - 72.79s] All right, I'm done.
+[73.11s - 74.35s] All right, motorcycle scene.
+[78.04s - 79.58s] The graphics are crazy.
+[79.86s - 82.66s] I will say driving in GTA 6 is so much better than 5.
+[82.82s - 85.12s] I don't know how to explain it, but it just feels smoother.
+[85.32s - 88.18s] I'm so grateful that Rockstar let us play this game early.
+[88.18s - 91.74s] I mean, we've been playing GTA on this channel for over half a decade,
+[91.74s - 92.88s] and this is so cool.
+[92.96s - 93.46s] Oh my gosh.
+[93.58s - 95.60s] I can't believe we're playing GTA 6 before no one got a girlfriend.
+[96.52s - 96.90s] Whoa.
+[97.50s - 99.10s] You don't have a girlfriend either.
+[99.44s - 100.38s] Yeah, I don't have a girlfriend either,
+[100.42s - 102.46s] and I think after this game, I'm definitely not going to have a girlfriend.
+[102.76s - 103.92s] There was a time to get a girlfriend.
+[104.18s - 104.90s] It is not now.
+[105.40s - 109.32s] It was hour five and time for our first ever heist in GTA 6.
+[109.60s - 111.78s] All right, we're just going in to get a feastables.
+[112.02s - 112.14s] Yeah.
+[112.14s - 112.90s] Nothing crazy.
+[113.42s - 113.96s] Just have a look.
+[114.16s - 115.20s] Just want a feastables.
+[116.12s - 116.46s] Sir?
+[118.70s - 119.98s] I'm sorry, but give me the money.
+[120.42s - 121.06s] Don't be a hero.
+[121.50s - 122.14s] Don't be a hero?
+[122.18s - 123.76s] Oh no, he's leaning down for it.
+[126.95s - 127.63s] Oh god.
+[127.93s - 128.81s] He's having a heart attack.
+[128.99s - 129.15s] Is he?
+[129.33s - 129.67s] Is he okay?
+[129.93s - 131.43s] Is he really having a panic attack right now?
+[131.69s - 134.75s] I mean, would you feel calm if a gun was being pointed at you?
+[134.77s - 135.07s] Not at all.
+[135.09s - 135.85s] I'd probably freak out.
+[136.91s - 137.25s] Oh.
+[137.37s - 137.95s] Oh, that's towel.
+[138.07s - 138.91s] Yeah, open it.
+[139.03s - 139.81s] Just take everything.
+[140.35s - 140.49s] Take everything.
+[141.87s - 142.63s] Oh, we got money.
+[142.83s - 143.13s] You grab it.
+[144.83s - 146.01s] Oh, that's a lot of us.
+[146.47s - 147.53s] All right, time for the clean get away.
+[147.53s - 148.31s] All right.
+[148.41s - 148.91s] Got a motorcycle?
+[149.65s - 150.23s] And we're out.
+[150.47s - 153.59s] Bro, why were we robbing people, robbing gas stations where it's at?
+[153.97s - 156.05s] We got away from the cops without too much trouble.
+[156.29s - 157.91s] And that one heist made us $800.
+[158.47s - 162.07s] You see, every hour in GTA 6 is six minutes in real life.
+[162.39s - 164.75s] And over the next few hours, we rob more places.
+[164.99s - 165.93s] He's robbing him with a banana.
+[166.17s - 166.97s] Yeah, he's robbing him.
+[167.03s - 169.47s] Wait, wait, I'm going to wait until he robs them and then take the money.
+[169.85s - 171.81s] And got ourselves close to $5,000.
+[173.29s - 177.43s] And then, honestly, me and the boys just wanted to explore GTA 6.
+[177.43s - 180.37s] Part of me just wants to drive around and not even film a video.
+[180.57s - 181.23s] Drive into the vegetation.
+[181.47s - 182.11s] See what happens?
+[182.37s - 183.17s] It's like a cornfield.
+[183.85s - 184.53s] No nuts.
+[184.95s - 187.88s] Oh, this is sick.
+[188.44s - 189.30s] This is so pretty.
+[190.46s - 192.26s] Dude, you're actually affecting the plants.
+[192.66s - 194.06s] Now they're going to think there's aliens here.
+[194.82s - 195.62s] How do I see my inventory?
+[197.18s - 198.32s] Jimmy, take a selfie real quick.
+[198.88s - 199.44s] No way.
+[199.68s - 200.40s] R3 for selfie.
+[200.54s - 201.10s] R3 for selfie.
+[201.64s - 203.02s] No, I can take a selfie.
+[203.18s - 204.06s] Host Rob, selfie.
+[205.20s - 206.88s] Yo, you can take selfies.
+[207.34s - 208.20s] Yo, that's awesome.
+[208.20s - 209.56s] Oh, you can see the entire city.
+[209.90s - 211.64s] Honestly, in real life, I would stop and take a picture.
+[211.86s - 213.04s] That's a screensaver right there, dude.
+[213.58s - 214.42s] Wait, let's look at our photos.
+[215.60s - 217.50s] Yo, you can see our selfie from earlier.
+[218.20s - 220.32s] That's going to be one of the first GTA selfies.
+[221.32s - 227.12s] After exploring for a bit, we got back to business because I wanted to get something cool at the end of my first 100 hours.
+[227.64s - 232.28s] If we're actually going to be able to afford the most expensive part of the game, we've got to get serious about making money.
+[232.74s - 233.82s] Yeah, we can't get caught by the cops.
+[234.34s - 235.98s] All right, we've got to find our next job.
+[235.98s - 237.64s] All right, Darius, get your butt in here.
+[238.32s - 238.94s] Oh, security.
+[239.38s - 241.06s] Okay, four and a half thousand, 12 grand.
+[241.28s - 241.78s] That's not a joke.
+[242.10s - 243.26s] Wow, that's pretty good.
+[243.60s - 244.00s] All right.
+[244.36s - 244.94s] Let's get it.
+[245.46s - 246.36s] And you have a fast car?
+[246.78s - 247.36s] Okay, here.
+[247.50s - 248.36s] I'm going to park the car here.
+[248.62s - 251.44s] But the problem is, the second we rob this store, they're going to be honest.
+[251.72s - 252.16s] Yeah, that's true.
+[252.46s - 252.72s] That's true.
+[253.02s - 253.62s] Is it smart?
+[254.00s - 254.98s] No, but we're already here.
+[255.12s - 257.10s] Okay, you're a normal guy, just walking in a palm shop.
+[257.72s - 258.46s] She's so nice.
+[258.62s - 259.64s] I don't think she wants any problems.
+[259.96s - 261.10s] Yeah, she has a family.
+[261.24s - 261.98s] Oh my God, Jimmy!
+[262.20s - 263.12s] She has a family!
+[264.16s - 264.48s] Yep.
+[264.48s - 266.68s] Well, security was a big waste of time.
+[266.92s - 267.72s] Let him give you the money.
+[267.84s - 268.32s] Let him give you the money.
+[276.71s - 277.03s] Nice.
+[277.99s - 278.79s] Oh, all right.
+[279.17s - 279.73s] Okay, yep.
+[279.99s - 280.55s] There's definitely more.
+[280.63s - 281.47s] There's more in the back.
+[282.25s - 283.41s] Where is it in the back?
+[283.83s - 284.67s] Jimmy, we spent too much time.
+[284.87s - 285.35s] Oh, there it is.
+[285.45s - 285.65s] There it is.
+[285.75s - 286.07s] Break it open.
+[287.21s - 287.89s] Dang, that was quick.
+[288.85s - 289.39s] Is that on?
+[289.65s - 290.25s] We have jewelry.
+[290.75s - 291.27s] We have money.
+[293.05s - 293.75s] Oh, there you go.
+[293.75s - 294.67s] All right, whoa.
+[295.27s - 296.07s] Oh my God, they're here.
+[296.13s - 296.93s] They're here, Jimmy, they're here.
+[297.03s - 297.39s] They're here.
+[297.53s - 299.63s] Oh my gosh, you're going to have to get out of here fast.
+[299.81s - 299.99s] Oh!
+[300.79s - 301.37s] You're going to have to go.
+[301.73s - 302.05s] Oh!
+[302.71s - 302.99s] Oh!
+[303.99s - 304.83s] Oh no, Jimmy!
+[305.55s - 306.21s] Oh my God!
+[306.41s - 306.71s] You're on the right.
+[306.83s - 307.05s] You're on the right.
+[311.38s - 312.88s] Dude, you're going to have to pick this lock fast.
+[313.36s - 314.06s] Oh, whoa!
+[314.32s - 314.98s] Pick what lock?
+[315.66s - 316.46s] All right, we got...
+[316.46s - 316.58s] Oh!
+[317.30s - 317.86s] Get out of there.
+[317.90s - 318.72s] No way.
+[318.86s - 320.12s] Oh my God, this game is insane!
+[321.42s - 321.74s] Oh!
+[322.80s - 323.30s] We're going.
+[323.44s - 324.06s] Oh my God.
+[324.18s - 325.32s] All right, we outed.
+[325.32s - 327.62s] We got the money and we got...
+[327.62s - 327.88s] Oh!
+[328.10s - 328.96s] And Juke!
+[329.38s - 329.82s] Oh!
+[330.98s - 331.16s] Oh!
+[331.58s - 332.36s] Three stars.
+[332.82s - 334.56s] Three stars is crazy right now.
+[334.78s - 336.54s] Especially hold Archie.
+[336.62s - 337.28s] Archie, yes.
+[339.40s - 340.44s] Boy, why would you do that?
+[340.58s - 340.78s] Oh!
+[341.00s - 341.40s] Yes!
+[344.94s - 348.27s] I think this is going to be good.
+[348.49s - 350.23s] You get to the boat, get to the boat and steer the boat.
+[350.35s - 350.75s] You can drive away.
+[351.37s - 352.19s] There's a boat right here.
+[352.45s - 352.73s] Oh my God.
+[352.99s - 353.43s] They're there.
+[353.59s - 353.83s] They're fishing.
+[354.77s - 355.95s] Oh my God.
+[359.21s - 360.15s] Yeah, get out of there.
+[360.85s - 361.55s] Oh my God.
+[361.63s - 362.57s] They got the helicopter out.
+[362.69s - 363.19s] This is bad.
+[364.13s - 365.37s] Bro, this boat doesn't turn.
+[365.51s - 366.97s] I'm afraid to say you are surrounded.
+[367.77s - 368.49s] This is bad.
+[369.25s - 370.69s] What do you do to get away from the helicopters?
+[370.95s - 372.19s] I think we need to get back on the roads.
+[372.45s - 373.33s] Yeah, you can go...
+[373.33s - 374.41s] There's a road straight to your right.
+[374.87s - 376.35s] They just go through the road and get in the car.
+[377.19s - 377.75s] Oh gosh.
+[378.11s - 378.55s] Please be careful.
+[378.69s - 379.13s] Please be careful.
+[379.53s - 380.35s] Oh, dude, they're everywhere.
+[380.37s - 380.75s] We're dead.
+[381.07s - 381.41s] We're dead.
+[382.01s - 382.57s] Don't say that.
+[382.65s - 383.03s] Don't say that.
+[383.09s - 383.63s] Don't give up.
+[385.53s - 387.09s] Oh my God, I'm so invested right now.
+[387.15s - 387.63s] It's like a movie.
+[387.63s - 388.79s] Get in the Cadillac.
+[392.48s - 393.30s] Oh my God.
+[393.84s - 394.62s] They're about to shoot.
+[394.78s - 395.68s] Jamie, they're about to shoot.
+[395.82s - 397.86s] I hope you won one of the worst cars to get, but oh well.
+[399.04s - 400.12s] That didn't help our stars.
+[400.50s - 401.24s] No, not at all.
+[401.56s - 402.86s] I think the cops are still chasing us.
+[402.88s - 403.84s] They're still chasing me, yeah.
+[403.96s - 405.04s] Whatever you do, don't get caught.
+[405.24s - 406.66s] That's $1,000 that we just stole.
+[406.96s - 407.64s] This is stressful.
+[408.56s - 409.34s] This is very stressful.
+[409.72s - 412.78s] Honestly, you might have really hit a good spot, to be honest, though.
+[413.14s - 414.22s] Our stars are trying to go...
+[414.22s - 414.86s] Our blinking now.
+[415.56s - 416.14s] Good, good, good.
+[418.38s - 419.06s] We did it, boys.
+[419.34s - 420.06s] We did, we did.
+[420.64s - 421.68s] Oh my God.
+[422.14s - 422.48s] Okay.
+[423.28s - 430.40s] Now, if every robbery is this hard, this is going to be a very long and painful journey to buying this nice car.
+[430.66s - 432.02s] All right, thoughts on the game so far, guys?
+[432.36s - 435.58s] I've been waiting for this game for 13 years, and this is everything I could have asked for.
+[436.02s - 437.24s] Yo, this is so pretty.
+[437.84s - 439.68s] Like, this looks so real.
+[439.88s - 440.42s] Look at the clouds.
+[440.58s - 441.34s] There's a storm brewing.
+[441.94s - 442.38s] In GCA.
+[442.92s - 443.34s] Yeah, bro.
+[443.50s - 446.96s] I mean, how dynamic the weather gets and how big the map is.
+[447.12s - 448.60s] This is the life I've always wanted to live.
+[448.60s - 450.32s] And you need to live it in a video game.
+[451.00s - 456.08s] One thing I want to say is, Jason and Lucia, they did such a good job, like, giving them a story.
+[456.58s - 458.86s] They're not just robbing and doing crime for fun.
+[458.96s - 460.26s] Like, they have an actual reason.
+[460.42s - 461.18s] That's all I'm going to say.
+[461.48s - 464.20s] I don't want to spoil anything, but it's pretty crazy.
+[464.84s - 465.08s] Okay.
+[465.70s - 467.88s] What do we need to be better at our next heist?
+[468.30s - 468.96s] A nice fit.
+[469.30s - 470.78s] I'm thinking more about our weapon.
+[471.20s - 471.48s] That too.
+[471.64s - 471.98s] Yeah.
+[472.36s - 476.54s] So we decide to drive ourselves over to a gun store to get ourselves some better weapons.
+[477.86s - 478.24s] Whoa.
+[478.90s - 480.84s] Unless we should definitely get, like, a big gun, right?
+[481.16s - 481.86s] Maybe we get a shotgun.
+[482.38s - 483.38s] Get the cheapest one for now.
+[484.02s - 485.30s] Jimmy, we do have $4,000.
+[485.66s - 486.38s] We don't have that.
+[486.38s - 489.40s] And this gun is under $4,000.
+[489.82s - 490.12s] Yeah, yeah.
+[490.14s - 493.00s] All right, let's test it out.
+[493.62s - 494.00s] Okay.
+[494.52s - 495.20s] All right.
+[495.46s - 495.94s] All right.
+[496.42s - 497.08s] We need ammo.
+[497.22s - 497.70s] We need those ammo.
+[498.14s - 501.74s] But on our way to the clothes store, we discovered a new way to make money.
+[504.70s - 505.56s] Wanted by Randy.
+[506.04s - 506.70s] What does that mean?
+[507.14s - 508.42s] How do I give it to Randy?
+[508.80s - 509.46s] Will Randy pay?
+[510.12s - 513.66s] So this guy named Randy in the game is going to buy this nice car off of you.
+[513.80s - 515.56s] All right, Randy, better pay up for this car.
+[520.23s - 521.65s] So far, still Randy approved.
+[521.97s - 523.15s] Oh, he paid $11,000.
+[523.29s - 523.61s] Whoa.
+[525.11s - 526.05s] Oh, this is great.
+[526.37s - 527.29s] Wait, let's go buy some clothes.
+[527.43s - 527.91s] They're down the street.
+[528.49s - 529.19s] It's hour 16.
+[529.53s - 530.75s] Let's make our guy look cool.
+[531.05s - 532.15s] This looks like more of our style.
+[532.31s - 532.67s] Look at this plate.
+[532.93s - 533.27s] You know me.
+[533.37s - 534.05s] I got to get the hat.
+[535.25s - 535.73s] Like that.
+[535.89s - 536.79s] This is cool.
+[536.79s - 537.41s] I like that one.
+[537.47s - 537.81s] That's cool.
+[538.13s - 538.75s] What are we thinking of?
+[539.05s - 539.89s] I think the white shirt.
+[540.27s - 540.55s] White shirt?
+[540.81s - 541.05s] Yeah.
+[541.21s - 541.95s] Look at him.
+[542.13s - 542.65s] Brand new.
+[543.69s - 544.85s] Oh, we're in Windwood right now.
+[545.39s - 546.23s] This is so cool.
+[546.51s - 546.83s] In Miami.
+[547.25s - 547.81s] Yeah, in Miami.
+[548.05s - 548.97s] So this looks just like it.
+[549.37s - 550.15s] Like one-to-one.
+[550.33s - 550.89s] This is the art district.
+[551.17s - 553.63s] Like everywhere in Windwood, all the buildings are painted like this.
+[553.71s - 554.91s] They have all these crazy designs.
+[555.69s - 556.79s] And it's like the art district.
+[556.93s - 557.01s] Yeah.
+[557.09s - 557.81s] So it's really, really cool.
+[557.95s - 560.69s] You can probably go there in real life and take a picture and be the exact
+[560.69s - 560.97s] same thing.
+[561.21s - 561.45s] Hold on.
+[561.53s - 562.03s] I'll do you one better.
+[562.03s - 562.11s] Here.
+[563.53s - 566.81s] You're telling me they have Instagram in the game?
+[566.95s - 567.47s] Yeah, I'm doing scrolling.
+[567.67s - 568.03s] Hold on one second.
+[569.77s - 572.73s] So far, we hadn't made a lot of progress towards our car.
+[572.93s - 574.57s] So we decided to try something new.
+[575.11s - 577.33s] Robbing places is a little harder than we thought.
+[577.49s - 579.09s] So we're going to try doing submissions.
+[579.97s - 582.73s] Let's see if we can finally do something that makes us some good money.
+[582.99s - 584.53s] This mission has an airplane logo on it.
+[584.75s - 585.15s] So, uh...
+[585.15s - 586.81s] Ooh, does that mean I get to fly?
+[587.37s - 587.89s] Oh boy.
+[588.01s - 588.33s] Here we go.
+[591.85s - 594.19s] He should have stashed the goods in the site.
+[597.69s - 598.01s] Whoa.
+[598.53s - 599.71s] Wait, we just got a new gun?
+[599.99s - 600.39s] Yeah, we did.
+[600.89s - 601.77s] Wait, the cops are coming.
+[602.17s - 602.67s] I hear cops.
+[603.47s - 603.85s] Get in there.
+[604.01s - 604.17s] Get in.
+[604.45s - 605.59s] Look at this plane, dude.
+[606.05s - 606.95s] Oh, he's ready to fly.
+[607.37s - 608.09s] This is so realistic.
+[608.51s - 608.99s] This is cool.
+[614.14s - 614.96s] Close the camera here.
+[618.28s - 619.54s] Oh, it's a great cinema.
+[620.58s - 622.58s] Oh, my goodness, dude.
+[623.74s - 625.04s] Oh, this is so sick.
+[625.04s - 625.12s] Oh, look at this.
+[625.12s - 625.58s] Dude, scroll.
+[625.70s - 626.02s] Dude, bro.
+[626.28s - 627.36s] That's not supposed to come off.
+[627.62s - 627.64s] No, no.
+[627.74s - 628.30s] Dude, scroll.
+[628.30s - 629.42s] He's flying a plane.
+[630.08s - 631.48s] This doesn't even make sense.
+[631.70s - 631.98s] Whoa.
+[632.12s - 633.06s] Is this not real life?
+[633.72s - 634.78s] You're about to drop a package on the plane.
+[634.78s - 635.66s] Oh, fly lower.
+[636.20s - 636.52s] Pull it out.
+[637.06s - 637.52s] Spot radar.
+[637.76s - 638.22s] That's crazy.
+[638.24s - 639.18s] Oh, my God.
+[639.30s - 639.86s] Oh, my God.
+[640.36s - 640.96s] This is stressful.
+[642.58s - 645.56s] This is how low you need to fly the whole time to drop the package.
+[645.78s - 647.08s] And, bro, this is starting right here.
+[647.08s - 648.84s] Turning this plane is, like, hard.
+[650.14s - 650.70s] Good now.
+[652.06s - 652.46s] Nice.
+[653.66s - 654.26s] Oh, you got to drop.
+[654.74s - 654.96s] Ooh.
+[655.68s - 656.08s] Nice.
+[657.08s - 658.52s] One more drop, one more drop.
+[659.14s - 660.66s] This looks like a real forest.
+[660.92s - 661.80s] This is beautiful.
+[662.58s - 663.36s] There you go.
+[663.72s - 664.08s] All right, bro.
+[664.08s - 665.44s] The last drop of the mission.
+[665.92s - 666.68s] Up off that package.
+[667.66s - 668.60s] Oh, let's get paid, baby.
+[668.70s - 669.06s] All right, yeah.
+[669.14s - 669.54s] We need that money.
+[671.24s - 673.30s] Oh, we got to return the plane to get paid.
+[673.42s - 674.30s] You got to land it, bro.
+[674.78s - 675.68s] How do you land a plane?
+[676.30s - 678.20s] You know I went to school for aviation, right?
+[678.52s - 678.78s] Really?
+[679.08s - 680.44s] Yeah, I was an aviation science major.
+[683.90s - 684.62s] All right.
+[684.62s - 686.00s] Here we go.
+[686.00s - 687.00s] We're going to level out.
+[687.68s - 688.72s] Yeah, there you go.
+[690.14s - 690.98s] All right.
+[690.98s - 692.48s] Pull up, pull up, pull up, pull up, pull up.
+[696.10s - 696.66s] Let's go.
+[697.50s - 698.34s] That was very stressful.
+[699.26s - 701.68s] This might be my first time clapping at a landing.
+[701.94s - 702.46s] No, for real.
+[703.06s - 703.98s] How much do we get paid?
+[704.88s - 705.48s] Come on.
+[705.74s - 706.26s] Give us the money.
+[711.25s - 712.31s] All the time.
+[712.61s - 713.85s] This is a bag, bro.
+[714.59s - 719.05s] We now had $17,000, but that was probably still a long way away from buying the
+[719.05s - 720.47s] most expensive car in the game.
+[721.41s - 722.31s] Here's what I think we do.
+[722.61s - 724.53s] We take turns doing missions in robbery.
+[725.07s - 726.49s] I just did a mission in robbery.
+[726.65s - 727.17s] Who wants to go next?
+[727.73s - 728.43s] I'll run it.
+[728.85s - 729.59s] Oh, you haven't played yet?
+[729.87s - 730.01s] No.
+[730.27s - 730.93s] Bro, hop in.
+[731.27s - 731.81s] Let's do it.
+[732.29s - 732.75s] All right.
+[732.83s - 734.09s] This is my first time playing the game.
+[734.63s - 735.67s] So, Darius, how does it feel?
+[736.03s - 737.11s] This feels incredible.
+[737.39s - 737.97s] I'm not going to lie.
+[738.19s - 739.69s] The driving fittings are insane.
+[740.99s - 741.97s] Oh my God.
+[742.07s - 742.43s] That's a cliff.
+[742.61s - 743.01s] That's a cliff.
+[743.55s - 746.17s] We're just going to have to just go slowly down the hill.
+[746.83s - 748.17s] And now I'm going to racetrack.
+[748.69s - 748.97s] All right.
+[748.97s - 750.81s] Hour 28, we're going to this mission.
+[751.05s - 752.73s] We have around, what, $20,000?
+[753.35s - 753.55s] Yep.
+[753.83s - 755.35s] Hopefully this mission pays off really good.
+[755.49s - 757.51s] We need to make more money so we can get that car.
+[757.79s - 760.43s] We're never going to get this car if we don't start getting a lot of money soon.
+[760.87s - 763.85s] Darius and Tariq joined a group of bikers that even helped with the heights.
+[764.69s - 767.23s] They're supposed to be distracting everybody while they rob.
+[767.43s - 768.71s] That's why they gave you the silly car.
+[768.87s - 773.09s] In this mission, Jason needed to create a huge distraction so that Lucia can go
+[773.09s - 774.29s] in and rob the racetrack.
+[774.51s - 775.21s] We need the distraction.
+[775.47s - 775.91s] Oh, yeah.
+[776.95s - 777.35s] Oh.
+[778.07s - 779.07s] What is this shit?
+[779.39s - 779.85s] It's Lucia.
+[780.19s - 783.69s] And what's cool is you can swap between the two main characters at any time.
+[783.87s - 786.83s] So Darius swapped over to Lucia to pull out the rest of the robberies.
+[786.91s - 787.39s] See what we got here.
+[787.57s - 787.83s] Whoa.
+[788.11s - 788.89s] Oh, look at that.
+[788.99s - 789.89s] We got to save some money.
+[790.43s - 790.95s] Let's go.
+[791.49s - 791.79s] We're done.
+[792.13s - 792.53s] We're done?
+[792.77s - 792.95s] All right.
+[793.01s - 793.23s] Perfect.
+[794.21s - 794.85s] 10 grand.
+[795.43s - 795.75s] Simple.
+[796.13s - 798.93s] Now, I don't want to spoil exactly what happens at the end of this mission,
+[799.09s - 801.57s] but the story missions and side missions are unreal.
+[801.87s - 803.13s] We got the motorcycle chase.
+[803.33s - 804.27s] We got our car chase.
+[804.27s - 808.17s] We snuck into a cold initiation and we ended up making a lot of money.
+[809.57s - 813.65s] It was now hour 47.
+[813.95s - 816.77s] The missions were great, but weren't making us money fast enough.
+[816.93s - 818.47s] So we had to come up with another plan.
+[818.65s - 822.99s] So apparently the yellow stuff is big money stuff, but also high-risk high reward.
+[823.31s - 825.57s] So we can sneak in there and take the money.
+[825.91s - 826.51s] Oh my God.
+[826.93s - 828.35s] Let's make some serious cash here.
+[829.25s - 830.55s] Oh, this is a biker gang.
+[830.87s - 830.99s] Okay.
+[831.67s - 832.13s] All right.
+[832.19s - 832.53s] We got to luck.
+[832.85s - 834.55s] These guys are standing right there.
+[834.63s - 834.99s] You see that?
+[834.99s - 837.03s] This place looks like it's crawling.
+[837.39s - 840.96s] People are out.
+[841.32s - 842.60s] Oh, there's a lot of people there.
+[845.08s - 846.28s] This guy's looking right at me.
+[846.36s - 846.98s] I see what happens.
+[848.68s - 850.38s] The entire saloon got quiet.
+[852.28s - 853.02s] Let's scope it out.
+[853.24s - 854.00s] It is definitely inside.
+[854.38s - 854.44s] Yeah.
+[855.26s - 855.62s] Tariq.
+[856.06s - 856.34s] All right.
+[856.70s - 857.42s] No pain, no gain.
+[858.56s - 859.10s] You ready?
+[861.06s - 861.42s] Oh.
+[861.92s - 863.00s] All right.
+[866.56s - 866.62s] Good.
+[866.76s - 867.46s] Get down, get down, get down.
+[867.84s - 868.04s] Yep.
+[869.40s - 870.12s] All right.
+[870.30s - 870.86s] Push up on them.
+[871.32s - 871.98s] There you go.
+[871.98s - 873.30s] Dang, that looks so cool.
+[873.86s - 874.54s] That looks insane.
+[875.26s - 876.02s] Oh my gosh.
+[876.18s - 876.60s] That's a lot.
+[876.84s - 877.16s] That's a lot.
+[877.24s - 878.06s] Oh my God.
+[878.74s - 881.42s] They found a safe and put explosives on it to blow it open.
+[881.94s - 882.36s] Do I get away?
+[883.60s - 883.96s] Yeah.
+[884.54s - 885.42s] Let's see how much money we get.
+[885.60s - 886.72s] Come on, come on.
+[887.72s - 889.06s] Loot, loot, loot, loot, loot, loot.
+[889.54s - 890.70s] Oh my God, $16,000.
+[891.14s - 891.64s] Wow, wow.
+[891.96s - 892.88s] Get out, get out, get out.
+[893.00s - 893.42s] Gotta go.
+[893.68s - 894.12s] We gotta go.
+[894.50s - 897.68s] The boys escaped the cops and made it out with $31,000.
+[898.32s - 899.92s] And after they hit another safe house,
+[899.92s - 901.74s] they counted up everything they had earned.
+[902.58s - 903.94s] We have $87,000.
+[904.98s - 905.78s] This is for the first time in the video.
+[905.90s - 907.10s] I think we can actually make this happen.
+[907.44s - 908.74s] To celebrate, I'm going to do yoga with Lucia.
+[909.02s - 909.48s] I love that.
+[909.80s - 914.10s] They drove over to a spot and decided to start meditating in GTA VI.
+[916.21s - 917.05s] Whoa, this is kind of relaxing.
+[917.45s - 919.37s] Five minutes ago, we were just killing a group full of bikers.
+[919.61s - 922.19s] Now I'm meditating and taking deep breaths.
+[922.35s - 924.03s] There is life's about balance in GTA VI.
+[924.27s - 924.65s] It is.
+[925.29s - 927.01s] I feel a lot more relaxed.
+[927.21s - 927.39s] Yeah.
+[927.57s - 929.65s] And connected with this game.
+[930.23s - 933.29s] They then hit the gym, which actually made Jason stronger.
+[933.81s - 935.37s] Oh man, he's getting strong.
+[935.81s - 938.45s] Then, since it was getting late, they hopped off for the night.
+[939.11s - 941.39s] But the next day, before any of us got to record,
+[941.87s - 943.19s] Nolan snuck into our setup.
+[943.73s - 944.51s] It's hour 62.
+[945.23s - 946.23s] The boys have made some money.
+[946.69s - 947.55s] And I'm going to go spend it.
+[947.95s - 948.91s] I kind of want a plane.
+[949.31s - 950.87s] I want to see the city from the sky.
+[952.45s - 954.05s] Oh wow, I've been here before.
+[954.41s - 955.25s] It's Miami airport.
+[955.85s - 957.23s] I'm going to try to steal a plane now.
+[958.45s - 960.13s] Oh my god, I can go inside the airport.
+[960.93s - 962.33s] Oh my god, oh my god.
+[962.65s - 966.71s] I feel like I don't usually see cops with machine guns like that in the airport.
+[967.29s - 968.85s] You think I can take one of these planes?
+[969.39s - 970.37s] See if I can get into it.
+[974.82s - 977.98s] Well, if this doesn't have how to get into the airport written all over it,
+[977.98s - 978.72s] I don't know what does.
+[979.40s - 981.12s] I have found my entrance.
+[981.52s - 982.56s] We got four stars.
+[983.26s - 983.94s] Make it a break.
+[984.44s - 984.88s] Here we go.
+[987.47s - 989.17s] Guys, stop shooting me so much.
+[989.19s - 989.75s] This is an airport.
+[989.75s - 995.78s] All right, all right, please let me get in the plane.
+[998.40s - 1000.02s] Oh my god, I'm in a plane.
+[1000.38s - 1001.12s] This is awesome.
+[1001.74s - 1003.04s] No idea how to take this off.
+[1003.16s - 1004.98s] I'm just going to, I'm going to give it a go.
+[1005.68s - 1006.68s] All right, here we go.
+[1006.78s - 1007.78s] Oh, there's another plane.
+[1008.08s - 1009.16s] There's another plane.
+[1010.16s - 1012.22s] Yeah, we're airborne.
+[1012.90s - 1016.24s] Do you know how to fly an airplane in GTA 6?
+[1016.60s - 1018.52s] I'm flying a jumbo jet around this map.
+[1018.58s - 1020.08s] And there's jets on me.
+[1020.08s - 1021.46s] And GTA 6 is awesome.
+[1023.14s - 1027.34s] Oh, I feel like that was important for the flight of the aircraft.
+[1029.08s - 1032.30s] Nolan crashed his plane, but he wasn't done yet.
+[1035.42s - 1037.90s] Oh my god.
+[1039.84s - 1041.04s] Yeah, I'm on it.
+[1043.50s - 1045.00s] Dude, I'm on a cruise ship.
+[1046.20s - 1046.96s] You didn't see anything.
+[1048.66s - 1049.66s] Oh, whoa.
+[1049.66s - 1056.65s] It's a real lady on her cruise ship.
+[1056.77s - 1057.01s] That's crazy.
+[1057.43s - 1060.27s] Nolan unfortunately got arrested on the cruise ship.
+[1060.47s - 1064.13s] And after 10 GTA hours had made absolutely no money.
+[1064.71s - 1066.15s] And then he did this.
+[1067.09s - 1068.01s] Adult entertainment.
+[1068.81s - 1071.01s] I'm an adult and I like entertainment.
+[1071.81s - 1072.29s] Hello.
+[1072.79s - 1074.27s] Dancers will only take cash.
+[1074.57s - 1075.57s] How much money do we need?
+[1075.79s - 1076.97s] I don't want to make the guys mad.
+[1077.47s - 1077.71s] Hello.
+[1081.52s - 1083.16s] You're going to have to blur all of this.
+[1083.70s - 1084.32s] All right, Nolan.
+[1084.48s - 1084.90s] What did I?
+[1085.12s - 1085.40s] Whoa.
+[1086.16s - 1086.52s] Nolan.
+[1087.50s - 1089.90s] Bro, I don't even think we can show this on the channel.
+[1090.16s - 1091.72s] No, you definitely can't.
+[1092.10s - 1092.60s] All right.
+[1092.66s - 1094.48s] If my wife is watching, I'm sorry.
+[1095.00s - 1095.28s] All right.
+[1095.36s - 1096.60s] Now you guys can see the screen.
+[1097.20s - 1098.54s] I'm never giving Nolan control again.
+[1098.80s - 1100.50s] I'm running as far away as possible.
+[1101.14s - 1102.20s] Have you robbed this gas station?
+[1102.44s - 1103.74s] I have not robbed that gas station.
+[1104.56s - 1106.02s] I think we're in the hood.
+[1107.06s - 1107.42s] Whoa.
+[1108.52s - 1109.92s] I think she beat you to it.
+[1109.92s - 1110.32s] Whoa.
+[1110.74s - 1111.70s] She brought my mind.
+[1111.82s - 1113.06s] I was going to do what she's doing.
+[1113.58s - 1115.56s] Cherie did say that if you bring Lucia,
+[1116.04s - 1117.60s] everything is like twice as easy.
+[1117.84s - 1118.16s] All right.
+[1118.30s - 1119.90s] I'm calling in Lucia for the heist.
+[1120.06s - 1122.68s] We didn't know exactly how much the car would end up costing,
+[1122.96s - 1125.12s] so we set ourselves a goal of $100,000.
+[1125.74s - 1128.42s] So we decided to rob our first bank in GTA VI.
+[1128.98s - 1129.58s] Oh, there she is.
+[1130.18s - 1130.94s] All right, Lucia, you ready?
+[1131.28s - 1132.52s] I'm going to begin robbing banks.
+[1132.72s - 1134.22s] We're going to start off with an easy bank.
+[1136.60s - 1137.70s] You got to work your way up.
+[1137.90s - 1139.34s] Oh, there's two security guards in here.
+[1139.52s - 1140.10s] It's okay.
+[1140.10s - 1140.74s] I just shoot them.
+[1140.98s - 1142.24s] Is that the only option?
+[1142.74s - 1143.72s] And over the money.
+[1146.24s - 1147.02s] Oh, there's another one.
+[1147.10s - 1147.54s] There's another one.
+[1148.24s - 1148.78s] She got it.
+[1148.90s - 1149.06s] Lucia.
+[1149.94s - 1150.36s] All right.
+[1150.52s - 1151.44s] 360, 1200.
+[1153.86s - 1154.40s] All right.
+[1154.62s - 1155.16s] Oh my gosh.
+[1155.52s - 1156.06s] $4,000.
+[1156.64s - 1157.76s] Oh, we're getting good money.
+[1157.94s - 1158.98s] Oh, we're getting good money.
+[1159.24s - 1160.02s] Yeah, baby.
+[1168.69s - 1169.69s] Just get out of there, bro.
+[1171.09s - 1171.89s] Lucia, get in.
+[1172.59s - 1173.23s] Oh my gosh.
+[1173.33s - 1173.91s] We have four stars.
+[1174.35s - 1174.61s] Whoa.
+[1174.75s - 1175.25s] What is happening?
+[1175.95s - 1177.45s] We elevated to robbing banks.
+[1177.93s - 1178.09s] All right.
+[1178.25s - 1179.09s] Lucia, take care of them.
+[1179.29s - 1179.75s] Good job, babe.
+[1179.75s - 1182.95s] I'm going to save the cops time by taking the cops
+[1182.95s - 1185.97s] that are chasing us from one bank to the next bank.
+[1186.01s - 1186.81s] You see what I'm saying?
+[1186.95s - 1187.35s] I like that.
+[1187.51s - 1187.89s] I like that.
+[1187.91s - 1188.23s] All right.
+[1188.23s - 1189.43s] Now let's rob the next bank.
+[1189.83s - 1190.39s] We're robbing banks.
+[1190.75s - 1191.57s] Oh my God.
+[1191.63s - 1192.55s] These people are so confused.
+[1192.99s - 1195.29s] Oh, this bank is fancy, bro.
+[1198.94s - 1199.90s] Oh, this is money.
+[1200.10s - 1200.66s] This is good money.
+[1200.80s - 1201.18s] Whoa.
+[1201.44s - 1202.64s] You have the SWAT team on you, brother.
+[1203.80s - 1205.10s] Oh, you got five stars.
+[1205.64s - 1206.52s] Let's get out of here.
+[1206.74s - 1206.98s] No, Jimmy.
+[1207.40s - 1207.78s] Ah.
+[1209.92s - 1210.84s] I'm watching your health.
+[1211.20s - 1211.88s] Where's the car?
+[1211.88s - 1212.88s] I need a car.
+[1213.34s - 1214.24s] Don't take the scooter.
+[1215.00s - 1215.42s] Oh.
+[1215.46s - 1217.72s] Oh, sports car right to your left.
+[1218.68s - 1219.50s] Come on.
+[1219.62s - 1219.98s] Come on.
+[1220.20s - 1220.72s] Get in, Lucia.
+[1221.68s - 1223.62s] Lucia is pumping lead.
+[1224.30s - 1224.90s] Good job, Lucia.
+[1225.12s - 1225.80s] Buy me some space.
+[1226.18s - 1226.68s] Just get away.
+[1227.22s - 1227.40s] Yeah.
+[1227.64s - 1228.36s] Oh my God.
+[1228.70s - 1230.00s] Bro, what are you doing, bro?
+[1230.12s - 1230.28s] That's a cop.
+[1230.42s - 1230.68s] That's a cop.
+[1231.32s - 1231.78s] Oh no.
+[1232.26s - 1232.66s] Oh no.
+[1233.22s - 1233.74s] It's OK.
+[1234.08s - 1234.40s] It's OK.
+[1235.60s - 1236.26s] It's not OK.
+[1236.62s - 1237.10s] It's not OK.
+[1237.74s - 1238.46s] This is not OK.
+[1238.72s - 1239.22s] You have to get out.
+[1239.44s - 1240.10s] Oh my God.
+[1240.10s - 1240.38s] No.
+[1240.88s - 1241.32s] Lucia.
+[1241.86s - 1242.30s] Lucia.
+[1242.46s - 1243.00s] Get in.
+[1243.24s - 1243.48s] Get in.
+[1244.22s - 1245.00s] Just reverse.
+[1245.34s - 1246.44s] You're going to have to leave her behind, bro.
+[1246.58s - 1247.52s] You might have to leave her behind.
+[1247.96s - 1248.20s] All right.
+[1248.22s - 1248.92s] We left Lucia.
+[1249.12s - 1249.64s] I'm sorry, babe.
+[1250.32s - 1250.72s] All right.
+[1250.88s - 1251.58s] Sorry, Lucia.
+[1251.94s - 1252.30s] She's gone mad.
+[1252.30s - 1253.14s] Have fun in jail.
+[1253.64s - 1254.02s] Ah.
+[1254.76s - 1255.20s] Oh.
+[1257.22s - 1258.78s] We did not end up making it out.
+[1258.88s - 1263.26s] So we had to loot another safe house, and then we decided to travel to the expensive
+[1263.26s - 1265.84s] part of the map to search for our dream car.
+[1266.16s - 1266.94s] Oh yeah.
+[1267.12s - 1268.04s] We have lift off.
+[1268.78s - 1269.10s] Oh.
+[1269.46s - 1269.78s] Oh.
+[1269.98s - 1270.36s] There's a plane.
+[1270.50s - 1270.86s] There's a plane.
+[1270.98s - 1271.26s] There's a plane.
+[1271.34s - 1271.48s] No.
+[1271.70s - 1272.02s] Whoa.
+[1272.60s - 1272.92s] Wait.
+[1272.96s - 1273.88s] Can you go through the clouds?
+[1274.34s - 1274.66s] Oh.
+[1274.86s - 1275.20s] Good idea.
+[1275.54s - 1275.80s] Wait.
+[1276.28s - 1276.74s] No shot.
+[1276.92s - 1278.42s] GTA 6 has cloud physics.
+[1278.80s - 1278.94s] Wait.
+[1279.00s - 1280.28s] Do you think there's turbulence in the cloud?
+[1280.80s - 1281.82s] The idea is a small plane.
+[1282.38s - 1282.92s] There's turbulence.
+[1283.18s - 1283.70s] That would be sick.
+[1284.30s - 1284.52s] All right.
+[1284.54s - 1285.00s] We're going to go through.
+[1285.62s - 1286.24s] Here we go.
+[1287.02s - 1287.62s] No way.
+[1288.60s - 1289.70s] Bro, is this one flying?
+[1289.84s - 1291.04s] It's like, why is it giving me anxiety?
+[1291.28s - 1291.42s] Whoa.
+[1291.58s - 1292.12s] That's terrifying.
+[1292.76s - 1293.20s] Oh, it is.
+[1293.50s - 1294.32s] That's that turbulence.
+[1294.32s - 1294.78s] That's turbulence.
+[1295.14s - 1298.40s] Yo, that is exactly what happens when you're in these tiny propellants in a cloud.
+[1298.60s - 1299.26s] That is crazy.
+[1299.64s - 1300.48s] Bro, GTA, wow.
+[1300.92s - 1302.02s] They really thought about everything.
+[1302.40s - 1305.12s] Bro, everything you see in that map, you can explore.
+[1305.28s - 1306.02s] You can visit.
+[1306.28s - 1307.76s] Man, this game is so crazy.
+[1308.14s - 1311.32s] We're also going to be dropping a ton of GTA 6 videos coming up.
+[1311.38s - 1313.26s] So if you want more, Nolan, what do they got to do?
+[1313.60s - 1313.96s] Subscribe.
+[1314.44s - 1315.62s] All right, Nolan, how are you going to land this thing?
+[1317.44s - 1318.42s] Oh my God.
+[1318.82s - 1319.06s] Oh.
+[1319.32s - 1319.46s] Whoa.
+[1319.86s - 1321.32s] That goes down much faster than I thought.
+[1321.32s - 1326.48s] Nolan landed the plane, and we started scouting the richest area of the map for a car we can
+[1326.48s - 1326.72s] steal.
+[1327.26s - 1328.68s] We're on the rich side of the city.
+[1329.76s - 1332.00s] All right, so we got to find a nice car.
+[1332.90s - 1334.28s] So this is the WENC app?
+[1334.64s - 1334.90s] WENC it?
+[1335.04s - 1338.90s] I'm going to WENC it, and it tells me how expensive the car is.
+[1339.02s - 1341.76s] So this costs $40,000 to register if we still want it.
+[1341.76s - 1343.64s] So if we, oh wait, sell value is $16?
+[1344.06s - 1347.48s] If we steal one of these cars, we'll need to register it under our name if we
+[1347.48s - 1348.04s] want to own it.
+[1348.04s - 1351.50s] And so we spent hours looking for the most expensive one we could find.
+[1351.62s - 1353.26s] Look at this car, bro.
+[1353.78s - 1354.44s] So here's the deal.
+[1354.72s - 1357.88s] Since we're playing GTA 6 early, we and Turi can't have our phones.
+[1358.20s - 1360.34s] So while Nolan's driving, we can't serve TikTok.
+[1360.58s - 1361.20s] We're just sitting there.
+[1361.50s - 1364.40s] We literally had to go through security to play this game.
+[1364.62s - 1368.34s] I didn't want to be the one to leak GTA 6 early, so I had my security team make
+[1368.34s - 1369.82s] sure no one got in with their phones.
+[1370.18s - 1372.12s] Should we go back and WENC it to another car?
+[1372.54s - 1373.98s] You just, all you want to do is WENC it.
+[1375.06s - 1376.28s] Can we talk about this?
+[1376.72s - 1377.52s] Bro, love's WENC it.
+[1377.52s - 1380.64s] So Nolan, how's your women's situation going?
+[1380.90s - 1383.24s] Like, why is it so hard for you to get a girlfriend?
+[1383.74s - 1385.98s] I think the fans really want to know why is Turi single.
+[1386.80s - 1387.86s] Why are both of you single?
+[1388.42s - 1391.28s] I'll fast travel to the location once you guys tell me why you're single.
+[1391.54s - 1392.70s] Can we just fast travel, bro?
+[1392.84s - 1393.44s] Can we just fast travel?
+[1393.50s - 1394.98s] Can we just, Nolan's trying to fast travel to a girlfriend.
+[1394.98s - 1397.76s] Can you guys just get partners so me and my wife have someone to hang out with?
+[1398.44s - 1399.66s] We probably should just fast travel.
+[1399.92s - 1400.76s] I'm probably down to fast travel.
+[1400.76s - 1401.32s] Okay, I'll fast travel.
+[1401.94s - 1404.72s] You know, it would just be nice to like have other couples to
+[1404.72s - 1405.16s] hang out with.
+[1405.40s - 1407.50s] Nolan, are you trying to fast travel to a girlfriend?
+[1409.38s - 1413.16s] We searched everywhere on the street and didn't find anything too expensive.
+[1413.54s - 1417.96s] But, we ended up finding another area of the map that had these really, really nice houses.
+[1419.56s - 1420.26s] Hold on, guys.
+[1420.54s - 1421.42s] This is a nice neighbor.
+[1422.28s - 1424.74s] Therefore, there's probably nice cars in there.
+[1424.78s - 1425.06s] Yeah.
+[1428.25s - 1428.91s] Put it to your left.
+[1429.03s - 1429.83s] Yeah, let's check out the garage.
+[1430.27s - 1430.73s] Yeah, right there.
+[1436.13s - 1436.49s] Whoa.
+[1437.01s - 1437.93s] Wait, wink that one?
+[1438.03s - 1438.31s] All right.
+[1438.65s - 1439.19s] Time to start.
+[1439.25s - 1440.51s] Wait, that's a Lambo.
+[1441.57s - 1442.37s] Is that a Lambo?
+[1442.51s - 1443.05s] No, to your left.
+[1443.05s - 1443.39s] That's a brother.
+[1443.69s - 1444.19s] No, not that.
+[1446.45s - 1446.77s] Oh.
+[1447.59s - 1448.43s] I'm going to definitely sell it.
+[1448.55s - 1449.23s] Let's go to other houses.
+[1449.35s - 1450.31s] We're still in a good neighborhood.
+[1451.19s - 1452.13s] There's the next house, guys.
+[1452.63s - 1453.43s] Oh, I see some cars.
+[1453.93s - 1455.31s] Yeah, this house looks crazy.
+[1455.95s - 1457.59s] Looks like they got a Rolls Royce over there, bro.
+[1457.73s - 1458.61s] Whoa, they got...
+[1458.61s - 1460.29s] Oh, look at these cars, bro.
+[1460.95s - 1461.87s] That's not worth winking.
+[1462.11s - 1462.53s] You don't think so?
+[1462.91s - 1463.47s] I would winking.
+[1464.19s - 1465.93s] Wank with intention, man.
+[1466.07s - 1466.67s] Yeah, I'm trying.
+[1466.87s - 1467.83s] Wait, what's that red one?
+[1468.17s - 1468.91s] Oh, scan.
+[1472.07s - 1472.35s] Oh.
+[1472.69s - 1479.90s] Oh, we're right there.
+[1484.49s - 1485.37s] Wait, wink it.
+[1485.43s - 1486.15s] How much is it?
+[1486.15s - 1487.21s] We're about to start winking.
+[1491.10s - 1492.84s] Oh, there you are, Brad.
+[1493.34s - 1494.36s] They looked pretty cool,
+[1494.58s - 1496.54s] but we kept searching because we knew
+[1496.54s - 1498.08s] there had to be something better
+[1498.08s - 1499.30s] in one of these mansions.
+[1502.91s - 1504.15s] You already know what we care about
+[1504.15s - 1504.75s] in the garage.
+[1507.22s - 1509.32s] Surely there's a nice car here, guys.
+[1509.56s - 1509.70s] Surely.
+[1510.50s - 1511.08s] Let's see the left.
+[1511.30s - 1511.54s] I saw it coming.
+[1511.90s - 1511.98s] Where?
+[1512.60s - 1513.00s] At the front?
+[1513.58s - 1515.76s] Oh, we took all our Lamborghinis out first.
+[1516.72s - 1517.52s] They're just...
+[1517.52s - 1517.84s] Oh!
+[1518.30s - 1519.74s] It's got a Cheetah print on it.
+[1520.72s - 1521.28s] Wank it.
+[1521.46s - 1521.80s] Wank it.
+[1521.80s - 1522.42s] Brought to wake.
+[1522.72s - 1525.22s] Bro, this is a nice car, brother.
+[1525.62s - 1527.04s] This is the most expensive car
+[1527.04s - 1529.46s] we've been able to find in 93 GTA hours.
+[1529.78s - 1531.20s] But we're only going to get one chance
+[1531.20s - 1531.96s] to steal this.
+[1532.20s - 1533.42s] So we came back the next day
+[1533.42s - 1534.56s] to pull off the heist.
+[1534.78s - 1536.42s] So we have six and a half hours left.
+[1536.84s - 1537.78s] If we take this,
+[1538.00s - 1539.14s] we're basically committing
+[1539.14s - 1539.96s] how much money to him.
+[1540.26s - 1541.50s] So we got $110,000.
+[1541.78s - 1543.24s] It's going to cost us wank it real quick.
+[1544.58s - 1546.34s] $66,250 to claim it.
+[1546.60s - 1547.28s] And then we're going to put
+[1547.28s - 1548.86s] a lot of money into buying it.
+[1549.06s - 1549.28s] All right.
+[1549.44s - 1550.36s] Security's going to be alarmed.
+[1550.36s - 1551.54s] You should call Lucia.
+[1551.78s - 1551.96s] Call Lucia.
+[1551.96s - 1552.50s] We need backup.
+[1552.80s - 1553.32s] Call Lucia.
+[1553.34s - 1553.64s] All right.
+[1554.04s - 1555.20s] Okay, we're calling in Lucia.
+[1555.28s - 1556.36s] This is a two-person job.
+[1556.78s - 1557.68s] Wait, is she just like
+[1558.04s - 1559.26s] pull up and run in the yard?
+[1560.04s - 1560.70s] Okay, she's got this.
+[1561.00s - 1561.32s] Oh!
+[1561.70s - 1562.00s] Oh.
+[1562.12s - 1562.96s] Okay, shut out.
+[1563.26s - 1564.30s] I love Lucia, bro.
+[1564.44s - 1564.84s] She's great.
+[1565.12s - 1565.94s] Hold hands, hold hands.
+[1566.32s - 1567.06s] Yeah, Nolan wants to know
+[1567.06s - 1567.80s] what it's like to have a girlfriend.
+[1568.06s - 1569.18s] Don't you want that in life, Nolan?
+[1570.82s - 1571.92s] Wow, they're still hugging, guys.
+[1572.62s - 1573.66s] Just grab the car, bro.
+[1573.88s - 1574.58s] I'm waiting for...
+[1574.58s - 1575.12s] I don't want to interrupt.
+[1575.22s - 1575.90s] Okay, I'll take it over here.
+[1576.16s - 1576.60s] Okay, here you go.
+[1577.02s - 1577.98s] All right, let's lock in.
+[1581.31s - 1582.45s] Car, beautiful car.
+[1582.45s - 1583.83s] Look at this beautiful...
+[1584.51s - 1585.19s] We got the car.
+[1585.83s - 1586.19s] So...
+[1586.19s - 1586.51s] All right, Jimmy.
+[1587.21s - 1587.71s] Good luck, brother.
+[1588.05s - 1589.25s] We now had to drive the car
+[1589.25s - 1590.37s] across the map
+[1590.37s - 1591.55s] so we could register it.
+[1591.69s - 1592.51s] Only problem is
+[1592.51s - 1593.97s] the car has a built-in tracker,
+[1594.29s - 1595.47s] meaning the cops are on us
+[1595.47s - 1596.65s] the entire time.
+[1597.27s - 1597.81s] All right, so far,
+[1597.87s - 1598.97s] the tracker's not gone off.
+[1599.53s - 1600.35s] So, yeah, it's going.
+[1600.85s - 1602.13s] I think they know where we're at now.
+[1602.39s - 1603.25s] This is the most stressful
+[1603.25s - 1604.05s] drive of my life.
+[1606.50s - 1608.14s] So, the tracker pings us
+[1608.14s - 1609.40s] occasionally, so we have
+[1609.40s - 1610.62s] to be going fast enough
+[1611.12s - 1613.08s] that the tracker's always
+[1613.08s - 1614.06s] outdated for the cops.
+[1614.38s - 1614.46s] Oh.
+[1615.74s - 1617.12s] It is definitely an easy car
+[1617.12s - 1617.70s] to spot out.
+[1617.88s - 1618.94s] Cops better not mess with
+[1618.94s - 1620.06s] our car, please.
+[1620.80s - 1621.48s] You're doing good.
+[1621.56s - 1621.94s] You're doing good.
+[1622.04s - 1622.46s] Just keep going.
+[1622.80s - 1623.86s] 1.2 miles out.
+[1627.01s - 1628.29s] Oh, you got away from the cops.
+[1628.45s - 1629.51s] Yeah, I got away, but...
+[1630.53s - 1631.57s] Get out the way.
+[1634.67s - 1635.91s] You're actually road raging
+[1635.91s - 1636.35s] right now.
+[1636.43s - 1637.33s] I'm honking the horn.
+[1637.51s - 1638.47s] This is road raging GTA.
+[1638.99s - 1639.55s] Oh, my gosh.
+[1639.69s - 1640.09s] Just traffic.
+[1640.39s - 1641.01s] That exit, that exit.
+[1641.53s - 1641.99s] Oh, that's it.
+[1642.09s - 1643.21s] Oh, why didn't you tell me sooner?
+[1643.47s - 1643.99s] It's okay, it's okay.
+[1644.61s - 1645.39s] Oh, that noise.
+[1645.73s - 1646.51s] Oh, tracker's back.
+[1649.31s - 1650.27s] Okay, you gotta get off here.
+[1650.45s - 1650.69s] Yeah.
+[1650.75s - 1651.01s] Okay.
+[1651.87s - 1653.05s] This is nerve-racking, bro.
+[1653.43s - 1654.93s] Lucia, put your head back in the car.
+[1655.21s - 1656.37s] Oh, no, there's a cop in front of you.
+[1656.37s - 1656.83s] Is that a cop?
+[1657.15s - 1657.49s] Yeah, dude.
+[1657.49s - 1657.59s] Oh, no.
+[1657.95s - 1658.49s] Don't let him hit you.
+[1658.49s - 1659.37s] You're gonna...
+[1659.99s - 1660.63s] What do I do?
+[1660.87s - 1661.71s] I don't know, I don't know.
+[1662.13s - 1662.67s] He's about to go across.
+[1662.67s - 1663.59s] He's gonna hit it.
+[1665.58s - 1665.90s] Oh.
+[1666.12s - 1666.58s] It's okay, it's okay.
+[1667.10s - 1667.62s] Just a scratch.
+[1670.80s - 1671.44s] Oh, yes!
+[1671.98s - 1672.70s] Go, go, go, go, go.
+[1672.76s - 1672.94s] Yeah, you saw that.
+[1673.42s - 1674.12s] Oh, oh.
+[1674.54s - 1674.74s] Nope.
+[1675.22s - 1676.12s] Uh-oh, you did not do that.
+[1676.14s - 1676.30s] Oh, no!
+[1678.04s - 1679.14s] Oh, it hurts so much.
+[1680.92s - 1681.80s] Go, go, go, go.
+[1681.84s - 1682.94s] We're back on the open road.
+[1683.58s - 1684.10s] Exit, exit.
+[1684.36s - 1685.88s] Wait, why do you tell me after I passed the exit?
+[1685.88s - 1686.96s] I didn't say it's too late.
+[1687.34s - 1688.38s] The car's too fast.
+[1688.72s - 1689.70s] All right, tell me when to turn.
+[1689.82s - 1690.72s] I'm just focused on not hitting it.
+[1690.72s - 1691.36s] Get ready to turn now.
+[1691.66s - 1692.88s] Take the right, take the right, take the right.
+[1693.26s - 1693.62s] What right?
+[1693.84s - 1694.52s] There is no right.
+[1694.72s - 1696.04s] Right, right, right lane.
+[1697.10s - 1697.42s] Oh.
+[1697.42s - 1698.46s] You're so close, you're so close.
+[1701.31s - 1702.29s] Oh, I didn't do that.
+[1702.45s - 1703.25s] A little too hard of a right.
+[1703.61s - 1704.37s] Go, go, go, go, go.
+[1704.53s - 1705.59s] It's a straight shot to RK.
+[1705.97s - 1706.57s] Oh, this is it.
+[1706.65s - 1706.77s] Okay.
+[1706.85s - 1706.99s] Yeah.
+[1707.33s - 1708.05s] It's a small entrance.
+[1708.63s - 1708.99s] Small entrance.
+[1709.47s - 1710.35s] We made it!
+[1710.35s - 1710.85s] Yeah!
+[1711.87s - 1712.93s] Only a couple scratches.
+[1713.23s - 1714.47s] Whoa, look at that nice car.
+[1714.95s - 1716.43s] Let's start off by registering it.
+[1716.61s - 1717.93s] $66,250.
+[1718.43s - 1719.17s] We do have that money.
+[1719.69s - 1719.91s] Boom.
+[1720.53s - 1722.67s] Now let's go to a different store and customize it.
+[1722.99s - 1725.97s] All right, this place apparently specializes in luxury cars.
+[1726.09s - 1726.49s] We like that.
+[1726.75s - 1727.11s] Oh, look at that.
+[1727.11s - 1728.95s] Oh, this looks like we're in the right spot.
+[1729.17s - 1729.51s] Okay.
+[1729.93s - 1731.01s] All right, let's see what they offer.
+[1731.47s - 1733.25s] Oh, an underglow would be sick.
+[1734.19s - 1734.59s] $500.
+[1735.25s - 1738.21s] The best $500 we ever spent besides the club that I went to.
+[1738.67s - 1739.29s] You went to a club?
+[1739.95s - 1740.31s] Wait.
+[1740.51s - 1741.59s] We can make it faster.
+[1741.89s - 1742.47s] Oh, performance.
+[1742.81s - 1744.23s] Yeah, we got to spend some money here.
+[1744.77s - 1745.99s] All right, we just upgraded the engine.
+[1746.17s - 1747.33s] All right, we're adding turbo charge.
+[1747.45s - 1748.35s] Look at this speed.
+[1748.59s - 1750.31s] This is about to be the fastest car in GTA.
+[1750.69s - 1754.39s] We spent two in-game hours decking out our car with all the coolest stuff.
+[1754.91s - 1756.31s] There's a lot you can customize.
+[1756.57s - 1757.41s] I'm like, crack it.
+[1757.61s - 1758.01s] No, please don't.
+[1758.21s - 1758.29s] Please.
+[1758.29s - 1759.05s] Come on, for our bikes?
+[1759.53s - 1759.79s] No.
+[1760.11s - 1760.93s] Don't ruin the car.
+[1761.05s - 1762.23s] Oh, turn it into a moment.
+[1762.59s - 1763.29s] No, please.
+[1763.93s - 1765.23s] All right, let's take our first spin.
+[1765.43s - 1767.39s] Two hours left in our 100-hour journey.
+[1767.63s - 1768.75s] Dude, I don't want this to end.
+[1771.30s - 1772.78s] This looks so much faster already.
+[1773.18s - 1773.96s] This is our car.
+[1774.14s - 1775.00s] This is so sick.
+[1775.42s - 1776.58s] Let's see how fast this thing goes.
+[1779.54s - 1782.20s] Dude, this thing goes way too fast, bro.
+[1782.84s - 1783.28s] Let me have a go.
+[1783.38s - 1783.74s] Let me have a go.
+[1784.30s - 1785.40s] This is insane.
+[1785.84s - 1789.16s] Boys, it's been 100 hours in GTA 6.
+[1789.62s - 1796.30s] And what better way to celebrate than to drive our brand new car off this cliff in slow-mo.
+[1797.12s - 1805.41s] I had so much fun in my first 100 hours in GTA 6.
+[1805.41s - 1807.53s] I'm so grateful Rockstar let us play it early.
+[1807.73s - 1808.57s] Thank you so much.
+[1808.67s - 1811.57s] If you end up playing this game, make sure you take your time and enjoy it.
+[1811.63s - 1812.79s] It really is something special.
+[1813.13s - 1815.91s] And we have a lot more GTA 6 videos coming out very soon.
+[1816.31s - 1816.89s] I'll see you then.
+
+===== TRANSCRIPT SAVING =====
+JSON: D:\AI Journey\LocalVideoAI\output\transcripts\I_Survived_100_Hours_In_GTA_6.json
+TXT: D:\AI Journey\LocalVideoAI\output\transcripts\I_Survived_100_Hours_In_GTA_6.txt
+
+Processing completed successfully.
+
+2026-12-01 22:51:56,012 | INFO | COMPLETED: Audio transcription (410.42 seconds)
+2026-12-01 22:51:56,013 | INFO | ============================================================
+2026-12-01 22:51:56,014 | INFO | STARTING: User prompt optimization (qwen3:4b)
+2026-12-01 22:52:32,704 | INFO | COMPLETED: Prompt optimization (36.69 seconds)
+2026-12-01 22:52:32,705 | INFO | ============================================================
+2026-12-01 22:52:32,705 | INFO | STARTING: Frame sampling
+2026-12-01 22:52:32,705 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_sampler.py D:\AI Journey\LocalVideoAI\input\I_Survived_100_Hours_In_GTA_6.mp4 --interval 61
+2026-12-01 22:54:50,384 | INFO | Using specified frame interval: 61s
+Extracting representative video frames every 61s...
+Successfully extracted 30 frames.
+frame_001.jpg -> 0.00 seconds
+frame_002.jpg -> 61.00 seconds
+frame_003.jpg -> 122.00 seconds
+frame_004.jpg -> 183.00 seconds
+frame_005.jpg -> 244.00 seconds
+frame_006.jpg -> 305.00 seconds
+frame_007.jpg -> 366.00 seconds
+frame_008.jpg -> 427.00 seconds
+frame_009.jpg -> 488.00 seconds
+frame_010.jpg -> 549.00 seconds
+frame_011.jpg -> 610.00 seconds
+frame_012.jpg -> 671.00 seconds
+frame_013.jpg -> 732.00 seconds
+frame_014.jpg -> 793.00 seconds
+frame_015.jpg -> 854.00 seconds
+frame_016.jpg -> 915.00 seconds
+frame_017.jpg -> 976.00 seconds
+frame_018.jpg -> 1037.00 seconds
+frame_019.jpg -> 1098.00 seconds
+frame_020.jpg -> 1159.00 seconds
+frame_021.jpg -> 1220.00 seconds
+frame_022.jpg -> 1281.00 seconds
+frame_023.jpg -> 1342.00 seconds
+frame_024.jpg -> 1403.00 seconds
+frame_025.jpg -> 1464.00 seconds
+frame_026.jpg -> 1525.00 seconds
+frame_027.jpg -> 1586.00 seconds
+frame_028.jpg -> 1647.00 seconds
+frame_029.jpg -> 1708.00 seconds
+frame_030.jpg -> 1769.00 seconds
+
+Frame sampling completed.
+Total frames: 30
+
+2026-12-01 22:54:50,385 | INFO | COMPLETED: Frame sampling (137.68 seconds)
+2026-12-01 22:54:50,385 | INFO | ============================================================
+2026-12-01 22:54:50,386 | INFO | STARTING: Visual frame analysis
+2026-12-01 22:54:50,386 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_analyzer.py D:\AI Journey\LocalVideoAI\output\frames\I_Survived_100_Hours_In_GTA_6 --interval 61
+2026-12-01 23:15:32,018 | INFO | 
+Found 30 frames (sampling interval: 61s).
+Starting visual analysis...
+
+
+Processing frame 1/30 at 0.00s
+
+Analyzing image: frame_001.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 2/30 at 61.00s
+
+Analyzing image: frame_002.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 3/30 at 122.00s
+
+Analyzing image: frame_003.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 4/30 at 183.00s
+
+Analyzing image: frame_004.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 5/30 at 244.00s
+
+Analyzing image: frame_005.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 6/30 at 305.00s
+
+Analyzing image: frame_006.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 7/30 at 366.00s
+
+Analyzing image: frame_007.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 8/30 at 427.00s
+
+Analyzing image: frame_008.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 9/30 at 488.00s
+
+Analyzing image: frame_009.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 10/30 at 549.00s
+
+Analyzing image: frame_010.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 11/30 at 610.00s
+
+Analyzing image: frame_011.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 12/30 at 671.00s
+
+Analyzing image: frame_012.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 13/30 at 732.00s
+
+Analyzing image: frame_013.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 14/30 at 793.00s
+
+Analyzing image: frame_014.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 15/30 at 854.00s
+
+Analyzing image: frame_015.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 16/30 at 915.00s
+
+Analyzing image: frame_016.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 17/30 at 976.00s
+
+Analyzing image: frame_017.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 18/30 at 1037.00s
+
+Analyzing image: frame_018.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 19/30 at 1098.00s
+
+Analyzing image: frame_019.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 20/30 at 1159.00s
+
+Analyzing image: frame_020.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 21/30 at 1220.00s
+
+Analyzing image: frame_021.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 22/30 at 1281.00s
+
+Analyzing image: frame_022.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 23/30 at 1342.00s
+
+Analyzing image: frame_023.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 24/30 at 1403.00s
+
+Analyzing image: frame_024.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 25/30 at 1464.00s
+
+Analyzing image: frame_025.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 26/30 at 1525.00s
+
+Analyzing image: frame_026.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 27/30 at 1586.00s
+
+Analyzing image: frame_027.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 28/30 at 1647.00s
+
+Analyzing image: frame_028.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 29/30 at 1708.00s
+
+Analyzing image: frame_029.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 30/30 at 1769.00s
+
+Analyzing image: frame_030.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Visual analysis completed.
+Report saved: D:\AI Journey\LocalVideoAI\output\visual_analysis\I_Survived_100_Hours_In_GTA_6_visual_analysis.json
+
+Summary:
+Total frames: 30
+Successful: 30
+Failed: 0
+
+2026-12-01 23:15:32,020 | INFO | COMPLETED: Visual frame analysis (1241.63 seconds)
+2026-12-01 23:15:32,021 | INFO | ============================================================
+2026-12-01 23:15:32,021 | INFO | STARTING: AI highlight detection
+2026-12-01 23:15:32,021 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\highlight_detector.py D:\AI Journey\LocalVideoAI\output\transcripts\I_Survived_100_Hours_In_GTA_6.json --visual D:\AI Journey\LocalVideoAI\output\visual_analysis\I_Survived_100_Hours_In_GTA_6_visual_analysis.json --min-duration 30.0 --max-duration 60.0 --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\I_Survived_100_Hours_In_GTA_6_prompt.json
+2026-12-01 23:17:52,071 | INFO | 
+===== LOADING TRANSCRIPT =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== LOADING OPTIMIZED PROMPT =====
+
+===== MULTIMODAL AI HIGHLIGHT DETECTION =====
+
+Preparing multimodal context...
+Visual frames: 30
+
+Sending context to Qwen3:4b...
+Strict clip duration boundary: 30s - 60s
+User clipping focus: High-energy action
+Analyzing speech for engaging standalone highlights...
+
+
+===== DETECTED HIGHLIGHTS =====
+
+Highlight #1
+Title: The Road Raging Chase and Near Miss
+Time: 1627.01s - 1684.1s (Duration: 57.09s)
+Category: funny
+Score: 9
+Reason: This 57.09s clip starts with the character escaping police, escalates to a tense near-miss with a cop, and ends with the car narrowly avoiding a collision. It delivers a strong hook with immediate danger, a clear payoff in the close call, and fits perfectly as a standalone action sequence without needing context.
+Transcript: Oh, you got away from the cops. Yeah, I got away, but... Get out the way. You're actually road raging right now. I'm honking the horn. This is road raging GTA. Oh, my gosh. Just traffic. That exit, that exit. Oh, that's it. Oh, why didn't you tell me sooner? It's okay, it's okay. Oh, that noise. Oh, tracker's back. Okay, you gotta get off here. Yeah. Okay. This is nerve -racking, bro. Lucia, put your head back in the car. Oh, no, there's a cop in front of you. Is that a cop? Yeah, dude. Oh, no. Don't let him hit you. You're gonna... What do I do? I don't know, I don't know. He's about to go across. He's gonna hit it. Oh. It's okay, it's okay. Just a scratch. Oh, yes! Go, go, go, go, go. Yeah, you saw that. Oh, oh. Nope. Uh -oh, you did not do that. Oh, no! Oh, it hurts so much. Go, go, go, go. We're back on the open road. Exit, exit.
+
+Highlight #2
+Title: 100 Hours of GTA 6: A Celebration of Fun
+Time: 1785.84s - 1816.89s (Duration: 31.05s)
+Category: emotional
+Score: 8
+Reason: This 15.87s clip is too short (needs to be 30-60s). Replacing with a 55.87s clip from the end of the video that captures the full celebration moment: Starts with the 100-hour milestone, builds to the slow-mo cliff drive, and ends with gratitude for early access. It’s a complete emotional payoff with a strong hook and satisfying closure.
+Transcript: Boys, it's been 100 hours in GTA 6. And what better way to celebrate than to drive our brand new car off this cliff in slow -mo. I had so much fun in my first 100 hours in GTA 6. I'm so grateful Rockstar let us play it early. Thank you so much. If you end up playing this game, make sure you take your time and enjoy it. It really is something special. And we have a lot more GTA 6 videos coming out very soon. I'll see you then.
+
+===== SAVING RESULTS =====
+Saved: D:\AI Journey\LocalVideoAI\output\highlights\I_Survived_100_Hours_In_GTA_6_highlights.json
+
+Highlight detection completed.
+
+2026-12-01 23:17:52,073 | INFO | COMPLETED: AI highlight detection (140.05 seconds)
+2026-12-01 23:17:52,073 | INFO | ============================================================
+2026-12-01 23:17:52,074 | INFO | STARTING: Visual enrichment
+2026-12-01 23:17:52,074 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_enricher.py D:\AI Journey\LocalVideoAI\output\highlights\I_Survived_100_Hours_In_GTA_6_highlights.json D:\AI Journey\LocalVideoAI\output\visual_analysis\I_Survived_100_Hours_In_GTA_6_visual_analysis.json
+2026-12-01 23:17:52,294 | INFO | 
+===== LOADING HIGHLIGHTS =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== ENRICHING HIGHLIGHTS =====
+
+===== ENRICHMENT SUMMARY =====
+
+Highlight #1
+Title: The Road Raging Chase and Near Miss
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Highlight #2
+Title: 100 Hours of GTA 6: A Celebration of Fun
+Frames matched: 1
+Average visual interest: 8.0/10
+
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\I_Survived_100_Hours_In_GTA_6_enriched.json
+
+2026-12-01 23:17:52,295 | INFO | COMPLETED: Visual enrichment (0.22 seconds)
+2026-12-01 23:17:52,295 | INFO | ============================================================
+2026-12-01 23:17:52,296 | INFO | STARTING: Semantic visual relevance
+2026-12-01 23:17:52,296 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_relevance.py D:\AI Journey\LocalVideoAI\output\enriched\I_Survived_100_Hours_In_GTA_6_enriched.json --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\I_Survived_100_Hours_In_GTA_6_prompt.json
+2026-12-01 23:19:02,928 | INFO | 
+===== LOADING ENRICHED HIGHLIGHTS =====
+
+===== ANALYZING SEMANTIC VISUAL RELEVANCE =====
+
+Analyzing: The Road Raging Chase and Near Miss
+  Frame 1/1: frame_028.jpg
+    Relevance: 3/10
+
+Analyzing: 100 Hours of GTA 6: A Celebration of Fun
+  Frame 1/1: frame_030.jpg
+    Relevance: 2/10
+
+===== ANALYSIS COMPLETED =====
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\I_Survived_100_Hours_In_GTA_6_semantic.json
+
+2026-12-01 23:19:02,929 | INFO | COMPLETED: Semantic visual relevance (70.63 seconds)
+2026-12-01 23:19:02,929 | INFO | ============================================================
+2026-12-01 23:19:02,930 | INFO | STARTING: Visual selection
+2026-12-01 23:19:02,930 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_selector.py D:\AI Journey\LocalVideoAI\output\enriched\I_Survived_100_Hours_In_GTA_6_semantic.json
+2026-12-01 23:19:03,150 | INFO | 
+===== LOADING SEMANTIC VISUAL ANALYSIS =====
+
+===== SELECTING DIVERSE VISUAL FRAMES =====
+
+Highlight: The Road Raging Chase and Near Miss
+  Evaluated: 1 | Selected: 0
+
+Highlight: 100 Hours of GTA 6: A Celebration of Fun
+  Evaluated: 1 | Selected: 0
+
+===== SELECTION COMPLETED =====
+Total selected frames: 0
+Saved: D:\AI Journey\LocalVideoAI\output\selected_visuals\I_Survived_100_Hours_In_GTA_6_selected_visuals.json
+
+2026-12-01 23:19:03,150 | INFO | COMPLETED: Visual selection (0.22 seconds)
+2026-12-01 23:19:03,150 | INFO | ============================================================
+2026-12-01 23:19:03,151 | INFO | STARTING: Final clip production
+2026-12-01 23:19:03,151 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\clip_pipeline.py D:\AI Journey\LocalVideoAI\input\I_Survived_100_Hours_In_GTA_6.mp4 D:\AI Journey\LocalVideoAI\output\transcripts\I_Survived_100_Hours_In_GTA_6.json D:\AI Journey\LocalVideoAI\output\selected_visuals\I_Survived_100_Hours_In_GTA_6_selected_visuals.json --subtitle-mode animated
+2026-12-01 23:22:26,459 | INFO | 
+===================================
+ LOCAL AI VIDEO CLIPPING PIPELINE
+===================================
+
+SOURCE VIDEO: I_Survived_100_Hours_In_GTA_6
+SUBTITLE MERGE MODE: ANIMATED
+
+===== STEP 1: CLIP EXTRACTION =====
+
+Generating clip #1
+Title: The Road Raging Chase and Near Miss
+Time: 1627.01s - 1684.10s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\I_Survived_100_Hours_In_GTA_6\01_The_Road_Raging_Chase_and_Near_Miss.mp4
+Selected visuals: 0
+
+Generating clip #2
+Title: 100 Hours of GTA 6: A Celebration of Fun
+Time: 1785.84s - 1816.89s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\I_Survived_100_Hours_In_GTA_6\02_100_Hours_of_GTA_6_A_Celebration_of_Fun.mp4
+Selected visuals: 0
+
+===== PROCESSING CLIP 1/2 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\I_Survived_100_Hours_In_GTA_6\01_The_Road_Raging_Chase_and_Near_Miss.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\I_Survived_100_Hours_In_GTA_6\01_The_Road_Raging_Chase_and_Near_Miss_vertical.mp4
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1713 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 2/2 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\I_Survived_100_Hours_In_GTA_6\02_100_Hours_of_GTA_6_A_Celebration_of_Fun.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\I_Survived_100_Hours_In_GTA_6\02_100_Hours_of_GTA_6_A_Celebration_of_Fun_vertical.mp4
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 932 overlay frames.
+
+Combining captions with video...
+
+===== SAVING PIPELINE RESULTS =====
+
+===== PIPELINE RESULTS SAVED =====
+D:\AI Journey\LocalVideoAI\output\pipeline_results\I_Survived_100_Hours_In_GTA_6_pipeline_results.json
+
+===== PIPELINE COMPLETED =====
+Source video: I_Survived_100_Hours_In_GTA_6
+Total final videos: 2
+
+===== FINAL PRODUCTION SUMMARY =====
+Total final videos: 2
+
+Title: The Road Raging Chase and Near Miss
+Final video: D:\AI Journey\LocalVideoAI\output\final\I_Survived_100_Hours_In_GTA_6\01_The_Road_Raging_Chase_and_Near_Miss_final.mp4
+Duration: 57.090424
+Category: funny
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\I_Survived_100_Hours_In_GTA_6\01_The_Road_Raging_Chase_and_Near_Miss.mp4
+
+Title: 100 Hours of GTA 6: A Celebration of Fun
+Final video: D:\AI Journey\LocalVideoAI\output\final\I_Survived_100_Hours_In_GTA_6\02_100_Hours_of_GTA_6_A_Celebration_of_Fun_final.mp4
+Duration: 31.064398
+Category: emotional
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\I_Survived_100_Hours_In_GTA_6\02_100_Hours_of_GTA_6_A_Celebration_of_Fun.mp4
+
+Pipeline completed.
+
+2026-12-01 23:22:26,460 | INFO | COMPLETED: Final clip production (203.31 seconds)
+2026-12-01 23:22:26,462 | INFO | Processing report: D:\AI Journey\LocalVideoAI\output\pipeline_results\I_Survived_100_Hours_In_GTA_6_full_pipeline_report.json
+2026-12-01 23:22:26,462 | INFO | ============================================================
+2026-12-01 23:22:26,462 | INFO | FULL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-01 23:22:26,463 | INFO | Total processing time: 2241.90 seconds

@@ -58,15 +58,23 @@ def main():
     parser.add_argument(
         "--min-duration",
         type=float,
-        default=10.0,
-        help="Minimum clip duration in seconds (default: 10.0)"
+        default=30.0,
+        help="Strict minimum clip duration in seconds (default: 30.0)"
     )
 
     parser.add_argument(
         "--max-duration",
         type=float,
-        default=20.0,
-        help="Maximum clip duration in seconds (default: 20.0)"
+        default=60.0,
+        help="Strict maximum clip duration in seconds (default: 60.0)"
+    )
+
+    parser.add_argument(
+        "--prompt",
+        "--clip-type",
+        dest="user_prompt",
+        default=None,
+        help="Desired clip type or custom focus (e.g. 'comedy', 'educational', 'funny banter')"
     )
 
     parser.add_argument(
@@ -80,28 +88,19 @@ def main():
 
     downloader = VideoDownloader()
     video_target = args.url or args.video
-
-    if not video_target:
-        # Ask user interactively for YouTube link and quality
-        video_path, _ = downloader.prompt_user_input()
-    elif VideoDownloader.is_url(str(video_target)):
-        quality = args.quality or "720p"
-        video_path = downloader.download(video_target, quality=quality)
-    else:
-        video_path = Path(video_target)
-        if not video_path.exists():
-            if "youtube" in str(video_target) or "youtu.be" in str(video_target):
-                quality = args.quality or "720p"
-                video_path = downloader.download(video_target, quality=quality)
-            else:
-                raise FileNotFoundError(f"Video file not found: {video_path}")
+    video_path, resolved_prompt = downloader.resolve_pipeline_inputs(
+        video_target=video_target,
+        quality=args.quality,
+        user_prompt=args.user_prompt
+    )
 
     pipeline = FullVideoPipeline(
         video_path,
         frame_interval=args.interval,
         min_duration=args.min_duration,
         max_duration=args.max_duration,
-        subtitle_mode=args.subtitle_mode
+        subtitle_mode=args.subtitle_mode,
+        user_prompt=resolved_prompt
     )
 
     pipeline.run()

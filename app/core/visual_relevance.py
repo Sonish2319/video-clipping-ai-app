@@ -15,9 +15,18 @@ class VisualRelevanceAnalyzer:
         self.llm = OllamaClient()
 
 
-    def build_prompt(self, highlight, frame):
+    def build_prompt(self, highlight, frame, prompt_context=None):
 
         frame_data = frame.get("analysis", frame)
+
+        user_focus_block = ""
+        if prompt_context and isinstance(prompt_context, dict):
+            user_focus_block = f"""
+        USER CLIPPING FOCUS:
+        Style / Intent: {prompt_context.get('detected_intent', '')}
+        Desired Clipping Goal: {prompt_context.get('raw_user_prompt', '')}
+        Visual Focus Guidance: {prompt_context.get('visual_focus', '')}
+        """
 
         return f"""
         You are an expert video editor and visual relevance evaluator.
@@ -27,7 +36,7 @@ class VisualRelevanceAnalyzer:
 
         Evaluate ONLY the evidence provided in the frame information.
         Do not invent objects, landmarks, locations, or relationships.
-
+        {user_focus_block}
         HIGHLIGHT TITLE:
         {highlight['title']}
 
@@ -200,9 +209,9 @@ class VisualRelevanceAnalyzer:
 
 
 
-    def analyze_frame(self, highlight, frame):
+    def analyze_frame(self, highlight, frame, prompt_context=None):
 
-        prompt = self.build_prompt(highlight, frame)
+        prompt = self.build_prompt(highlight, frame, prompt_context=prompt_context)
 
         result = self.llm.generate_json(prompt)
 
@@ -237,7 +246,7 @@ class VisualRelevanceAnalyzer:
         }
 
 
-    def enrich(self, data):
+    def enrich(self, data, prompt_context=None):
 
         for highlight in data.get("highlights", []):
 
@@ -260,7 +269,8 @@ class VisualRelevanceAnalyzer:
 
                     result = self.analyze_frame(
                         highlight,
-                        frame
+                        frame,
+                        prompt_context=prompt_context
                     )
 
                     relevance_results.append(result)
@@ -299,16 +309,23 @@ class VisualRelevanceAnalyzer:
 
         return data
 
-    def run(self, input_path):
+    def run(self, input_path, prompt_file=None):
 
         print("\n===== LOADING ENRICHED HIGHLIGHTS =====")
 
         with open(input_path, "r", encoding="utf-8") as file:
             data = json.load(file)
 
+        prompt_context = None
+        if prompt_file:
+            p_path = Path(prompt_file)
+            if p_path.exists():
+                with open(p_path, "r", encoding="utf-8") as pf:
+                    prompt_context = json.load(pf)
+
         print("\n===== ANALYZING SEMANTIC VISUAL RELEVANCE =====")
 
-        enriched_data = self.enrich(data)
+        enriched_data = self.enrich(data, prompt_context=prompt_context)
 
         output_dir = self.project_root / "output" / "enriched"
         output_dir.mkdir(parents=True, exist_ok=True)
@@ -341,9 +358,10 @@ if __name__ == "__main__":
     )
 
     parser.add_argument("input_json")
+    parser.add_argument("--prompt-file", default=None, help="Optional optimized prompt JSON path")
 
     args = parser.parse_args()
 
     analyzer = VisualRelevanceAnalyzer()
 
-    analyzer.run(args.input_json)
+    analyzer.run(args.input_json, prompt_file=args.prompt_file)

@@ -10,6 +10,8 @@ if hasattr(sys.stdout, "reconfigure"):
 if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
+from prompt_optimizer import CLIP_TYPE_PRESETS, PromptOptimizer
+
 import yt_dlp
 
 
@@ -114,9 +116,45 @@ class VideoDownloader:
 
         return target_file
 
-    def prompt_user_input(self):
+    def prompt_clip_type(self):
         """
-        Interactive prompt asking for YouTube link and quality (480p or 720p).
+        Ask the user what type of clips they want from the video
+        (e.g., comedy, educational, motivational, custom prompt).
+        """
+        print("\nWhat type of clips do you want to extract?")
+        for key, item in CLIP_TYPE_PRESETS.items():
+            print(f"  [{key}] {item['name']}")
+        print("  [8] Custom (describe your own clip style/focus)")
+
+        try:
+            choice = input("Choose clip type [1-8, default: 1] or type your own prompt: ").strip()
+        except EOFError:
+            choice = "1"
+
+        extra = ""
+        if choice in CLIP_TYPE_PRESETS and choice != "1":
+            try:
+                extra = input("Any extra focus or specific instructions? (press Enter to skip): ").strip()
+            except EOFError:
+                extra = ""
+        elif choice == "8":
+            while not extra:
+                try:
+                    extra = input("Describe the exact type of clips you want: ").strip()
+                except EOFError:
+                    break
+                if not extra:
+                    print("Please enter a brief description (or press Ctrl+C to cancel).")
+
+        user_prompt, label = PromptOptimizer.resolve_preset_or_custom(choice, extra)
+        print(f"Selected clip focus [{label}]: {user_prompt}")
+        return user_prompt
+
+    def prompt_user_input(self, ask_clip_type=True):
+        """
+        Interactive prompt asking for YouTube link, quality (480p or 720p),
+        and desired clip type/prompt.
+        Returns (video_path, quality, user_prompt).
         """
         print("\n" + "=" * 65)
         print("LOCAL AI VIDEO CLIPPING - YOUTUBE INPUT")
@@ -133,7 +171,8 @@ class VideoDownloader:
             local_path = Path(url_input)
             if local_path.exists() and local_path.is_file():
                 print(f"Detected existing local video file: {local_path.resolve()}")
-                return local_path.resolve(), None
+                user_prompt = self.prompt_clip_type() if ask_clip_type else None
+                return local_path.resolve(), None, user_prompt
 
             if not self.is_url(url_input):
                 # Try prepending https:// if it looks like youtube or youtu.be
@@ -152,8 +191,59 @@ class VideoDownloader:
 
         quality = "480p" if quality_choice == "2" else "720p"
 
+        user_prompt = self.prompt_clip_type() if ask_clip_type else None
+
         downloaded_file = self.download(url, quality=quality)
-        return downloaded_file, quality
+        return downloaded_file, quality, user_prompt
+
+    def resolve_pipeline_inputs(self, video_target=None, quality=None, user_prompt=None):
+        """
+        Resolve (video_path, user_prompt) from CLI arguments or interactive prompts.
+        Ensures YouTube URLs prompt for quality (if omitted in interactive mode)
+        and asks what type of clips the user wants when not explicitly supplied.
+        """
+        is_interactive = sys.stdin.isatty()
+
+        if not video_target:
+            video_path, _, prompted_style = self.prompt_user_input(
+                ask_clip_type=(user_prompt is None)
+            )
+            return video_path, (user_prompt if user_prompt is not None else prompted_style)
+
+        target_str = str(video_target).strip()
+        looks_like_url = self.is_url(target_str) or (
+            not Path(target_str).exists() and ("youtube" in target_str or "youtu.be" in target_str)
+        )
+
+        if looks_like_url:
+            chosen_quality = quality
+            if chosen_quality is None and is_interactive:
+                print("\nSelect video quality (max 720p):")
+                print("  [1] 720p (Recommended)")
+                print("  [2] 480p")
+                try:
+                    q_choice = input("Choice [1/2, default: 1]: ").strip()
+                except EOFError:
+                    q_choice = "1"
+                chosen_quality = "480p" if q_choice == "2" else "720p"
+            chosen_quality = chosen_quality or "720p"
+
+            chosen_prompt = user_prompt
+            if chosen_prompt is None and is_interactive:
+                chosen_prompt = self.prompt_clip_type()
+
+            video_path = self.download(target_str, quality=chosen_quality)
+            return video_path, chosen_prompt
+
+        video_path = Path(target_str)
+        if not video_path.exists():
+            raise FileNotFoundError(f"Video file not found: {video_path}")
+
+        chosen_prompt = user_prompt
+        if chosen_prompt is None and is_interactive:
+            chosen_prompt = self.prompt_clip_type()
+
+        return video_path.resolve(), chosen_prompt
 
 
 if __name__ == "__main__":
@@ -167,6 +257,6 @@ if __name__ == "__main__":
     if args.url:
         video_path = downloader.download(args.url, quality=args.quality)
     else:
-        video_path, _ = downloader.prompt_user_input()
+        video_path, _, _ = downloader.prompt_user_input(ask_clip_type=False)
 
     print(f"\nDownloaded video ready at: {video_path}")

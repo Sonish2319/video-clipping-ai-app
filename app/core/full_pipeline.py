@@ -19,7 +19,16 @@ if hasattr(sys.stderr, "reconfigure"):
 
 class FullVideoPipeline:
 
-    def __init__(self, video_path, frame_interval=None, min_duration=10.0, max_duration=20.0, subtitle_mode="animated", quality="720p"):
+    def __init__(
+        self,
+        video_path,
+        frame_interval=None,
+        min_duration=30.0,
+        max_duration=60.0,
+        subtitle_mode="animated",
+        quality="720p",
+        user_prompt=None
+    ):
 
         self.project_root = Path(__file__).resolve().parents[2]
 
@@ -34,7 +43,12 @@ class FullVideoPipeline:
         self.frame_interval = int(frame_interval) if frame_interval is not None and int(frame_interval) > 0 else None
         self.min_duration = float(min_duration)
         self.max_duration = float(max_duration)
+        if self.min_duration > self.max_duration:
+            raise ValueError(
+                f"min_duration ({self.min_duration}s) cannot exceed max_duration ({self.max_duration}s)."
+            )
         self.subtitle_mode = subtitle_mode
+        self.user_prompt = user_prompt
 
         self.core_dir = self.project_root / "app" / "core"
         self.output_dir = self.project_root / "output"
@@ -44,6 +58,10 @@ class FullVideoPipeline:
 
         self.transcript_path = (
             self.output_dir / "transcripts" / f"{self.video_name}.json"
+        )
+
+        self.prompt_path = (
+            self.output_dir / "prompts" / f"{self.video_name}_prompt.json"
         )
 
         self.visual_frames_dir = (
@@ -256,6 +274,9 @@ class FullVideoPipeline:
         report = {
             "source_video": str(self.video_path),
             "video_name": self.video_name,
+            "min_duration": self.min_duration,
+            "max_duration": self.max_duration,
+            "user_prompt": self.user_prompt,
             "status": status,
             "started_at": self.started_at,
             "completed_at": datetime.now().isoformat(),
@@ -263,6 +284,7 @@ class FullVideoPipeline:
             "stages": self.stage_results,
             "outputs": {
                 "transcript": str(self.transcript_path),
+                "optimized_prompt": str(self.prompt_path),
                 "visual_analysis": str(self.visual_analysis_path),
                 "highlights": str(self.highlight_path),
                 "enriched_visuals": str(self.enriched_path),
@@ -310,6 +332,9 @@ class FullVideoPipeline:
             print("LOCAL AI VIDEO CLIPPING - FULL PIPELINE")
             print("=" * 65)
             print(f"Video: {self.video_path.name}")
+            print(f"Strict clip boundary: {self.min_duration:.0f}s - {self.max_duration:.0f}s")
+            if self.user_prompt:
+                print(f"User clipping desire: {self.user_prompt}")
 
             # 1. Audio transcription
 
@@ -320,6 +345,42 @@ class FullVideoPipeline:
             )
 
             self.verify_file(self.transcript_path)
+
+            # 1b. Optimize user prompt dynamically with Ollama qwen3:4b using video transcript preview
+
+            self.logger.info("=" * 60)
+            self.logger.info("STARTING: User prompt optimization (qwen3:4b)")
+            opt_start = time.time()
+
+            from prompt_optimizer import PromptOptimizer, CLIP_TYPE_PRESETS
+            raw_desire = self.user_prompt or CLIP_TYPE_PRESETS["1"]["prompt"]
+
+            with open(self.transcript_path, "r", encoding="utf-8") as tf:
+                transcript_data = json.load(tf)
+            preview = " ".join(
+                seg.get("text", "").strip()
+                for seg in transcript_data.get("segments", [])[:15]
+            )
+
+            optimizer = PromptOptimizer()
+            optimized_prompt = optimizer.optimize(
+                user_prompt=raw_desire,
+                min_duration=self.min_duration,
+                max_duration=self.max_duration,
+                video_title=self.video_name,
+                video_duration=video_dur,
+                transcript_preview=preview
+            )
+            optimizer.save_prompt(optimized_prompt, self.video_name)
+            self.verify_file(self.prompt_path)
+
+            opt_elapsed = round(time.time() - opt_start, 2)
+            self.stage_results.append({
+                "stage": "Prompt optimization",
+                "status": "success",
+                "duration_seconds": opt_elapsed
+            })
+            self.logger.info("COMPLETED: Prompt optimization (%.2f seconds)", opt_elapsed)
 
             # 2. Frame sampling
 
@@ -361,7 +422,9 @@ class FullVideoPipeline:
                     "--min-duration",
                     self.min_duration,
                     "--max-duration",
-                    self.max_duration
+                    self.max_duration,
+                    "--prompt-file",
+                    self.prompt_path
                 ]
             )
 
@@ -390,7 +453,11 @@ class FullVideoPipeline:
             self.run_command(
                 "Semantic visual relevance",
                 "visual_relevance.py",
-                [enriched_base]
+                [
+                    enriched_base,
+                    "--prompt-file",
+                    self.prompt_path
+                ]
             )
 
             semantic_path = (
@@ -508,15 +575,23 @@ if __name__ == "__main__":
     parser.add_argument(
         "--min-duration",
         type=float,
-        default=10.0,
-        help="Minimum clip duration in seconds (default: 10.0)"
+        default=30.0,
+        help="Strict minimum clip duration in seconds (default: 30.0)"
     )
 
     parser.add_argument(
         "--max-duration",
         type=float,
-        default=20.0,
-        help="Maximum clip duration in seconds (default: 20.0)"
+        default=60.0,
+        help="Strict maximum clip duration in seconds (default: 60.0)"
+    )
+
+    parser.add_argument(
+        "--prompt",
+        "--clip-type",
+        dest="user_prompt",
+        default=None,
+        help="Desired clip type or custom focus (e.g. 'comedy', 'educational', 'funny reactions')"
     )
 
     parser.add_argument(
@@ -532,28 +607,19 @@ if __name__ == "__main__":
     downloader = VideoDownloader()
 
     video_target = args.url or args.video
-
-    if not video_target:
-        # Prompt user interactively for YouTube link and quality
-        video_path, _ = downloader.prompt_user_input()
-    elif VideoDownloader.is_url(str(video_target)):
-        quality = args.quality or "720p"
-        video_path = downloader.download(video_target, quality=quality)
-    else:
-        video_path = Path(video_target)
-        if not video_path.exists():
-            if "youtube" in str(video_target) or "youtu.be" in str(video_target):
-                quality = args.quality or "720p"
-                video_path = downloader.download(video_target, quality=quality)
-            else:
-                raise FileNotFoundError(f"Video file not found: {video_path}")
+    video_path, resolved_prompt = downloader.resolve_pipeline_inputs(
+        video_target=video_target,
+        quality=args.quality,
+        user_prompt=args.user_prompt
+    )
 
     pipeline = FullVideoPipeline(
         video_path,
         frame_interval=args.interval,
         min_duration=args.min_duration,
         max_duration=args.max_duration,
-        subtitle_mode=args.subtitle_mode
+        subtitle_mode=args.subtitle_mode,
+        user_prompt=resolved_prompt
     )
 
     pipeline.run()

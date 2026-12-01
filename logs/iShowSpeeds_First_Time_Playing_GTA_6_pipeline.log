@@ -1,0 +1,1252 @@
+2026-11-30 10:28:02,355 | INFO | Dynamic frame interval selected: 70s (video duration: 2090.5s)
+2026-11-30 10:28:02,357 | INFO | ============================================================
+2026-11-30 10:28:02,358 | INFO | STARTING: Audio transcription
+2026-11-30 10:28:02,358 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\audio_processor.py D:\AI Journey\LocalVideoAI\input\iShowSpeeds_First_Time_Playing_GTA_6.mp4
+2026-11-30 10:32:29,852 | INFO | 
+===== AUDIO EXTRACTION =====
+Audio extracted: D:\AI Journey\LocalVideoAI\output\audio\iShowSpeeds_First_Time_Playing_GTA_6.wav
+
+===== SPEECH TRANSCRIPTION =====
+Loading Whisper Small INT8 model...
+Whisper model loaded.
+Starting transcription...
+[0.00s - 39.06s] 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, it's here, it's here, I gotta do a backflip to be going crazy.
+[39.60s - 42.98s] You can look out there all day girl, ain't nothing gonna change.
+[43.60s - 47.52s] Girl ain't nothing gonna change girl, you about to get your hair done.
+[47.84s - 49.62s] I'm sorry about that.
+[50.04s - 50.36s] Really?
+[51.38s - 53.52s] Oh, she just got done taking this shit.
+[54.16s - 55.06s] Let me see.
+[57.72s - 60.84s] She just got done taking a dookie bookie.
+[64.34s - 65.22s] Hey girl.
+[66.72s - 69.38s] Oh, she got her feet out? Come on, bruh.
+[70.10s - 71.52s] She got her feet out and shit.
+[73.66s - 74.12s] Hold on.
+[77.79s - 79.51s] Wait, where do I go? Where do I-
+[80.23s - 81.25s] Hold on, somebody knocking on the door.
+[82.27s - 82.73s] Camino.
+[83.51s - 83.99s] Caminos.
+[84.39s - 86.09s] That's me! That's me!
+[86.89s - 87.63s] Lucy Camino.
+[87.63s - 91.00s] Ooh, are you about to take-
+[96.85s - 108.15s] Bro, I start off in jail?
+[114.95s - 115.87s] What's up, Shorty?
+[116.99s - 117.81s] What's up, lady?
+[123.11s - 123.89s] Where's your choice?
+[128.73s - 131.19s] Hey, hey!
+[131.93s - 133.59s] Hey, calm that shit down!
+[134.07s - 135.53s] Man, what's wrong with y'all?
+[136.33s - 137.23s] God damn!
+[138.53s - 139.29s] Calm down!
+[142.63s - 144.05s] Go with the prison guard.
+[144.05s - 145.81s] So, I'm called around a little on gates.
+[146.21s - 147.81s] And you ain't the only one asking.
+[149.45s - 151.05s] Satay, Satay! I'm gonna make skin!
+[152.15s - 153.09s] You know I'm a gay man.
+[159.11s - 162.37s] Been under job ten years. Real by the book.
+[163.13s - 164.03s] That's all I got?
+[164.51s - 165.03s] Great.
+[165.85s - 166.37s] Camino.
+[168.17s - 168.69s] Yeah?
+[169.47s - 171.07s] Bro, this cop got me, bro.
+[172.31s - 173.67s] Just tell her what she needs, man.
+[173.83s - 175.31s] Keep it straight. Don't go around.
+[176.15s - 176.59s] Yeah.
+[177.87s - 181.37s] And, uh, heard they don't got too much of a sense of humor over there, county, so.
+[181.63s - 182.23s] Don't get cute?
+[182.63s - 183.73s] Yep. Don't get cute.
+[184.11s - 184.29s] Right.
+[184.71s - 185.05s] Okay.
+[186.29s - 187.27s] Lucia, Camino's here.
+[187.67s - 189.37s] Do you mind if I call you Lucia?
+[189.81s - 191.53s] Or is there another name you prefer?
+[192.71s - 193.45s] Lucia's fine.
+[193.71s - 195.67s] Okay. Lucia.
+[196.51s - 197.21s] I'm Stephanie.
+[198.27s - 198.71s] Stephanie!
+[198.71s - 201.09s] Bad luck, I guess.
+[201.85s - 201.95s] No.
+[202.59s - 204.29s] I mean, in here with me.
+[205.25s - 206.39s] You filled out a form.
+[207.37s - 209.21s] Yeah. Convicts talk.
+[209.75s - 210.73s] So what have they been saying?
+[211.49s - 215.83s] They're saying that you locked up more of us than you can handle, and now you gotta let some of us go.
+[216.29s - 217.99s] Not quite, let you go.
+[218.35s - 220.29s] It's a supervised release program.
+[221.01s - 222.83s] Home detention, electronic monitoring.
+[223.73s - 225.11s] The county's looking to free up some beds.
+[226.09s - 227.85s] You could be eligible for the trial.
+[228.59s - 229.83s] What have I got to do?
+[230.37s - 233.35s] You just need to help me understand you, okay?
+[234.01s - 234.75s] First question.
+[235.07s - 236.33s] How did you get in trouble?
+[236.79s - 239.19s] Same thing that happened to everyone else in here.
+[239.63s - 240.85s] I had a shitty day.
+[242.71s - 243.41s] Uh-oh.
+[243.65s - 244.59s] Where are you?
+[245.79s - 246.63s] Uh-oh.
+[255.38s - 256.20s] Hands up.
+[258.56s - 259.90s] It's a stick up.
+[260.48s - 260.86s] Party.
+[261.50s - 271.03s] Give me this.
+[274.04s - 275.84s] Cash in the counter right fucking now.
+[276.20s - 277.18s] Give me this cash, boy.
+[277.52s - 278.30s] Hurry up!
+[278.30s - 279.22s] Hurry up!
+[279.32s - 281.08s] Give me this shit.
+[285.29s - 286.13s] Hey, get off me!
+[287.07s - 288.85s] He got my ass. Get off my ass.
+[289.21s - 290.47s] Get off me, bruh.
+[292.94s - 294.06s] Come here. Stop. Come here.
+[302.75s - 303.93s] It's a stick up.
+[305.11s - 306.73s] Oh my days.
+[312.01s - 313.07s] Oh my god.
+[313.45s - 313.89s] Shit.
+[314.29s - 314.83s] Oh shit.
+[326.94s - 327.40s] Lucia!
+[333.21s - 333.97s] Oh shit.
+[339.07s - 339.67s] Graphics.
+[340.03s - 354.60s] Come on, wait, bruh.
+[360.55s - 361.17s] Go, go.
+[399.05s - 400.11s] What's she saying?
+[400.65s - 402.91s] Something like a coffee shop. She left something behind.
+[403.55s - 403.91s] Coffee.
+[404.05s - 404.95s] Yeah, copy that.
+[405.19s - 405.49s] Copy.
+[405.77s - 406.31s] We're here.
+[406.59s - 408.01s] Oh, yeah, we've been calling you.
+[408.07s - 409.43s] She just walked out and left it here.
+[409.45s - 411.13s] We don't know what to do with this, you know?
+[411.25s - 411.87s] I got free hold of her.
+[411.87s - 413.15s] Wait, Lucia got a baby?
+[413.49s - 415.25s] I'm going to need a CPS officer here right away.
+[415.47s - 415.83s] What?
+[416.01s - 417.73s] Are you going to be able to take it away from us?
+[417.83s - 419.29s] I mean, we're not running a daycare here.
+[419.49s - 420.01s] Calling you.
+[420.17s - 420.95s] Okay, I called you.
+[421.39s - 422.39s] Lucia got a son?
+[423.03s - 425.11s] In the meantime, you're just going to have to hold tight.
+[426.97s - 427.99s] I don't have a hope.
+[428.55s - 428.95s] Do I?
+[431.09s - 432.47s] Honey, you don't know how many bids we need to hold out.
+[432.47s - 432.59s] What?
+[432.59s - 441.73s] If you let me out, supervised release or whatever, does that mean I get Thomas back?
+[442.59s - 444.61s] The custody of your son is a different matter.
+[444.83s - 445.19s] What?
+[445.59s - 447.65s] That's the case with the Department of Children and Families.
+[448.23s - 450.51s] I don't think you'll get visitation right away.
+[450.89s - 455.49s] But reintegrating yourself into the community, showing that you can be a part of society,
+[455.65s - 458.89s] a home, a job, those are all steps in the right direction.
+[458.89s - 465.33s] I see on your form, you've put the father's address as your intended residence.
+[465.73s - 466.37s] Wait, is it Jason?
+[466.85s - 466.99s] Yeah.
+[467.64s - 468.25s] Jason's the dad!
+[469.11s - 471.19s] Are you sure that's the best place for you?
+[472.05s - 473.19s] To start your new life?
+[476.63s - 478.21s] I hear what you're saying.
+[479.07s - 482.19s] But this was a wake-up call for the both of us.
+[484.88s - 485.38s] He's straight.
+[486.60s - 487.34s] Best behavior.
+[487.88s - 488.72s] Jason's the dad!
+[488.94s - 489.68s] No more stupid shit.
+[511.73s - 512.93s] Man, I can show you.
+[513.05s - 514.57s] They have all been on there.
+[515.17s - 515.57s] Beer?
+[516.47s - 517.21s] No, I don't want a beer.
+[517.35s - 517.95s] I'm done drinking.
+[518.09s - 525.18s] Of course I want to fuck politicians, actors, you know, billionaires.
+[525.42s - 526.32s] We all seen it!
+[526.46s - 528.42s] All these fat dudes from Dad Mom, everyone.
+[529.22s - 533.90s] As soon as you get like a little bit famous, like when people start shouting your name on the street,
+[534.00s - 536.58s] when they're like, hey, give me something I want something to do with.
+[537.70s - 539.34s] Man, that's when it happens, okay?
+[539.70s - 541.50s] They invite you on the yacht and bam.
+[541.50s - 544.66s] You are immediately part of their free club.
+[544.70s - 545.46s] Who in virtual?
+[546.08s - 546.94s] Oh, come on, bro.
+[546.96s - 551.78s] The IAA, the FIB, the CC, Global Polls.
+[551.78s - 553.18s] Bro, this dad ass feels surreal.
+[554.52s - 555.62s] This feels surreal.
+[556.30s - 557.16s] Fucking charge, man.
+[557.38s - 557.82s] Get used to it.
+[557.82s - 558.80s] It feels so real.
+[559.22s - 562.84s] I mean, do I actually think that Andrew Node is harvesting shit
+[562.84s - 564.98s] at his waist treatment plant to steal my DNA?
+[566.16s - 566.68s] Yeah.
+[567.20s - 568.50s] Yeah, I do, okay?
+[568.88s - 569.54s] But you know what?
+[569.54s - 572.12s] I'm not going to let that ruin my life, okay?
+[572.20s - 573.56s] I'm going to enjoy my life.
+[573.76s - 577.12s] Cold beer, couple of key bumps on the night out.
+[577.38s - 578.28s] It looks like a video.
+[578.78s - 579.92s] Fat chicks fishing.
+[580.88s - 581.68s] Love fishing.
+[582.16s - 582.50s] Good living.
+[583.30s - 583.94s] Here's to you, buddy.
+[584.94s - 588.42s] Enjoy your life till the men in suits decide to finally shut you the fuck up.
+[589.34s - 590.86s] They don't know nothing about me, man.
+[591.14s - 592.00s] I use a VPN.
+[592.82s - 594.78s] Hey, do you know what road signs are all about?
+[595.14s - 596.36s] Looks like an anime, bro.
+[596.90s - 597.70s] Dude, is that the plane?
+[597.70s - 600.52s] Dude, I've been running stop signs my whole life and look at me.
+[600.62s - 602.82s] I'm a picture of health and satisfaction.
+[603.00s - 603.78s] Shut your fat ass.
+[603.84s - 605.02s] Cops, are you doing that shit?
+[605.34s - 606.14s] Cops get pissed.
+[606.14s - 606.80s] You shut up.
+[606.86s - 607.36s] What's on the radar?
+[607.74s - 608.22s] Oh, okay.
+[608.36s - 609.08s] I think it's him.
+[610.26s - 611.92s] Tad Jason find his halo.
+[612.10s - 612.88s] Why are you magging?
+[613.04s - 613.38s] How are you there?
+[613.78s - 614.62s] You're kind of like Marlon.
+[614.74s - 617.76s] This is Romeo 6 coming in hot.
+[622.18s - 624.62s] Hey, man, who the hell is this, bruh?
+[625.82s - 626.94s] You know what, fuck?
+[630.82s - 632.10s] Hey, fuck.
+[632.98s - 634.30s] Oh, hell no.
+[637.69s - 638.03s] You okay?
+[638.23s - 638.73s] That Trevor?
+[639.63s - 640.29s] Hey, okay.
+[640.77s - 644.33s] We are just moments away, gentlemen.
+[645.15s - 646.73s] Stay close behind me, boys.
+[647.55s - 647.91s] Come on.
+[648.49s - 648.71s] Let's go.
+[648.81s - 649.27s] What do you got?
+[649.51s - 649.91s] Okay.
+[650.65s - 651.59s] Okay, you drive.
+[651.87s - 652.67s] Look, let's go.
+[652.99s - 653.21s] All right.
+[653.31s - 653.89s] Fuck you, plane.
+[654.45s - 655.35s] First mission, baby.
+[655.51s - 656.45s] Fucking fuck you, boys.
+[656.95s - 657.53s] I'm cleaner.
+[660.01s - 662.47s] Yo, this look just like Florida dot.
+[662.47s - 664.43s] I am not diving in there.
+[664.49s - 665.59s] It's gross.
+[665.89s - 666.81s] Just like it.
+[667.03s - 670.47s] And barracudas and, you know, I just can't.
+[671.03s - 671.93s] Go gentle.
+[672.95s - 673.91s] This is hard.
+[674.57s - 675.57s] Oh, shit.
+[675.67s - 676.19s] Missed it.
+[676.69s - 677.03s] Oh, fuck.
+[680.10s - 681.00s] Getting warmer.
+[688.08s - 688.54s] Get it.
+[697.39s - 698.19s] Is that money?
+[704.54s - 706.54s] Is that money or a bomb?
+[706.76s - 707.76s] What's our story, man?
+[707.90s - 708.24s] What story?
+[709.16s - 709.86s] You're looking out for drives.
+[709.88s - 710.22s] The hell?
+[710.40s - 711.92s] In case we get busted with all this stuff.
+[712.26s - 713.82s] Just keep your eyes open and we won't.
+[714.54s - 715.88s] It's Coca-Cola?
+[716.94s - 719.00s] Why the plane dropping Coca-Cola?
+[722.69s - 724.65s] Oh, my days.
+[724.91s - 725.49s] All right.
+[725.75s - 728.73s] That is Brick Numero Dose in the water.
+[729.33s - 730.75s] Numero Dose.
+[730.77s - 733.73s] I could use the Numero Dose as soon as we get off this boat.
+[740.67s - 742.95s] Bro, I know about the magic powder.
+[745.75s - 747.23s] Hey, I see the other one right there.
+[748.57s - 749.85s] Bro, look at the graph.
+[750.33s - 750.55s] Okay.
+[751.65s - 752.47s] Sorry, dude.
+[760.95s - 761.55s] It's right there.
+[761.55s - 769.23s] Just go, Chad.
+[769.83s - 770.55s] First mission.
+[771.57s - 773.59s] Hey, how's that chicken ears, man?
+[774.31s - 775.03s] Inmate 69.
+[775.39s - 777.59s] Hey, don't talk about my girl Lucia, bro.
+[777.71s - 778.61s] You sure you don't go up and hook us up with her?
+[778.77s - 779.35s] Yeah, bro.
+[779.49s - 779.97s] I'm tight, bro.
+[780.13s - 781.61s] Don't talk about my girl Lucia, bro.
+[783.03s - 784.33s] Don't talk about my girl Lucia, bro.
+[784.97s - 785.23s] Carol.
+[785.73s - 786.73s] I didn't even know that.
+[787.03s - 787.93s] I didn't even know it, bro.
+[788.13s - 789.75s] Chad, I didn't even know that we had a son.
+[792.76s - 793.66s] Break the hole.
+[794.74s - 796.18s] Shut the fucking door.
+[797.32s - 798.50s] I didn't even know, Chad.
+[798.50s - 799.94s] We got a whole son together.
+[800.42s - 802.44s] Final drops at a camp on one of those islands.
+[803.16s - 805.96s] I bet he wants us to hang around in case we get weird with him.
+[806.54s - 807.20s] Hey, bro, get this.
+[807.58s - 808.66s] Bro, get your old jet skiing.
+[813.81s - 814.57s] And boom.
+[814.91s - 815.35s] All right.
+[817.79s - 820.65s] Yo, these graphics look crazy as hell, bro.
+[822.51s - 823.83s] Hey, Parker boys.
+[824.77s - 826.77s] Bob's away and I'm touching down high.
+[826.87s - 827.75s] Go to the shoe store.
+[828.09s - 829.05s] While I make this delivery.
+[829.33s - 830.73s] Bro, tell y'all to know where I want to go.
+[830.83s - 831.69s] The islands over here.
+[831.69s - 835.41s] These dumbasses ain't gonna know we took a taste of that pud.
+[835.69s - 838.21s] But just in case they're trying to take money.
+[838.59s - 840.31s] Find a spot near the dock.
+[840.65s - 841.63s] We in a swamp.
+[842.15s - 843.47s] Get down in a swamp.
+[844.51s - 847.83s] I need all eyes on me until I hold my way out.
+[848.39s - 849.37s] Like tonight, though.
+[850.19s - 851.59s] Bro, I don't care what he says.
+[851.79s - 853.63s] I don't think we want to get any closer than we have.
+[856.27s - 856.97s] Are we here?
+[857.05s - 857.51s] Let's get it.
+[858.75s - 860.23s] Why do you say go to the shoe store?
+[862.11s - 862.75s] What's up?
+[862.99s - 863.43s] Oh, they got.
+[864.11s - 866.21s] They really got cracking out in this game.
+[872.57s - 873.57s] Oh, shit.
+[873.79s - 874.51s] We about to go down already.
+[882.81s - 883.33s] Uh-oh.
+[887.31s - 888.31s] Uh-oh.
+[900.81s - 902.41s] What happened to you?
+[902.75s - 903.23s] What?
+[903.51s - 904.07s] What's the play?
+[904.25s - 904.73s] What's going on?
+[905.05s - 905.37s] Nothing.
+[906.11s - 906.67s] Shaving accident?
+[907.51s - 908.35s] Shaving accident?
+[909.37s - 910.63s] We're gonna have to count this.
+[911.35s - 913.13s] I want you to call the Dominican's.
+[913.83s - 914.37s] Double check.
+[914.75s - 915.35s] Come with us.
+[915.71s - 916.99s] No, you don't need to do this, guys.
+[917.23s - 919.83s] But I said come with us.
+[920.73s - 921.57s] Sit tight.
+[921.65s - 923.07s] We're gonna check on a couple of things.
+[923.69s - 924.11s] Oh, shit.
+[924.11s - 924.31s] Come on.
+[924.87s - 926.09s] Check on a couple of things.
+[926.39s - 927.15s] That's right.
+[938.33s - 939.21s] Bro, this is crazy.
+[945.97s - 946.41s] Oh!
+[950.95s - 954.61s] Jason, it's that time we about to put up the licking.
+[954.61s - 956.47s] Let's just head back and see the fucking...
+[956.47s - 957.33s] That sounds...
+[957.33s - 959.25s] Man, bro, such old scary...
+[964.71s - 966.59s] Bro, what's the alligator right there?
+[971.71s - 972.37s] Oh, yeah.
+[972.55s - 973.91s] Jason, I like that energy, bro.
+[979.41s - 980.49s] Here we go.
+[984.61s - 985.49s] We're just gonna...
+[985.49s - 986.61s] We're just gonna what?
+[987.31s - 987.99s] I'll go get Donnie.
+[988.99s - 989.77s] Don't get out of the boat.
+[990.25s - 991.19s] Never get out of the boat.
+[992.41s - 993.55s] Absolutely goddamn right.
+[994.55s - 994.85s] Cal.
+[995.05s - 995.29s] Sorry.
+[995.51s - 996.09s] Okay, all right.
+[996.47s - 998.55s] Just tell me as soon as you got him, okay?
+[999.07s - 1000.09s] And haul ass, man.
+[1001.17s - 1002.33s] All right, let's go, Jason.
+[1003.67s - 1004.01s] I'm here.
+[1005.59s - 1006.47s] Let me know where you're at.
+[1008.90s - 1009.94s] Wait, wait, hold on.
+[1010.14s - 1010.90s] I gotta go on.
+[1011.50s - 1012.80s] Search the camp for Donnie.
+[1013.92s - 1014.32s] Oh, shit.
+[1014.32s - 1015.20s] I mean, damn.
+[1015.66s - 1017.44s] You really got this place up and running now.
+[1018.36s - 1019.06s] Hey, what's that?
+[1019.32s - 1019.68s] Turbines.
+[1019.98s - 1020.90s] Always near that shack.
+[1025.44s - 1026.58s] Wait a sec.
+[1026.62s - 1027.14s] Can he see me?
+[1045.99s - 1046.55s] Got him.
+[1047.05s - 1048.69s] Radio tower still giving you problems.
+[1049.35s - 1050.01s] Oh, I get looted.
+[1050.57s - 1051.87s] And I can take his rifle.
+[1052.73s - 1053.25s] Give me that rifle.
+[1061.63s - 1062.43s] What the fuck?
+[1062.61s - 1063.19s] They got a tiger?
+[1064.41s - 1065.27s] Hurt, hurt.
+[1066.55s - 1067.81s] Now, who the hell built this?
+[1067.93s - 1068.91s] Oh, Hale and all.
+[1069.19s - 1069.77s] She's a beaut.
+[1070.27s - 1071.75s] They got tigers in the game.
+[1071.89s - 1073.83s] You never have too much storage space.
+[1074.09s - 1074.91s] Oh, what the hell?
+[1075.41s - 1076.01s] Oh, what do you got, bro?
+[1076.59s - 1077.31s] They got more problems.
+[1078.03s - 1079.39s] Oh, what do you got them locked up, bruh?
+[1080.39s - 1081.67s] No, Hale and all, bro.
+[1081.75s - 1083.71s] This game about to piss me off already, bruh.
+[1084.01s - 1085.53s] Why do you got them in the cage, bruh?
+[1086.93s - 1087.89s] I'm thinking to do a little.
+[1087.93s - 1088.81s] What do they got, bro?
+[1088.81s - 1090.51s] Why do they got them in the cage, bro?
+[1093.71s - 1094.75s] Oh, Hale and all.
+[1127.62s - 1128.84s] Get him out. Get him out.
+[1131.20s - 1132.32s] Come on.
+[1137.76s - 1138.32s] KFC.
+[1140.64s - 1141.90s] I'm scared, bro.
+[1142.88s - 1143.96s] Holy shit.
+[1151.65s - 1152.46s] Come here.
+[1157.94s - 1159.12s] Where is Donut?
+[1165.57s - 1167.07s] Found a way into the set.
+[1170.11s - 1172.71s] They got my pit bull stat, Stanley.
+[1172.85s - 1173.41s] What you doing there?
+[1173.53s - 1174.33s] Come here, good boy.
+[1174.95s - 1175.71s] Good boy.
+[1177.79s - 1179.49s] He's a funny guy.
+[1180.67s - 1182.19s] I got to get into that set.
+[1182.65s - 1184.81s] Yo, Chad, do I just start suing him, bruh?
+[1186.29s - 1187.79s] Do I just start suing or no?
+[1204.29s - 1204.77s] Yes?
+[1205.39s - 1206.91s] Bro, I'm about to just start busting.
+[1221.39s - 1221.93s] Wait, Chad.
+[1223.47s - 1225.11s] This is very smart of me.
+[1225.77s - 1229.19s] I'm like a level five CPD officer.
+[1230.53s - 1232.07s] Is that alligator skin?
+[1232.95s - 1234.55s] Bro, these guys are cruel.
+[1235.55s - 1237.11s] These motherfuckers are cruel.
+[1238.63s - 1240.07s] You guys are cruel.
+[1250.27s - 1250.89s] Get to him.
+[1254.33s - 1255.33s] You're a cruel mother...
+[1259.58s - 1260.12s] Oh, yeah.
+[1260.62s - 1260.76s] Donut.
+[1261.24s - 1261.66s] I'm here.
+[1261.88s - 1262.32s] What the fuck?
+[1263.24s - 1264.36s] What you waiting for?
+[1264.66s - 1265.08s] Untie me.
+[1265.68s - 1267.34s] You want to get me out of this or what?
+[1267.50s - 1268.40s] Man, shut your act.
+[1268.84s - 1269.36s] Bro, see, look.
+[1269.42s - 1271.12s] You got coke all over your nose,
+[1271.56s - 1273.20s] butt on your shirt, and he...
+[1273.20s - 1274.42s] Don't get me out of this.
+[1275.04s - 1275.62s] Bro, Chad.
+[1276.04s - 1277.88s] Chad, do I untie him or no, bro?
+[1278.78s - 1279.78s] He like, bro, like...
+[1279.78s - 1281.24s] I can't help you tie it up.
+[1281.50s - 1281.90s] Come on.
+[1282.16s - 1282.82s] Chad, do I...
+[1282.82s - 1284.50s] No, like, bro, I should leave him, bro.
+[1287.54s - 1288.08s] Untie him?
+[1288.38s - 1288.64s] All right, bro.
+[1289.36s - 1291.04s] We got to get the fuck out of here, man.
+[1291.68s - 1293.20s] I don't need a fucking mother fucker.
+[1293.22s - 1293.50s] See?
+[1294.34s - 1294.98s] Oh, help.
+[1295.70s - 1297.64s] I already got a fucking D-Lyman on me.
+[1298.62s - 1299.76s] Bro, get this big ass.
+[1300.48s - 1300.86s] Bro, come on.
+[1303.35s - 1303.71s] Yeah.
+[1304.11s - 1306.03s] The hell is this shit I got on me?
+[1307.11s - 1307.99s] Yeah, Jason.
+[1309.65s - 1310.09s] Yeah.
+[1310.75s - 1311.09s] Whoa.
+[1311.59s - 1312.11s] You mother fucker.
+[1312.77s - 1312.85s] See?
+[1313.83s - 1314.13s] Oh, yeah.
+[1314.35s - 1314.43s] Hey.
+[1315.67s - 1316.37s] There's something, something.
+[1316.83s - 1317.57s] Might come in handy.
+[1320.08s - 1321.14s] All right, let's go.
+[1322.12s - 1323.28s] Get the sound beaks.
+[1325.80s - 1326.92s] Leave me, Padre.
+[1327.80s - 1329.46s] It might get me busy out there.
+[1330.94s - 1331.38s] Chad.
+[1332.24s - 1333.74s] I might got to start chewing, bro.
+[1334.00s - 1334.56s] It's steady.
+[1334.84s - 1335.96s] Chad, do I start chewing or no?
+[1337.62s - 1338.18s] Oh.
+[1338.18s - 1338.42s] So what?
+[1342.60s - 1344.02s] He just got done taking it.
+[1346.50s - 1350.58s] Bro, I might have to start chewing, bro.
+[1356.74s - 1359.78s] Chad, let's be smart, though.
+[1361.40s - 1362.72s] Oh, hell no.
+[1367.66s - 1369.10s] Chad, there's no way I just got to chew them.
+[1369.78s - 1371.08s] I just got to start chewing, bro.
+[1371.12s - 1371.60s] I'm not going to lie.
+[1382.89s - 1383.81s] Get the pills.
+[1384.75s - 1385.73s] Wait, I forgot the pills.
+[1385.95s - 1386.33s] What pills?
+[1394.65s - 1395.19s] Oh, hell no.
+[1395.35s - 1395.63s] DGs.
+[1396.81s - 1397.09s] DGs.
+[1398.27s - 1398.65s] Oh, my God.
+[1398.85s - 1399.05s] DGs.
+[1399.27s - 1399.53s] DGs.
+[1399.71s - 1399.89s] DGs.
+[1401.15s - 1402.69s] Don't give me a fucking hand here.
+[1405.22s - 1405.92s] Chad, I ain't going to lie, bro.
+[1406.00s - 1406.80s] I got to start chewing, bro.
+[1406.80s - 1421.01s] Chad's one of nine guys.
+[1421.35s - 1422.57s] See each other.
+[1429.12s - 1435.38s] I got to start chewing.
+[1445.55s - 1450.17s] Oh, the zombies.
+[1453.48s - 1454.12s] Come on.
+[1454.64s - 1455.60s] I'm ready, motherfucker.
+[1456.34s - 1460.79s] I'm ready for war.
+[1460.79s - 1461.71s] Just moving, man.
+[1462.57s - 1462.99s] Come on.
+[1466.39s - 1467.51s] Oh, fucking step.
+[1468.25s - 1469.41s] I'm ready for war.
+[1472.21s - 1473.69s] I'm ready for war.
+[1475.17s - 1476.37s] Oh, shit.
+[1479.21s - 1480.55s] Almost out of here, man.
+[1480.55s - 1481.21s] Just keep together.
+[1488.50s - 1489.90s] Die!
+[1499.71s - 1503.77s] Die, motherfucker!
+[1505.73s - 1506.09s] Let's go.
+[1514.62s - 1515.70s] Shit, darling.
+[1522.14s - 1523.60s] That's a lot of scouts, right?
+[1524.64s - 1525.56s] Oh, shit.
+[1526.20s - 1527.26s] Shit, shit, shit.
+[1531.80s - 1532.80s] Why is it that close?
+[1536.54s - 1537.56s] God, you did it.
+[1537.70s - 1539.24s] You really scared them off, bitch.
+[1540.12s - 1540.92s] Come on, boy.
+[1542.06s - 1542.66s] Oh, yeah.
+[1543.46s - 1544.24s] Oh, yeah.
+[1553.55s - 1554.79s] Oh, hell, what the?
+[1556.91s - 1559.07s] I'm sorry, lady.
+[1559.93s - 1561.39s] Man, get your bald-head ass on.
+[1561.77s - 1562.51s] Fuck it.
+[1562.99s - 1563.53s] Come on.
+[1565.11s - 1566.57s] There's no more bald-head.
+[1567.21s - 1568.23s] Let's run for the plane.
+[1569.93s - 1570.93s] Come on, let's go.
+[1571.39s - 1572.27s] All right, come on, come on.
+[1572.79s - 1573.99s] Ah, shit, I'm out of time.
+[1574.73s - 1575.65s] Go to the plane.
+[1576.15s - 1577.13s] Go to the plane.
+[1578.33s - 1579.93s] Come on, get in, get in, get in.
+[1582.04s - 1582.76s] Get in, get in.
+[1583.28s - 1583.70s] Come on.
+[1585.92s - 1586.56s] We all...
+[1587.42s - 1589.84s] I don't even know how to fly.
+[1591.46s - 1592.88s] Go, go, go.
+[1593.56s - 1594.90s] I don't even know how to fly.
+[1597.69s - 1598.13s] Let's...
+[1598.63s - 1599.29s] Let's go.
+[1601.21s - 1601.87s] Let's go.
+[1605.13s - 1606.93s] I don't even know how to fly.
+[1610.72s - 1611.68s] Oh, my God.
+[1614.64s - 1616.20s] Yo, take pictures of me playing this
+[1616.20s - 1618.40s] and it's in some pretty good pose
+[1618.40s - 1618.64s] that I'm not.
+[1621.28s - 1625.76s] Oh, my God.
+[1626.94s - 1628.36s] Wait, Ty, how do I do this?
+[1637.60s - 1639.02s] W flying skills.
+[1639.72s - 1640.74s] Come on, Ty.
+[1640.90s - 1641.48s] Oh, it's a rainbow.
+[1644.62s - 1645.38s] Let's go.
+[1650.47s - 1652.67s] We did it. W's in the chat, bro.
+[1655.23s - 1656.03s] Hell no.
+[1660.17s - 1661.95s] Shut up, shut up.
+[1666.67s - 1668.25s] I don't even know how to fly.
+[1669.59s - 1671.89s] I don't even know how to fly.
+[1671.91s - 1674.21s] I don't even know how to fly.
+[1678.19s - 1679.31s] Let's go.
+[1680.81s - 1682.13s] Land near the docks.
+[1682.95s - 1684.15s] Bro, how do I do that?
+[1687.01s - 1688.81s] How do I land near the docks, bro?
+[1691.17s - 1692.73s] He's off a little. Come on.
+[1694.41s - 1694.99s] Oh, my gosh.
+[1695.45s - 1697.55s] Easy. I said fucking easy.
+[1697.73s - 1699.33s] I'm going easy, God damn it.
+[1700.27s - 1703.73s] Just like that. Just like old Donny does it.
+[1706.09s - 1707.91s] Okay, looking good.
+[1708.29s - 1708.63s] Whoo!
+[1711.15s - 1712.81s] There you go.
+[1713.03s - 1713.47s] Hey!
+[1714.57s - 1717.27s] Bro, Ty, I got a P, bro.
+[1717.35s - 1718.33s] Can I P real quick or no?
+[1718.65s - 1721.09s] Just cruise on over, pull up next to the dock.
+[1721.59s - 1723.09s] Let's ride over on.
+[1725.26s - 1727.30s] Bro, I ain't gonna lie to you. I got a P so bad.
+[1727.98s - 1728.38s] No.
+[1729.82s - 1731.58s] I've been honing in this whole time.
+[1732.02s - 1732.64s] Here we go.
+[1734.78s - 1736.20s] You guys are such meaties.
+[1741.44s - 1742.20s] All right, come on.
+[1749.33s - 1751.71s] Bro, look at his dude face, bro.
+[1753.89s - 1755.71s] Look at his dude face, bro.
+[1756.45s - 1757.35s] He be pissing me off.
+[1757.35s - 1758.55s] Look at him.
+[1758.79s - 1759.29s] Right, bro.
+[1777.43s - 1778.23s] Let's go!
+[1787.35s - 1788.17s] Mm-hmm.
+[1788.63s - 1789.97s] What you do, Donny?
+[1792.71s - 1793.87s] What happened was,
+[1794.97s - 1797.05s] it was regularly dropped like any other,
+[1797.47s - 1799.33s] and then suddenly they just get pissy.
+[1799.47s - 1800.61s] I don't know about the count.
+[1801.59s - 1803.07s] I'm lucky I got out of there.
+[1803.43s - 1803.87s] You know?
+[1804.45s - 1806.05s] And the plane's fine, man.
+[1806.69s - 1808.71s] Man, look at that plane, bro.
+[1810.21s - 1811.95s] Yeah, but the count was good.
+[1812.31s - 1813.37s] Ty, this dude looks scary.
+[1813.55s - 1814.23s] I'm not gonna lie, bro.
+[1814.85s - 1815.51s] He looks scary.
+[1817.05s - 1844.41s] Yeah, of course, dude.
+[1844.41s - 1846.03s] We are here!
+[1878.07s - 1880.49s] We're here!
+[1881.45s - 1881.93s] Yo.
+[1882.31s - 1883.57s] Yeah, no.
+[1897.61s - 1902.95s] Bro, is this my leg, bro?
+[1903.09s - 1904.27s] Is this dude my boss or something?
+[1910.89s - 1911.49s] Oh.
+[1912.07s - 1912.67s] Great.
+[1913.87s - 1914.23s] Good.
+[1916.43s - 1918.01s] Bro, I got a pee so bad,
+[1918.75s - 1919.55s] and I'm getting hot.
+[1948.53s - 1949.31s] Yo, bro.
+[1949.81s - 1951.97s] Bro, look how Jason jumped, bro.
+[1952.57s - 1952.69s] Look!
+[1954.99s - 1955.87s] Bro, look how he jumped.
+[1957.51s - 1958.93s] What is this loud?
+[1976.34s - 1976.82s] Whoa!
+[1977.34s - 1979.36s] Oh my god, it's my first time in the city!
+[1982.58s - 1984.94s] Wait, is that Waffle House?
+[1989.42s - 1991.64s] First time in the city!
+[1995.46s - 1997.70s] Bro, Ty, I watched my hands, bro.
+[1999.84s - 2002.00s] Yo, these graphics are crazy.
+[2002.00s - 2004.02s] Can we get back to Coke?
+[2004.64s - 2006.20s] How is this game real, bro?
+[2010.30s - 2017.52s] How is this real?
+[2028.77s - 2031.77s] How do I play the radio?
+[2031.77s - 2034.79s] Yo, look how they decorated the houses!
+[2037.40s - 2039.14s] Bro, what the hell?
+[2042.07s - 2043.71s] That is amazing, Ty.
+[2044.21s - 2045.89s] That's actually so sick.
+[2080.17s - 2080.55s] That's the shit.
+[2081.15s - 2083.75s] So cute!
+[2084.33s - 2084.83s] Manana, buddy.
+[2085.87s - 2086.45s] Manana!
+
+===== TRANSCRIPT SAVING =====
+JSON: D:\AI Journey\LocalVideoAI\output\transcripts\iShowSpeeds_First_Time_Playing_GTA_6.json
+TXT: D:\AI Journey\LocalVideoAI\output\transcripts\iShowSpeeds_First_Time_Playing_GTA_6.txt
+
+Processing completed successfully.
+
+2026-11-30 10:32:29,853 | INFO | COMPLETED: Audio transcription (267.49 seconds)
+2026-11-30 10:32:29,854 | INFO | ============================================================
+2026-11-30 10:32:29,854 | INFO | STARTING: Frame sampling
+2026-11-30 10:32:29,854 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_sampler.py D:\AI Journey\LocalVideoAI\input\iShowSpeeds_First_Time_Playing_GTA_6.mp4 --interval 70
+2026-11-30 10:34:43,390 | INFO | Using specified frame interval: 70s
+Extracting representative video frames every 70s...
+Successfully extracted 30 frames.
+frame_001.jpg -> 0.00 seconds
+frame_002.jpg -> 70.00 seconds
+frame_003.jpg -> 140.00 seconds
+frame_004.jpg -> 210.00 seconds
+frame_005.jpg -> 280.00 seconds
+frame_006.jpg -> 350.00 seconds
+frame_007.jpg -> 420.00 seconds
+frame_008.jpg -> 490.00 seconds
+frame_009.jpg -> 560.00 seconds
+frame_010.jpg -> 630.00 seconds
+frame_011.jpg -> 700.00 seconds
+frame_012.jpg -> 770.00 seconds
+frame_013.jpg -> 840.00 seconds
+frame_014.jpg -> 910.00 seconds
+frame_015.jpg -> 980.00 seconds
+frame_016.jpg -> 1050.00 seconds
+frame_017.jpg -> 1120.00 seconds
+frame_018.jpg -> 1190.00 seconds
+frame_019.jpg -> 1260.00 seconds
+frame_020.jpg -> 1330.00 seconds
+frame_021.jpg -> 1400.00 seconds
+frame_022.jpg -> 1470.00 seconds
+frame_023.jpg -> 1540.00 seconds
+frame_024.jpg -> 1610.00 seconds
+frame_025.jpg -> 1680.00 seconds
+frame_026.jpg -> 1750.00 seconds
+frame_027.jpg -> 1820.00 seconds
+frame_028.jpg -> 1890.00 seconds
+frame_029.jpg -> 1960.00 seconds
+frame_030.jpg -> 2030.00 seconds
+
+Frame sampling completed.
+Total frames: 30
+
+2026-11-30 10:34:43,391 | INFO | COMPLETED: Frame sampling (133.54 seconds)
+2026-11-30 10:34:43,391 | INFO | ============================================================
+2026-11-30 10:34:43,391 | INFO | STARTING: Visual frame analysis
+2026-11-30 10:34:43,391 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_analyzer.py D:\AI Journey\LocalVideoAI\output\frames\iShowSpeeds_First_Time_Playing_GTA_6 --interval 70
+2026-11-30 10:51:25,958 | INFO | 
+Found 30 frames (sampling interval: 70s).
+Starting visual analysis...
+
+
+Processing frame 1/30 at 0.00s
+
+Analyzing image: frame_001.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 2/30 at 70.00s
+
+Analyzing image: frame_002.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 3/30 at 140.00s
+
+Analyzing image: frame_003.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 4/30 at 210.00s
+
+Analyzing image: frame_004.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 5/30 at 280.00s
+
+Analyzing image: frame_005.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 6/30 at 350.00s
+
+Analyzing image: frame_006.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 7/30 at 420.00s
+
+Analyzing image: frame_007.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 8/30 at 490.00s
+
+Analyzing image: frame_008.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 9/30 at 560.00s
+
+Analyzing image: frame_009.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 10/30 at 630.00s
+
+Analyzing image: frame_010.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 11/30 at 700.00s
+
+Analyzing image: frame_011.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 12/30 at 770.00s
+
+Analyzing image: frame_012.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 13/30 at 840.00s
+
+Analyzing image: frame_013.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 14/30 at 910.00s
+
+Analyzing image: frame_014.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 15/30 at 980.00s
+
+Analyzing image: frame_015.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 16/30 at 1050.00s
+
+Analyzing image: frame_016.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 17/30 at 1120.00s
+
+Analyzing image: frame_017.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 18/30 at 1190.00s
+
+Analyzing image: frame_018.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 19/30 at 1260.00s
+
+Analyzing image: frame_019.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 20/30 at 1330.00s
+
+Analyzing image: frame_020.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 21/30 at 1400.00s
+
+Analyzing image: frame_021.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 22/30 at 1470.00s
+
+Analyzing image: frame_022.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 23/30 at 1540.00s
+
+Analyzing image: frame_023.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 24/30 at 1610.00s
+
+Analyzing image: frame_024.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 25/30 at 1680.00s
+
+Analyzing image: frame_025.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 26/30 at 1750.00s
+
+Analyzing image: frame_026.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 27/30 at 1820.00s
+
+Analyzing image: frame_027.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 28/30 at 1890.00s
+
+Analyzing image: frame_028.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 29/30 at 1960.00s
+
+Analyzing image: frame_029.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 30/30 at 2030.00s
+
+Analyzing image: frame_030.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Visual analysis completed.
+Report saved: D:\AI Journey\LocalVideoAI\output\visual_analysis\iShowSpeeds_First_Time_Playing_GTA_6_visual_analysis.json
+
+Summary:
+Total frames: 30
+Successful: 30
+Failed: 0
+
+2026-11-30 10:51:25,959 | INFO | COMPLETED: Visual frame analysis (1002.57 seconds)
+2026-11-30 10:51:25,959 | INFO | ============================================================
+2026-11-30 10:51:25,959 | INFO | STARTING: AI highlight detection
+2026-11-30 10:51:25,960 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\highlight_detector.py D:\AI Journey\LocalVideoAI\output\transcripts\iShowSpeeds_First_Time_Playing_GTA_6.json --visual D:\AI Journey\LocalVideoAI\output\visual_analysis\iShowSpeeds_First_Time_Playing_GTA_6_visual_analysis.json --min-duration 10.0 --max-duration 20.0
+2026-11-30 11:00:04,160 | INFO | 
+===== LOADING TRANSCRIPT =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== MULTIMODAL AI HIGHLIGHT DETECTION =====
+
+Preparing multimodal context...
+Visual frames: 30
+
+Sending context to Qwen3:4b...
+Target clip duration: 10s - 20s
+Analyzing speech for engaging standalone highlights...
+
+Skipping highlight 'City Confusion': duration 5.5s below minimum 10.0s.
+
+Rejected misleading highlight: First Time in the City
+Reason: The title 'First Time in the City' does not match the spoken content, which is about someone struggling to fly and being surprised by their own actions ('I don't even know how to fly. Oh, my God. Yo, take pictures of me playing this'). There's no mention of being in a city for the first time.
+
+Rejected misleading highlight: Final City Arrival
+Reason: The title 'Final City Arrival' implies a significant event (arriving in a city) that isn't present in the spoken content 'Let's go! Mm-hmm.' The reason mentions a 10.74s clip with excitement and emotional hook, but the actual speech is minimal and lacks any indication of city arrival or emotional hook. The title and reason are fabricated to match a non-existent event.
+
+Rejected misleading highlight: Confusion Over Flight Control
+Reason: The title 'Confusion Over Flight Control' does not match the spoken content, which is about taking pictures of someone in a pose they're not. The reason mentions 'confusion about flying' and 'flight control', but the actual speech is about posing for photos, not flight control. This is a fabricated connection to aviation.
+
+===== DETECTED HIGHLIGHTS =====
+
+Highlight #1
+Title: Scouts Threaten, Then Vanish
+Time: 1514.62s - 1532.8s (Duration: 18.18s)
+Category: storytelling
+Score: 9
+Reason: This 18.18s clip shows a tense moment where the speaker is overwhelmed by scouts, then they suddenly flee, creating a strong hook with immediate stakes and a satisfying resolution that's relatable for viewers seeking quick tension relief.
+Transcript: Shit, darling. That's a lot of scouts, right? Oh, shit. Shit, shit, shit. Why is it that close?
+
+Highlight #2
+Title: Easy Landing Technique
+Time: 1687.01s - 1699.33s (Duration: 12.32s)
+Category: motivational
+Score: 9
+Reason: This 12.32s clip shows the speaker confidently guiding the landing with humor and simplicity, ending on a strong, actionable tip that's perfect for a standalone moment.
+Transcript: How do I land near the docks, bro? He's off a little. Come on. Oh, my gosh. Easy. I said fucking easy. I'm going easy, God damn it.
+
+Highlight #3
+Title: Quick Flight Instructions
+Time: 1567.21s - 1583.7s (Duration: 16.49s)
+Category: motivational
+Score: 8
+Reason: This 16.49s clip provides a clear, actionable moment where the speaker gives immediate flight guidance with urgency, ending on a strong resolution that viewers can understand without context.
+Transcript: Let's run for the plane. Come on, let's go. All right, come on, come on. Ah, shit, I'm out of time. Go to the plane. Go to the plane. Come on, get in, get in, get in. Get in, get in. Come on.
+
+Highlight #4
+Title: Flying Confusion Revisited
+Time: 1660.17s - 1671.89s (Duration: 11.72s)
+Category: funny
+Score: 8
+Reason: This 11.72s clip provides a clear, relatable moment of frustration with flying, ending with a humorous punchline that viewers can understand without context.
+Transcript: Shut up, shut up. I don't even know how to fly. I don't even know how to fly.
+
+Highlight #5
+Title: Dude Face Reaction
+Time: 1741.44s - 1751.71s (Duration: 10.27s)
+Category: funny
+Score: 8
+Reason: This 10.27s clip captures a relatable moment of surprise and humor when the speaker reacts to someone's appearance, ending with a strong, shareable moment.
+Transcript: All right, come on. Bro, look at his dude face, bro.
+
+===== SAVING RESULTS =====
+Saved: D:\AI Journey\LocalVideoAI\output\highlights\iShowSpeeds_First_Time_Playing_GTA_6_highlights.json
+
+Highlight detection completed.
+
+2026-11-30 11:00:04,160 | INFO | COMPLETED: AI highlight detection (518.20 seconds)
+2026-11-30 11:00:04,161 | INFO | ============================================================
+2026-11-30 11:00:04,161 | INFO | STARTING: Visual enrichment
+2026-11-30 11:00:04,161 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_enricher.py D:\AI Journey\LocalVideoAI\output\highlights\iShowSpeeds_First_Time_Playing_GTA_6_highlights.json D:\AI Journey\LocalVideoAI\output\visual_analysis\iShowSpeeds_First_Time_Playing_GTA_6_visual_analysis.json
+2026-11-30 11:00:04,414 | INFO | 
+===== LOADING HIGHLIGHTS =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== ENRICHING HIGHLIGHTS =====
+
+===== ENRICHMENT SUMMARY =====
+
+Highlight #1
+Title: Scouts Threaten, Then Vanish
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Highlight #2
+Title: Easy Landing Technique
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Highlight #3
+Title: Quick Flight Instructions
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Highlight #4
+Title: Flying Confusion Revisited
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Highlight #5
+Title: Dude Face Reaction
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\iShowSpeeds_First_Time_Playing_GTA_6_enriched.json
+
+2026-11-30 11:00:04,414 | INFO | COMPLETED: Visual enrichment (0.25 seconds)
+2026-11-30 11:00:04,415 | INFO | ============================================================
+2026-11-30 11:00:04,415 | INFO | STARTING: Semantic visual relevance
+2026-11-30 11:00:04,415 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_relevance.py D:\AI Journey\LocalVideoAI\output\enriched\iShowSpeeds_First_Time_Playing_GTA_6_enriched.json
+2026-11-30 11:02:14,785 | INFO | 
+===== LOADING ENRICHED HIGHLIGHTS =====
+
+===== ANALYZING SEMANTIC VISUAL RELEVANCE =====
+
+Analyzing: Scouts Threaten, Then Vanish
+  Frame 1/1: frame_023.jpg
+    Relevance: 1/10
+
+Analyzing: Easy Landing Technique
+  Frame 1/1: frame_025.jpg
+    Relevance: 0/10
+
+Analyzing: Quick Flight Instructions
+  Frame 1/1: frame_024.jpg
+    Relevance: 1/10
+
+Analyzing: Flying Confusion Revisited
+  Frame 1/1: frame_025.jpg
+    Relevance: 0/10
+
+Analyzing: Dude Face Reaction
+  Frame 1/1: frame_026.jpg
+    Relevance: 0/10
+
+===== ANALYSIS COMPLETED =====
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\iShowSpeeds_First_Time_Playing_GTA_6_semantic.json
+
+2026-11-30 11:02:14,786 | INFO | COMPLETED: Semantic visual relevance (130.37 seconds)
+2026-11-30 11:02:14,786 | INFO | ============================================================
+2026-11-30 11:02:14,786 | INFO | STARTING: Visual selection
+2026-11-30 11:02:14,787 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_selector.py D:\AI Journey\LocalVideoAI\output\enriched\iShowSpeeds_First_Time_Playing_GTA_6_semantic.json
+2026-11-30 11:02:15,036 | INFO | 
+===== LOADING SEMANTIC VISUAL ANALYSIS =====
+
+===== SELECTING DIVERSE VISUAL FRAMES =====
+
+Highlight: Scouts Threaten, Then Vanish
+  Evaluated: 1 | Selected: 0
+
+Highlight: Easy Landing Technique
+  Evaluated: 1 | Selected: 0
+
+Highlight: Quick Flight Instructions
+  Evaluated: 1 | Selected: 0
+
+Highlight: Flying Confusion Revisited
+  Evaluated: 1 | Selected: 0
+
+Highlight: Dude Face Reaction
+  Evaluated: 1 | Selected: 0
+
+===== SELECTION COMPLETED =====
+Total selected frames: 0
+Saved: D:\AI Journey\LocalVideoAI\output\selected_visuals\iShowSpeeds_First_Time_Playing_GTA_6_selected_visuals.json
+
+2026-11-30 11:02:15,036 | INFO | COMPLETED: Visual selection (0.25 seconds)
+2026-11-30 11:02:15,037 | INFO | ============================================================
+2026-11-30 11:02:15,037 | INFO | STARTING: Final clip production
+2026-11-30 11:02:15,037 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\clip_pipeline.py D:\AI Journey\LocalVideoAI\input\iShowSpeeds_First_Time_Playing_GTA_6.mp4 D:\AI Journey\LocalVideoAI\output\transcripts\iShowSpeeds_First_Time_Playing_GTA_6.json D:\AI Journey\LocalVideoAI\output\selected_visuals\iShowSpeeds_First_Time_Playing_GTA_6_selected_visuals.json --subtitle-mode animated
+2026-11-30 11:04:58,642 | INFO | 
+===================================
+ LOCAL AI VIDEO CLIPPING PIPELINE
+===================================
+
+SOURCE VIDEO: iShowSpeeds_First_Time_Playing_GTA_6
+SUBTITLE MERGE MODE: ANIMATED
+
+===== STEP 1: CLIP EXTRACTION =====
+
+Generating clip #1
+Title: Scouts Threaten, Then Vanish
+Time: 1514.62s - 1532.80s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\01_Scouts_Threaten,_Then_Vanish.mp4
+Selected visuals: 0
+
+Generating clip #2
+Title: Easy Landing Technique
+Time: 1687.01s - 1699.33s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\02_Easy_Landing_Technique.mp4
+Selected visuals: 0
+
+Generating clip #3
+Title: Quick Flight Instructions
+Time: 1567.21s - 1583.70s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\03_Quick_Flight_Instructions.mp4
+Selected visuals: 0
+
+Generating clip #4
+Title: Flying Confusion Revisited
+Time: 1660.17s - 1671.89s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\04_Flying_Confusion_Revisited.mp4
+Selected visuals: 0
+
+Generating clip #5
+Title: Dude Face Reaction
+Time: 1741.44s - 1751.71s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\05_Dude_Face_Reaction.mp4
+Selected visuals: 0
+
+===== PROCESSING CLIP 1/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\01_Scouts_Threaten,_Then_Vanish.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\iShowSpeeds_First_Time_Playing_GTA_6\01_Scouts_Threaten,_Then_Vanish_vertical.mp4
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 546 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 2/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\02_Easy_Landing_Technique.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\iShowSpeeds_First_Time_Playing_GTA_6\02_Easy_Landing_Technique_vertical.mp4
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 370 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 3/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\03_Quick_Flight_Instructions.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\iShowSpeeds_First_Time_Playing_GTA_6\03_Quick_Flight_Instructions_vertical.mp4
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 495 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 4/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\04_Flying_Confusion_Revisited.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\iShowSpeeds_First_Time_Playing_GTA_6\04_Flying_Confusion_Revisited_vertical.mp4
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 352 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 5/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\05_Dude_Face_Reaction.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\iShowSpeeds_First_Time_Playing_GTA_6\05_Dude_Face_Reaction_vertical.mp4
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 309 overlay frames.
+
+Combining captions with video...
+
+===== SAVING PIPELINE RESULTS =====
+
+===== PIPELINE RESULTS SAVED =====
+D:\AI Journey\LocalVideoAI\output\pipeline_results\iShowSpeeds_First_Time_Playing_GTA_6_pipeline_results.json
+
+===== PIPELINE COMPLETED =====
+Source video: iShowSpeeds_First_Time_Playing_GTA_6
+Total final videos: 5
+
+===== FINAL PRODUCTION SUMMARY =====
+Total final videos: 5
+
+Title: Scouts Threaten, Then Vanish
+Final video: D:\AI Journey\LocalVideoAI\output\final\iShowSpeeds_First_Time_Playing_GTA_6\01_Scouts_Threaten,_Then_Vanish_final.mp4
+Duration: 18.2
+Category: storytelling
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\01_Scouts_Threaten,_Then_Vanish.mp4
+
+Title: Easy Landing Technique
+Final video: D:\AI Journey\LocalVideoAI\output\final\iShowSpeeds_First_Time_Playing_GTA_6\02_Easy_Landing_Technique_final.mp4
+Duration: 12.333333
+Category: motivational
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\02_Easy_Landing_Technique.mp4
+
+Title: Quick Flight Instructions
+Final video: D:\AI Journey\LocalVideoAI\output\final\iShowSpeeds_First_Time_Playing_GTA_6\03_Quick_Flight_Instructions_final.mp4
+Duration: 16.5
+Category: motivational
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\03_Quick_Flight_Instructions.mp4
+
+Title: Flying Confusion Revisited
+Final video: D:\AI Journey\LocalVideoAI\output\final\iShowSpeeds_First_Time_Playing_GTA_6\04_Flying_Confusion_Revisited_final.mp4
+Duration: 11.733333
+Category: funny
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\04_Flying_Confusion_Revisited.mp4
+
+Title: Dude Face Reaction
+Final video: D:\AI Journey\LocalVideoAI\output\final\iShowSpeeds_First_Time_Playing_GTA_6\05_Dude_Face_Reaction_final.mp4
+Duration: 10.3
+Category: funny
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\iShowSpeeds_First_Time_Playing_GTA_6\05_Dude_Face_Reaction.mp4
+
+Pipeline completed.
+
+2026-11-30 11:04:58,643 | INFO | COMPLETED: Final clip production (163.61 seconds)
+2026-11-30 11:04:58,644 | INFO | Processing report: D:\AI Journey\LocalVideoAI\output\pipeline_results\iShowSpeeds_First_Time_Playing_GTA_6_full_pipeline_report.json
+2026-11-30 11:04:58,644 | INFO | ============================================================
+2026-11-30 11:04:58,644 | INFO | FULL PIPELINE COMPLETED SUCCESSFULLY
+2026-11-30 11:04:58,644 | INFO | Total processing time: 2217.40 seconds

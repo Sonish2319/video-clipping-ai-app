@@ -10,11 +10,12 @@ if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 from llm_client import OllamaClient
+from prompt_optimizer import PromptOptimizer
 
 
 class HighlightDetector:
 
-    def __init__(self, min_duration=10.0, max_duration=20.0):
+    def __init__(self, min_duration=30.0, max_duration=60.0):
 
         self.project_root = Path(__file__).resolve().parents[2]
 
@@ -26,8 +27,13 @@ class HighlightDetector:
 
         self.min_duration = float(min_duration)
         self.max_duration = float(max_duration)
+        if self.min_duration > self.max_duration:
+            raise ValueError(
+                f"min_duration ({self.min_duration}s) cannot exceed max_duration ({self.max_duration}s)."
+            )
 
         self.llm = OllamaClient()
+        self.prompt_optimizer = PromptOptimizer()
 
     def load_json(self, file_path):
 
@@ -52,7 +58,14 @@ class HighlightDetector:
 
         return self.load_json(visual_path)
 
-    def build_prompt(self, transcript, visual_analysis=None, min_duration=None, max_duration=None):
+    def build_prompt(
+        self,
+        transcript,
+        visual_analysis=None,
+        min_duration=None,
+        max_duration=None,
+        optimized_prompt=None
+    ):
 
         min_dur = float(min_duration if min_duration is not None else self.min_duration)
         max_dur = float(max_duration if max_duration is not None else self.max_duration)
@@ -86,40 +99,91 @@ class HighlightDetector:
 
         transcript_text = "\n".join(transcript_lines)
 
-        prompt = f"""
-You are an expert short-form video editor and content strategist specializing in producing engaging, high-retention clips for YouTube Shorts, TikTok, and Instagram Reels.
+        user_focus_section = ""
+        if optimized_prompt and isinstance(optimized_prompt, dict):
+            raw_desire = optimized_prompt.get("raw_user_prompt", "")
+            opt_text = optimized_prompt.get("optimized_prompt", "")
+            intent = optimized_prompt.get("detected_intent", "")
+            pref_cats = ", ".join(optimized_prompt.get("preferred_categories", []))
+            cues = "\n".join(f"  - {c}" for c in optimized_prompt.get("selection_cues", []))
+            avoid = "\n".join(f"  - {a}" for a in optimized_prompt.get("avoid_cues", []))
+            hook_strategy = optimized_prompt.get("hook_strategy", "")
+            payoff_strategy = optimized_prompt.get("payoff_strategy", "")
 
-Your task is to identify 3 to 8 of the best standalone video highlights strictly from the spoken transcript below, distributed across different parts of the video (beginning, middle, and end).
+            user_focus_section = f"""
+==================================================
+USER CLIPPING GOAL (HIGH PRIORITY - OPTIMIZED BY QWEN3):
+==================================================
+The user specifically requested: "{raw_desire}"
+Target Style / Intent: {intent}
+Optimized Editorial Guidance:
+{opt_text}
+- Preferred Categories: {pref_cats}
+- Hook Strategy: {hook_strategy}
+- Payoff Strategy: {payoff_strategy}
+- Look for these cues:
+{cues}
+- Avoid these segments:
+{avoid}
+
+Prioritize moments that directly satisfy the user's clipping goal above while still meeting all quality and strict duration rules below.
+"""
+
+        visual_section = ""
+        if visual_analysis and visual_analysis.get("frames"):
+            visual_lines = []
+            for frame in visual_analysis.get("frames", [])[:40]:
+                analysis = frame.get("analysis")
+                if not analysis:
+                    continue
+                ts = float(frame.get("timestamp", 0))
+                desc = analysis.get("scene_description", "").strip()
+                interest = analysis.get("visual_interest", 0)
+                if desc:
+                    visual_lines.append(f"[{ts:.1f}s | interest={interest}/10] {desc[:140]}")
+            if visual_lines:
+                visual_section = (
+                    "\nVISUAL SCENE CONTEXT SUMMARY:\n"
+                    + "\n".join(visual_lines)
+                    + "\n"
+                )
+
+        max_target_clips = max(2, min(6, int(total_duration // max(min_dur, 30.0)) + 1))
+
+        prompt = f"""
+You are an expert short-form video editor and content strategist specializing in producing engaging, high-retention clips for YouTube Shorts, TikTok, Instagram Reels, and vertical highlights.
+
+Your task is to identify 2 to {max_target_clips} of the best standalone video highlights strictly from the spoken transcript below, distributed across different parts of the video (beginning, middle, and end).
 
 VIDEO TOTAL DURATION:
 {total_duration} seconds
-
+{user_focus_section}{visual_section}
 SPOKEN TRANSCRIPT WITH TIMESTAMPS:
 {transcript_text}
 
 ==================================================
-CRITICAL DURATION REQUIREMENT (MANDATORY):
+CRITICAL STRICT DURATION REQUIREMENT (MANDATORY):
 ==================================================
-- Every single highlight MUST be between {min_dur:.0f} and {max_dur:.0f} seconds long ({min_dur:.0f}s to {max_dur:.0f}s).
-- Duration formula: duration = end - start. You must strictly ensure: {min_dur:.0f}.0 <= (end - start) <= {max_dur:.0f}.0.
-- NEVER select isolated 1 to 5 second lines or single short sentence fragments. A 2-3 second fragment is NOT a valid clip!
-- You MUST combine consecutive transcript lines into a continuous, cohesive spoken thought, insight, or exchange spanning between {min_dur:.0f} and {max_dur:.0f} seconds total.
+- Every single highlight MUST be STRICTLY between {min_dur:.0f} and {max_dur:.0f} seconds long ({min_dur:.0f}s to {max_dur:.0f}s).
+- Duration formula: duration = end - start. You MUST strictly ensure: {min_dur:.1f} <= (end - start) <= {max_dur:.1f}.
+- NEVER select clips shorter than {min_dur:.0f} seconds or longer than {max_dur:.0f} seconds!
+- NEVER select isolated 1 to 15 second lines or fragments. Combine consecutive transcript lines into a complete, cohesive spoken story, explanation, comedic bit, or discussion spanning {min_dur:.0f}s to {max_dur:.0f}s total.
 - Select `start` from the beginning of the opening sentence/segment and `end` from the end of the concluding sentence/segment.
 
 ==================================================
-SELECTION CRITERIA (ALL VIDEO GENRES):
+SYSTEM SELECTION CRITERIA (ALL VIDEO GENRES):
 ==================================================
-Whether the video is a podcast discussion, educational tutorial, interview, speech, story, or commentary:
-1. Complete Standalone Thought: The viewer must understand the premise, context, and takeaway from this 10-20s segment alone without watching the rest of the video.
-2. Strong Hook: Begins with an intriguing question, strong opinion, surprising statement, or relatable situation.
-3. Punchy Resolution / Value: Ends on an actionable tip, memorable conclusion, humorous punchline, or clear philosophical takeaway.
-4. Suitable Categories:
+1. Complete Standalone Narrative: The viewer must understand the setup, context, and payoff from this {min_dur:.0f}-{max_dur:.0f}s clip alone without watching the rest of the video.
+2. Strong Hook: Begins with an intriguing question, bold claim, setup, surprising statement, or relatable moment.
+3. Punchy Resolution / Value: Ends on a satisfying punchline, actionable tip, emotional payoff, or memorable takeaway.
+4. Allowed Categories:
    - educational: Clear tips, how-tos, surprising facts, or explanations.
    - motivational: Inspiring mindsets, strong advice, calls to action.
    - storytelling: A punchy anecdote or personal experience.
-   - humor: Entertaining or funny interactions.
+   - funny: Comedy, jokes, banter, humorous reactions, entertaining moments.
    - opinion: A bold perspective, debate, or strong viewpoint.
    - informative: Useful factual insights.
+   - emotional: Moving, heartfelt, or deeply relatable moments.
 
 ==================================================
 STRICT GROUNDING RULES:
@@ -128,7 +192,7 @@ STRICT GROUNDING RULES:
 2. Never invent words, quotes, or statements not in the transcript.
 3. The `start` and `end` timestamps must be exact timestamps chosen from the transcript lines above.
 4. The `transcript` field must contain the exact continuous words spoken between `start` and `end`.
-5. Ensure {min_dur:.0f}.0 <= (end - start) <= {max_dur:.0f}.0 for EVERY highlight!
+5. Ensure STRICTLY {min_dur:.1f} <= (end - start) <= {max_dur:.1f} for EVERY highlight!
 6. Do not create overlapping clips for the same moment.
 7. Return an empty array only if no meaningful {min_dur:.0f}-{max_dur:.0f}s highlight exists.
 
@@ -137,21 +201,21 @@ OUTPUT FORMAT (Return valid JSON only):
     "highlights": [
         {{
             "start": 13.16,
-            "end": 28.88,
+            "end": 51.88,
             "title": "Clear concise descriptive title",
-            "reason": "Why this 10-20s moment is engaging and works as a standalone short",
+            "reason": "Why this {min_dur:.0f}-{max_dur:.0f}s moment is engaging, matches user intent, and works as a standalone clip",
             "category": "motivational",
             "score": 9,
-            "transcript": "Exact continuous spoken words from 13.16s to 28.88s."
+            "transcript": "Exact continuous spoken words from 13.16s to 51.88s."
         }},
         {{
             "start": 116.18,
-            "end": 131.00,
+            "end": 162.40,
             "title": "Another standalone insight title",
-            "reason": "Why this moment provides immediate value in under 20 seconds",
+            "reason": "Why this {min_dur:.0f}-{max_dur:.0f}s moment delivers a complete hook and payoff",
             "category": "educational",
             "score": 8,
-            "transcript": "Exact continuous spoken words from 116.18s to 131.00s."
+            "transcript": "Exact continuous spoken words from 116.18s to 162.40s."
         }}
     ]
 }}
@@ -219,6 +283,55 @@ Return valid JSON only.
             reverse=True
         )
 
+    @staticmethod
+    def _collect_words_in_range(segments, start_idx, end_idx):
+        words = []
+        for idx in range(start_idx, end_idx + 1):
+            seg = segments[idx]
+            seg_words = seg.get("words") or []
+            if seg_words:
+                for w in seg_words:
+                    w_text = str(w.get("word", "")).strip()
+                    if w_text:
+                        words.append({
+                            "word": w_text,
+                            "start": float(w["start"]),
+                            "end": float(w["end"])
+                        })
+            else:
+                text = seg.get("text", "").strip()
+                if text:
+                    words.append({
+                        "word": text,
+                        "start": float(seg["start"]),
+                        "end": float(seg["end"])
+                    })
+        return words
+
+    @staticmethod
+    def _extract_transcript_in_bounds(segments, start_t, end_t):
+        parts = []
+        for seg in segments:
+            s_start = float(seg["start"])
+            s_end = float(seg["end"])
+            if s_end <= start_t or s_start >= end_t:
+                continue
+            seg_words = seg.get("words") or []
+            if seg_words:
+                for w in seg_words:
+                    w_start = float(w["start"])
+                    w_end = float(w["end"])
+                    mid = (w_start + w_end) / 2.0
+                    if start_t - 0.05 <= mid <= end_t + 0.05:
+                        w_text = str(w.get("word", "")).strip()
+                        if w_text:
+                            parts.append(w_text)
+            else:
+                text = seg.get("text", "").strip()
+                if text:
+                    parts.append(text)
+        return " ".join(parts).strip()
+
     def ground_highlights(self, highlights, transcript, min_duration=None, max_duration=None):
 
         segments = transcript.get("segments", [])
@@ -229,7 +342,11 @@ Return valid JSON only.
         max_dur = float(max_duration if max_duration is not None else self.max_duration)
         total_video_duration = float(transcript.get("duration", 0))
 
-        effective_min = min(min_dur, total_video_duration) if total_video_duration > 0 else min_dur
+        if total_video_duration > 0 and total_video_duration < min_dur:
+            print(
+                f"Video duration ({total_video_duration:.2f}s) is shorter than strict minimum clip duration ({min_dur:.2f}s). No valid clips possible."
+            )
+            return []
 
         continuation_words = {
             "who", "which", "that", "whose",
@@ -287,20 +404,20 @@ Return valid JSON only.
             first_index = matching_indices[0]
             last_index = matching_indices[-1]
 
-            # 1. EXPAND if duration is less than effective_min (target 10-20s)
+            # 1. EXPAND across segments if duration is strictly below min_dur
             while True:
                 cur_start = float(segments[first_index]["start"])
                 cur_end = float(segments[last_index]["end"])
                 cur_dur = cur_end - cur_start
 
-                if cur_dur >= effective_min - 0.5:
+                if cur_dur >= min_dur:
                     break
 
                 can_fwd = (last_index + 1 < len(segments)) and (
-                    (float(segments[last_index + 1]["end"]) - cur_start) <= max_dur + 1.0
+                    (float(segments[last_index + 1]["end"]) - cur_start) <= max_dur
                 )
                 can_bwd = (first_index > 0) and (
-                    (cur_end - float(segments[first_index - 1]["start"])) <= max_dur + 1.0
+                    (cur_end - float(segments[first_index - 1]["start"])) <= max_dur
                 )
 
                 if can_fwd and can_bwd:
@@ -317,70 +434,150 @@ Return valid JSON only.
                 else:
                     break
 
-            # 2. TRIM if duration exceeds max_dur
+            # 2. TRIM across segments if duration strictly exceeds max_dur
             while True:
                 cur_start = float(segments[first_index]["start"])
                 cur_end = float(segments[last_index]["end"])
                 cur_dur = cur_end - cur_start
 
-                if cur_dur <= max_dur + 0.5 or first_index >= last_index:
+                if cur_dur <= max_dur or first_index >= last_index:
                     break
 
                 trimmed_end_dur = float(segments[last_index - 1]["end"]) - cur_start
-                if trimmed_end_dur >= effective_min - 1.0:
+                if trimmed_end_dur >= min_dur:
                     last_index -= 1
                     continue
 
                 trimmed_start_dur = cur_end - float(segments[first_index + 1]["start"])
-                if trimmed_start_dur >= effective_min - 1.0:
+                if trimmed_start_dur >= min_dur:
                     first_index += 1
                     continue
 
                 last_index -= 1
 
-            # 3. CLEAN BOUNDARIES: Avoid starting on a continuation or ending on a preposition
+            # 3. CLEAN BOUNDARIES strictly within [min_dur, max_dur]
             if starts_with_continuation(segments[first_index]["text"]) and first_index > 0:
                 prev_start = float(segments[first_index - 1]["start"])
                 cur_end = float(segments[last_index]["end"])
-                if (cur_end - prev_start) <= max_dur + 1.0:
+                if (cur_end - prev_start) <= max_dur:
                     first_index -= 1
 
             if ends_with_dangling(segments[last_index]["text"]) and (last_index + 1 < len(segments)):
                 next_end = float(segments[last_index + 1]["end"])
                 cur_start = float(segments[first_index]["start"])
-                if (next_end - cur_start) <= max_dur + 2.0:
+                if (next_end - cur_start) <= max_dur:
                     last_index += 1
 
-            final_start = round(float(segments[first_index]["start"]), 3)
-            final_end = round(float(segments[last_index]["end"]), 3)
-            final_dur = round(final_end - final_start, 2)
+            final_start = float(segments[first_index]["start"])
+            final_end = float(segments[last_index]["end"])
+            if total_video_duration > 0:
+                final_start = max(0.0, final_start)
+                final_end = min(total_video_duration, final_end)
 
-            # Strict duration validation: must satisfy 10-20s (or video duration)
-            if total_video_duration >= effective_min and final_dur < (effective_min - 1.5):
+            # 4. WORD-LEVEL PRECISION FITTING for strict [min_dur, max_dur] bounds
+            cur_dur = final_end - final_start
+
+            # 4a. If too long (> max_dur), trim on word boundary (prefer punctuation)
+            if cur_dur > max_dur:
+                words = self._collect_words_in_range(segments, first_index, last_index)
+                valid_word_ends = [
+                    w for w in words
+                    if min_dur <= (w["end"] - final_start) <= max_dur
+                ]
+                punct_ends = [
+                    w for w in valid_word_ends
+                    if w["word"].endswith((".", "!", "?", ";"))
+                ]
+                if punct_ends:
+                    final_end = punct_ends[-1]["end"]
+                elif valid_word_ends:
+                    final_end = valid_word_ends[-1]["end"]
+                else:
+                    final_end = min(total_video_duration if total_video_duration > 0 else final_end, final_start + max_dur)
+
+            # 4b. If still short (< min_dur), extend into adjacent words without exceeding max_dur
+            cur_dur = final_end - final_start
+            if cur_dur < min_dur:
+                if last_index + 1 < len(segments):
+                    extra_fwd = self._collect_words_in_range(
+                        segments, last_index + 1, min(len(segments) - 1, last_index + 3)
+                    )
+                    fwd_candidates = [
+                        w for w in extra_fwd
+                        if min_dur <= (w["end"] - final_start) <= max_dur
+                    ]
+                    if fwd_candidates:
+                        punct_fwd = [
+                            w for w in fwd_candidates
+                            if w["word"].endswith((".", "!", "?", ";"))
+                        ]
+                        chosen = punct_fwd[0] if punct_fwd else fwd_candidates[0]
+                        final_end = chosen["end"]
+
+                cur_dur = final_end - final_start
+                if cur_dur < min_dur and first_index > 0:
+                    extra_bwd = self._collect_words_in_range(
+                        segments, max(0, first_index - 3), first_index - 1
+                    )
+                    bwd_candidates = [
+                        w for w in extra_bwd
+                        if min_dur <= (final_end - w["start"]) <= max_dur
+                    ]
+                    if bwd_candidates:
+                        final_start = bwd_candidates[-1]["start"]
+
+                # If speech is within 5s of min_dur and natural pause space exists without overlapping adjacent words
+                cur_dur = final_end - final_start
+                if cur_dur < min_dur and cur_dur >= (min_dur - 5.0):
+                    needed = min_dur - cur_dur
+                    next_limit = float(segments[last_index + 1]["start"]) if (last_index + 1 < len(segments)) else (total_video_duration if total_video_duration > 0 else final_end + needed)
+                    add_fwd = min(needed, max(0.0, next_limit - final_end))
+                    final_end += add_fwd
+                    needed -= add_fwd
+                    if needed > 0:
+                        prev_limit = float(segments[first_index - 1]["end"]) if first_index > 0 else 0.0
+                        add_bwd = min(needed, max(0.0, final_start - prev_limit))
+                        final_start -= add_bwd
+
+            if total_video_duration > 0:
+                final_start = max(0.0, final_start)
+                final_end = min(total_video_duration, final_end)
+
+            final_start = round(final_start, 3)
+            final_end = round(final_end, 3)
+            final_dur = round(final_end - final_start, 3)
+
+            # Compensate strictly for 1ms floating-point rounding
+            if min_dur - 0.005 <= final_dur < min_dur:
+                if total_video_duration <= 0 or (final_start + min_dur) <= total_video_duration:
+                    final_end = round(final_start + min_dur, 3)
+                    final_dur = round(final_end - final_start, 3)
+            elif max_dur < final_dur <= max_dur + 0.005:
+                final_end = round(final_start + max_dur, 3)
+                final_dur = round(final_end - final_start, 3)
+
+            # 5. STRICT BOUNDARY ENFORCEMENT: zero tolerance outside [min_dur, max_dur]
+            if final_dur < min_dur or final_dur > max_dur:
                 print(
-                    f"Skipping highlight '{highlight['title']}': duration {final_dur}s below minimum {effective_min}s."
+                    f"Skipping highlight '{highlight['title']}': strict duration {final_dur:.2f}s outside [{min_dur:.0f}s, {max_dur:.0f}s]."
                 )
                 continue
 
-            if final_dur > (max_dur + 1.5):
-                print(
-                    f"Skipping highlight '{highlight['title']}': duration {final_dur}s exceeds maximum {max_dur}s."
+            actual_transcript = self._extract_transcript_in_bounds(segments, final_start, final_end)
+            if not actual_transcript:
+                actual_segments = segments[first_index:last_index + 1]
+                actual_transcript = " ".join(
+                    seg["text"].strip() for seg in actual_segments
                 )
-                continue
-
-            actual_segments = segments[first_index:last_index + 1]
-            actual_transcript = " ".join(
-                seg["text"].strip() for seg in actual_segments
-            )
 
             grounded_hl = highlight.copy()
             grounded_hl["start"] = final_start
             grounded_hl["end"] = final_end
-            grounded_hl["duration"] = final_dur
+            grounded_hl["duration"] = round(final_dur, 2)
             grounded_hl["transcript"] = actual_transcript
             grounded.append(grounded_hl)
 
-        # 4. DEDUPLICATION & OVERLAP REMOVAL (> 50% overlap)
+        # 6. DEDUPLICATION & OVERLAP REMOVAL (> 50% overlap)
         unique_highlights = []
         grounded.sort(key=lambda h: h.get("score", 0), reverse=True)
 
@@ -490,14 +687,40 @@ Return JSON only:
 
         return verified
 
-    def detect(self, transcript, visual_analysis=None, min_duration=None, max_duration=None):
+    def detect(
+        self,
+        transcript,
+        visual_analysis=None,
+        min_duration=None,
+        max_duration=None,
+        user_prompt=None,
+        optimized_prompt=None,
+        video_title=""
+    ):
 
         min_dur = float(min_duration if min_duration is not None else self.min_duration)
         max_dur = float(max_duration if max_duration is not None else self.max_duration)
+        if min_dur > max_dur:
+            raise ValueError(f"min_duration ({min_dur}s) cannot exceed max_duration ({max_dur}s).")
+
         duration = float(transcript.get("duration", 0))
 
         if not transcript.get("segments"):
             raise ValueError("Transcript contains no speech segments.")
+
+        if optimized_prompt is None and user_prompt:
+            preview = " ".join(
+                seg.get("text", "").strip()
+                for seg in transcript.get("segments", [])[:15]
+            )
+            optimized_prompt = self.prompt_optimizer.optimize(
+                user_prompt=user_prompt,
+                min_duration=min_dur,
+                max_duration=max_dur,
+                video_title=video_title,
+                video_duration=duration,
+                transcript_preview=preview
+            )
 
         print("\nPreparing multimodal context...")
 
@@ -509,17 +732,25 @@ Return JSON only:
         else:
             print("No visual analysis supplied. Using transcript only.")
 
-        prompt = self.build_prompt(transcript, visual_analysis, min_dur, max_dur)
+        prompt = self.build_prompt(
+            transcript,
+            visual_analysis,
+            min_dur,
+            max_dur,
+            optimized_prompt=optimized_prompt
+        )
 
         print("\nSending context to Qwen3:4b...")
-        print(f"Target clip duration: {min_dur:.0f}s - {max_dur:.0f}s")
+        print(f"Strict clip duration boundary: {min_dur:.0f}s - {max_dur:.0f}s")
+        if optimized_prompt:
+            print(f"User clipping focus: {optimized_prompt.get('detected_intent', '')}")
         print("Analyzing speech for engaging standalone highlights...\n")
 
         result = self.llm.generate_json(prompt)
 
         highlights = self.validate_highlights(result, duration, min_dur, max_dur)
 
-        # Ground AI-generated highlights against actual Whisper segments and enforce duration bounds.
+        # Ground AI-generated highlights against actual Whisper segments and enforce strict duration bounds.
         highlights = self.ground_highlights(
             highlights,
             transcript,
@@ -536,6 +767,8 @@ Return JSON only:
             "video_duration": duration,
             "min_duration": min_dur,
             "max_duration": max_dur,
+            "user_prompt": optimized_prompt.get("raw_user_prompt") if optimized_prompt else user_prompt,
+            "optimized_prompt": optimized_prompt,
             "total_highlights": len(highlights),
             "highlights": highlights
         }
@@ -570,15 +803,27 @@ if __name__ == "__main__":
     parser.add_argument(
         "--min-duration",
         type=float,
-        default=10.0,
-        help="Minimum clip duration in seconds (default: 10.0)"
+        default=30.0,
+        help="Strict minimum clip duration in seconds (default: 30.0)"
     )
 
     parser.add_argument(
         "--max-duration",
         type=float,
-        default=20.0,
-        help="Maximum clip duration in seconds (default: 20.0)"
+        default=60.0,
+        help="Strict maximum clip duration in seconds (default: 60.0)"
+    )
+
+    parser.add_argument(
+        "--user-prompt",
+        default=None,
+        help="User's desired clip focus/type (e.g. 'comedy', 'educational tips')"
+    )
+
+    parser.add_argument(
+        "--prompt-file",
+        default=None,
+        help="Path to pre-optimized prompt JSON produced by prompt_optimizer.py"
     )
 
     args = parser.parse_args()
@@ -598,13 +843,21 @@ if __name__ == "__main__":
         print("\n===== LOADING VISUAL ANALYSIS =====")
         visual_analysis = detector.load_visual_analysis(args.visual)
 
+    optimized_prompt = None
+    if args.prompt_file:
+        print("\n===== LOADING OPTIMIZED PROMPT =====")
+        optimized_prompt = detector.load_json(args.prompt_file)
+
     print("\n===== MULTIMODAL AI HIGHLIGHT DETECTION =====")
 
     result = detector.detect(
         transcript,
         visual_analysis,
         min_duration=args.min_duration,
-        max_duration=args.max_duration
+        max_duration=args.max_duration,
+        user_prompt=args.user_prompt,
+        optimized_prompt=optimized_prompt,
+        video_title=Path(args.transcript).stem
     )
 
     print("\n===== DETECTED HIGHLIGHTS =====")

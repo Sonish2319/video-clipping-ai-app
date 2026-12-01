@@ -1,6 +1,6 @@
 # 🎬 LocalVideoAI — Local AI Video Clipping & Shorts Generator
 
-> **100% Local, Offline-Capable AI Pipeline** that transforms long-form videos or YouTube links into engaging **9:16 vertical shorts (10–20s)** with **B-roll composition** and **word-synced animated subtitles**, powered entirely by local models (**Faster-Whisper** + **Ollama**).
+> **100% Local, Offline-Capable AI Pipeline** that transforms long-form videos or YouTube links into engaging **9:16 vertical shorts (strictly 30s–60s)** tailored to your chosen clip style (Comedy, Educational, Motivational, Custom) with **B-roll composition** and **word-synced animated subtitles**, powered entirely by local models (**Faster-Whisper** + **Ollama**).
 
 ---
 
@@ -10,8 +10,9 @@
 
 Unlike cloud-dependent SaaS solutions, LocalVideoAI runs **completely on your local machine**:
 - **No API keys or cloud bills**: Powered by local Ollama models (`qwen3:4b` and `qwen3-vl:4b`) and local Faster-Whisper.
-- **YouTube Ingestion**: Download directly from YouTube with automatic quality capping (480p / 720p).
-- **Intelligent 10–20s Highlights**: AI grounds speech into complete, standalone thoughts without cutting sentences mid-clause.
+- **YouTube Ingestion & Clip Preference**: Download directly from YouTube (480p / 720p) and choose what kind of clips you want (Comedy, Educational, Motivational, Storytelling, Debate, Action, or Custom).
+- **Dynamic Prompt Optimization (`qwen3:4b`)**: Optimizes your clipping desire alongside the video's transcript context before merging it with the system editing prompt.
+- **Strict 30s–60s Highlights**: AI strictly enforces `30.0s <= duration <= 60.0s` boundaries using word-level Whisper timestamps without cutting sentences mid-clause.
 - **Dynamic Frame Interval**: Automatically scales frame sampling intervals based on video duration so local vision analysis stays fast without choking hardware.
 - **Visual B-Roll Integration**: Matches spoken moments with relevant visual shots and composes smooth B-roll cutaways.
 - **Animated Karaoke Subtitles**: Frame-by-frame word-level highlighted subtitles with automatic CJK/Japanese/Unicode font support.
@@ -74,9 +75,9 @@ Vision model inference on local hardware can bottleneck if too many frames are e
 - **20–30 mins video**: 45s–60s interval (~26–30 frames)
 - **> 30 mins video**: Automatically scales up to 120s interval
 
-### 3. Strict 10–20 Second Highlight Grounding
-- Prompts instruct `qwen3:4b` to strictly identify moments between **10.0s and 20.0s**.
-- Automated boundary refinement expands short clips across sentence boundaries and trims dangling prepositions or conjunctions (e.g., *"and"*, *"because"*, *"from"*).
+### 3. Strict 30s–60s Highlight Grounding & Dynamic Prompt Optimization
+- `PromptOptimizer` uses Ollama **`qwen3:4b`** to expand your desired clip type (e.g., *Comedy*, *Educational*, or *Custom*) together with the video's title and transcript opening into structured selection criteria.
+- `HighlightDetector` merges the **System Prompt** + **Optimized User Desire Prompt** and strictly enforces **`30.0s <= duration <= 60.0s`** (with word-level boundary alignment so clips never fall below 30s or exceed 60s).
 - Repetition suppression filters out Whisper noise hallucination loops (e.g. repetitive background chanting).
 
 ### 4. Word-by-Word Animated Subtitles
@@ -220,21 +221,22 @@ The application will download the video and automatically proceed through the en
 
 #### Download & Process from YouTube:
 ```powershell
-.\.venv\Scripts\python.exe main.py "https://www.youtube.com/watch?v=YOUR_VIDEO" --quality 720p --min-duration 10 --max-duration 20 --subtitle-mode animated
+.\.venv\Scripts\python.exe main.py "https://www.youtube.com/watch?v=YOUR_VIDEO" --quality 720p --prompt "comedy and funny banter" --min-duration 30 --max-duration 60 --subtitle-mode animated
 ```
 
 #### Process an Existing Local Video:
 ```powershell
-.\.venv\Scripts\python.exe main.py input\my_video.mp4 --min-duration 10 --max-duration 20 --subtitle-mode animated
+.\.venv\Scripts\python.exe main.py input\my_video.mp4 --prompt "educational tips" --min-duration 30 --max-duration 60 --subtitle-mode animated
 ```
 
 #### Command-Line Arguments:
 - `video`: Optional positional argument (YouTube URL or path to local file).
 - `--url`: YouTube URL to download.
 - `--quality`: Download quality: `720p` (default) or `480p`.
+- `--prompt` / `--clip-type`: Desired clip type or custom focus (if omitted interactively, you will be asked).
 - `--interval`: Sampling interval in seconds (`0` for auto-calculation based on video length).
-- `--min-duration`: Minimum clip length in seconds (default: `10.0`).
-- `--max-duration`: Maximum clip length in seconds (default: `20.0`).
+- `--min-duration`: Strict minimum clip length in seconds (default: `30.0`).
+- `--max-duration`: Strict maximum clip length in seconds (default: `60.0`).
 - `--subtitle-mode`: Subtitle style: `animated` (default) or `standard` (static SRT).
 
 ---

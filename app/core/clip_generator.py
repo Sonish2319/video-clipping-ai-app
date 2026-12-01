@@ -101,6 +101,9 @@ class ClipGenerator:
 
         video_duration = float(metadata["duration"])
 
+        min_dur = highlights.get("min_duration")
+        max_dur = highlights.get("max_duration")
+
         generated_clips = []
 
         for index, highlight in enumerate(
@@ -110,9 +113,18 @@ class ClipGenerator:
 
             start = float(highlight["start"])
             end = float(highlight["end"])
+            dur = round(end - start, 3)
 
             if start < 0 or end <= start:
                 print(f"Skipping invalid highlight #{index}")
+                continue
+
+            if min_dur is not None and dur < float(min_dur):
+                print(f"Skipping highlight #{index}: duration {dur:.2f}s < strict min {float(min_dur):.2f}s")
+                continue
+
+            if max_dur is not None and dur > float(max_dur):
+                print(f"Skipping highlight #{index}: duration {dur:.2f}s > strict max {float(max_dur):.2f}s")
                 continue
 
             if end > video_duration:
