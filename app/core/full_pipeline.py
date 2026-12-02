@@ -27,7 +27,9 @@ class FullVideoPipeline:
         max_duration=60.0,
         subtitle_mode="animated",
         quality="720p",
-        user_prompt=None
+        user_prompt=None,
+        dynamic_edit=True,
+        encoder="auto"
     ):
 
         self.project_root = Path(__file__).resolve().parents[2]
@@ -49,6 +51,8 @@ class FullVideoPipeline:
             )
         self.subtitle_mode = subtitle_mode
         self.user_prompt = user_prompt
+        self.dynamic_edit = bool(dynamic_edit)
+        self.encoder = encoder
 
         self.core_dir = self.project_root / "app" / "core"
         self.output_dir = self.project_root / "output"
@@ -277,6 +281,8 @@ class FullVideoPipeline:
             "min_duration": self.min_duration,
             "max_duration": self.max_duration,
             "user_prompt": self.user_prompt,
+            "dynamic_edit": self.dynamic_edit,
+            "encoder": self.encoder,
             "status": status,
             "started_at": self.started_at,
             "completed_at": datetime.now().isoformat(),
@@ -477,18 +483,28 @@ class FullVideoPipeline:
 
             self.verify_file(self.selected_visuals_path)
 
-            # 8. Clip generation, B-roll, formatting and subtitles
+            # 8. Clip generation, B-roll, formatting, dynamic editing and subtitles
+
+            clip_args = [
+                self.video_path,
+                self.transcript_path,
+                self.selected_visuals_path,
+                "--subtitle-mode",
+                self.subtitle_mode,
+                "--encoder",
+                self.encoder,
+            ]
+            if self.prompt_path.exists():
+                clip_args.extend(["--prompt-file", self.prompt_path])
+            if self.user_prompt:
+                clip_args.extend(["--user-prompt", self.user_prompt])
+            if not self.dynamic_edit:
+                clip_args.append("--no-dynamic-edit")
 
             self.run_command(
                 "Final clip production",
                 "clip_pipeline.py",
-                [
-                    self.video_path,
-                    self.transcript_path,
-                    self.selected_visuals_path,
-                    "--subtitle-mode",
-                    self.subtitle_mode
-                ]
+                clip_args
             )
 
             final_results = (
@@ -601,6 +617,19 @@ if __name__ == "__main__":
         help="Subtitle style to merge into final clips: 'animated' (word-by-word highlighted) or 'standard' (static SRT). Default: animated"
     )
 
+    parser.add_argument(
+        "--no-dynamic-edit",
+        action="store_true",
+        help="Disable the AI Dynamic Video Editing Engine (zooms, SFX, music, VFX)"
+    )
+
+    parser.add_argument(
+        "--encoder",
+        choices=["auto", "amf", "cpu"],
+        default="auto",
+        help="Video encoder preference: auto (uses AMD AMF if available), amf, or cpu (libx264)"
+    )
+
     args = parser.parse_args()
 
     from video_downloader import VideoDownloader
@@ -619,7 +648,9 @@ if __name__ == "__main__":
         min_duration=args.min_duration,
         max_duration=args.max_duration,
         subtitle_mode=args.subtitle_mode,
-        user_prompt=resolved_prompt
+        user_prompt=resolved_prompt,
+        dynamic_edit=not args.no_dynamic_edit,
+        encoder=args.encoder
     )
 
     pipeline.run()

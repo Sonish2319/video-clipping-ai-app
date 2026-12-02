@@ -38,7 +38,7 @@ flowchart TD
     H --> I["Visual Frame Analyzer\n(Ollama qwen3-vl:4b)"]
     I --> J["Visual Scene Context\n(output/visual_analysis/*.json)"]
     
-    G --> K["Multimodal Highlight Detector\n(Ollama qwen3:4b, 10s-20s bounds)"]
+    G --> K["Multimodal Highlight Detector\n(Ollama qwen3:4b, 30s-60s strict bounds)"]
     J --> K
     
     K --> L["Candidate Highlights\n(output/highlights/*.json)"]
@@ -48,10 +48,11 @@ flowchart TD
     
     N --> O["Clip Pipeline Engine"]
     
-    O --> P1["1. Cut Highlight Clips\n(FFmpeg stream copy)"]
+    O --> P1["1. Cut Highlight Clips\n(FFmpeg)"]
     P1 --> P2["2. B-Roll Composition\n(Visual frame overlay)"]
     P2 --> P3["3. 9:16 Vertical Formatter\n(Blurred background padding)"]
-    P3 --> P4["4. Animated Subtitle Burner\n(Word-by-word active highlight)"]
+    P3 --> P35["3.5 Dynamic Editing Engine (app/editing)\n(qwen3:4b Edit Plan -> Zooms, Color/VFX, SFX & Ducked Music)"]
+    P35 --> P4["4. Animated Subtitle Burner\n(Word-by-word active highlight)"]
     
     P4 --> Q["🎉 Final Production Shorts\n(output/final/<video_name>/*.mp4)"]
 ```
@@ -85,7 +86,14 @@ Vision model inference on local hardware can bottleneck if too many frames are e
 - Active word highlighting with subtle scale bounce and outline drop-shadow.
 - Multi-lingual font fallback: automatically detects CJK/Japanese characters and loads system fonts (`Yu Gothic Bold`, `MS Gothic`, `Meiryo`) to prevent missing glyphs or boxes.
 
-### 5. Windows & Local Hardware Hardening
+### 5. AI-Powered Dynamic Video Editing Engine (`app/editing/`)
+- **AI Edit Planning (`qwen3:4b`)**: Generates a structured JSON editing plan per clip tailored to category (`comedy`, `educational`, `motivational`, `storytelling`, `debate`, `action`, `custom`) and user desire, with strict timestamp/cooldown validation.
+- **Dynamic Zooms**: Smooth zoom-in/out, quick punch-ins, and dramatic zooms via jitter-free FFmpeg `crop`+`scale` expressions.
+- **Professional Visual FX**: Category color grading, subtle vignettes, intro/outro transitions (`fade`, `whip_blur`, `flash_cut`), flashes, motion blur, and optional speed ramps with exact subtitle timestamp remapping.
+- **Intelligent SFX & Voice-Ducked Music**: Places SFX (`boing`, `pop`, `record_scratch`, `impact`, `whoosh`, `swoosh`, `cinematic_impact`, `ambient_riser`) + loops mood-matched music with `sidechaincompress` automatic speech ducking (supports custom files in `assets/sfx/` & `assets/music/` plus built-in procedural offline WAV synthesis).
+- **Hardware Acceleration**: Supports AMD Radeon **`h264_amf`** GPU encoding (`--encoder auto|amf|cpu`) with automatic `libx264` fallback.
+
+### 6. Windows & Local Hardware Hardening
 - Reconfigured standard I/O streams with UTF-8 encoding and `errors="replace"` to eliminate `UnicodeEncodeError: 'charmap'` crashes on Windows.
 - Increased local Ollama timeout to **600 seconds** (10 minutes) with optimized context cache (`num_ctx=8192`) to prevent timeout aborts on 15+ minute videos.
 
@@ -110,26 +118,35 @@ Vision model inference on local hardware can bottleneck if too many frames are e
 ```text
 LocalVideoAI/
 ├── app/
-│   └── core/
-│       ├── animated_subtitle_renderer.py   # Word-synced animated subtitle renderer
-│       ├── audio_processor.py              # Audio extraction & Faster-Whisper transcription
-│       ├── broll_composer.py               # B-roll cutaway overlay composer
-│       ├── clip_generator.py               # Sub-clip extraction via FFmpeg
-│       ├── clip_pipeline.py                # Formatting, B-roll, and subtitle pipeline
-│       ├── frame_analyzer.py               # Vision analysis via Ollama qwen3-vl:4b
-│       ├── frame_sampler.py                # Dynamic duration-based frame extraction
-│       ├── full_pipeline.py                # End-to-end master pipeline coordinator
-│       ├── highlight_detector.py           # 10-20s AI highlight detector & grounder
-│       ├── llm_client.py                   # Local Ollama HTTP JSON client (with 600s timeout)
-│       ├── subtitle_burner.py              # Standard SRT subtitle burner
-│       ├── subtitle_generator.py           # SRT and JSON subtitle generator
-│       ├── video_downloader.py             # yt-dlp YouTube video downloader (480p/720p)
-│       ├── video_formatter.py              # 9:16 vertical crop & blurred padding
-│       ├── video_processor.py              # Video probe and metadata helpers
-│       ├── vision_client.py                # Base64 Ollama Vision client
-│       ├── visual_enricher.py              # Maps visual frames to highlight moments
-│       ├── visual_relevance.py             # Evaluates visual topic/context match
-│       └── visual_selector.py              # Selects optimal diverse frames for B-roll
+│   ├── core/
+│   │   ├── animated_subtitle_renderer.py   # Word-synced animated subtitle renderer
+│   │   ├── audio_processor.py              # Audio extraction & Faster-Whisper transcription
+│   │   ├── broll_composer.py               # B-roll cutaway overlay composer
+│   │   ├── clip_generator.py               # Sub-clip extraction via FFmpeg
+│   │   ├── clip_pipeline.py                # Formatting, B-roll, editing, and subtitle pipeline
+│   │   ├── frame_analyzer.py               # Vision analysis via Ollama qwen3-vl:4b
+│   │   ├── frame_sampler.py                # Dynamic duration-based frame extraction
+│   │   ├── full_pipeline.py                # End-to-end master pipeline coordinator
+│   │   ├── highlight_detector.py           # 30-60s AI highlight detector & strict grounder
+│   │   ├── llm_client.py                   # Local Ollama HTTP JSON client (with 600s timeout)
+│   │   ├── prompt_optimizer.py             # qwen3:4b user prompt optimizer
+│   │   ├── subtitle_burner.py              # Standard SRT subtitle burner
+│   │   ├── subtitle_generator.py           # SRT and JSON subtitle generator
+│   │   ├── video_downloader.py             # yt-dlp YouTube video downloader (480p/720p)
+│   │   ├── video_formatter.py              # 9:16 vertical crop & blurred padding
+│   │   ├── video_processor.py              # Video probe and metadata helpers
+│   │   ├── vision_client.py                # Base64 Ollama Vision client
+│   │   ├── visual_enricher.py              # Maps visual frames to highlight moments
+│   │   ├── visual_relevance.py             # Evaluates visual topic/context match
+│   │   └── visual_selector.py              # Selects optimal diverse frames for B-roll
+│   └── editing/
+│       ├── audio_assets.py                 # User assets loader + procedural WAV synthesizer
+│       ├── audio_mixer.py                  # SFX adelay + sidechain-ducked music mixer
+│       ├── edit_planner.py                 # qwen3:4b edit plan generator & strict validator
+│       ├── editing_engine.py               # Dynamic editing orchestrator
+│       ├── style_profiles.py               # Category editing rules & allowlists
+│       ├── visual_effects.py               # Color grade, vignette, VFX, speed ramps & sync
+│       └── zoom_effects.py                 # Smooth zoom-in/out/punch-in expressions
 ├── input/                                  # Downloaded & source videos
 ├── logs/                                   # Full pipeline run logs
 ├── output/

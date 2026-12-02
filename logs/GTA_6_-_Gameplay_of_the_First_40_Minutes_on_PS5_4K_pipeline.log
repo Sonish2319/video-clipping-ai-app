@@ -1,0 +1,666 @@
+2026-12-02 11:56:26,430 | INFO | Dynamic frame interval selected: 85s (video duration: 2548.8s)
+2026-12-02 11:56:26,431 | INFO | ============================================================
+2026-12-02 11:56:26,432 | INFO | STARTING: Audio transcription
+2026-12-02 11:56:26,432 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\audio_processor.py D:\AI Journey\LocalVideoAI\input\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K.mp4
+2026-12-02 11:59:07,315 | INFO | 
+===== AUDIO EXTRACTION =====
+Audio extracted: D:\AI Journey\LocalVideoAI\output\audio\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K.wav
+
+===== SPEECH TRANSCRIPTION =====
+Loading Whisper Small INT8 model...
+Whisper model loaded.
+Starting transcription...
+[0.00s - 5.94s] Again. Mm-hmm. You can look out there all day girl ain't nothing gonna change
+[14.04s - 14.68s] Really?
+[15.28s - 17.70s] They're late. Yeah, damn
+[17.70s - 33.60s] I won't make them show no faster. Oh, you still doing that lay one on me
+[34.18s - 38.78s] Clue is planet of love ain't this planet. That's for damn sure
+[46.47s - 55.11s] Camino. All right, come on
+[56.27s - 58.71s] Finally about fucking time
+[60.49s - 66.57s] You know, why is everything running so late? Shit, you ever heard council rains got canned. Oh shit
+[66.57s - 70.89s] So what they got me with now? Somebody named gates. I don't know anything about her
+[70.89s - 75.25s] Yeah, he didn't get caught for bringing. No, no, we're good where it is
+[75.25s - 78.55s] He got caught counseling with his hands down and they made his pants. Oh
+[78.98s - 79.63s] 30 fuck
+[82.37s - 84.57s] Hold up a minute seriously
+[85.97s - 88.27s] Yeah, okay, let me see that phone for a minute
+[90.53s - 91.85s] What? Oh, yeah
+[94.17s - 95.85s] In a half a G a blow
+[98.61s - 101.09s] They will pick you up for fucking anything
+[109.65s - 110.77s] Oh, yeah
+[120.31s - 122.11s] Because girl was walking funny
+[128.07s - 135.65s] Yeah, so I called around a little on gates you ain't the only one asking so what's up
+[136.47s - 137.39s] Stephanie gates
+[141.28s - 144.30s] Been under the job 10 years real by the book
+[144.96s - 146.88s] That's all I got great
+[147.90s - 148.42s] Minos
+[150.04s - 150.56s] Yeah
+[155.04s - 157.16s] Keep it straight don't fuck around
+[158.96s - 165.64s] Yeah, and heard they don't got too much of a sense of humor there County, so don't get cute. Yep, don't get cute
+[166.18s - 166.70s] Okay
+[167.96s - 170.48s] See a Camino's here send her in. Thanks
+[174.80s - 176.38s] Lucia Camino's sure
+[176.96s - 183.74s] Take a seat. Do you mind if I call you Lucia or is there another name you prefer?
+[184.66s - 186.22s] Lucia is fine. Okay
+[187.36s - 187.80s] Lucia
+[188.60s - 189.34s] I'm Stephanie
+[190.18s - 191.58s] Do you know why you're here?
+[192.16s - 196.46s] Bad luck. I guess no, I mean in here with me
+[197.38s - 198.54s] You filled out a form
+[199.54s - 199.98s] Yeah
+[200.72s - 202.90s] Convicts talk, so what have they been saying?
+[203.56s - 207.98s] They're saying that you locked up more of us than you can handle and now you gotta let some of us go
+[207.98s - 212.44s] Not quite let you go. It's a supervised release program
+[212.96s - 217.28s] Home detention electronic monitoring the county's looking to free up some beds
+[217.94s - 220.02s] You could be eligible for the trial
+[220.76s - 221.96s] Oh, what have I got to do?
+[222.56s - 225.48s] You just need to help me understand you. Okay?
+[226.04s - 228.46s] First question. How did you get in trouble?
+[228.98s - 233.10s] Same thing that happened to everyone else in here. I had a shitty day
+[233.82s - 234.96s] Oh fucking stupid
+[235.44s - 241.56s] So it wasn't premeditated. No, I was in the coffee shop. My whole life was falling apart and
+[243.22s - 250.00s] I got a sign. Hey
+[250.86s - 255.86s] Hey, I just realized that I left my money in my car. So if you could just but you know how I'm not going anywhere
+[255.86s - 261.70s] It's just me two minutes. Hey, where are you?
+[262.78s - 263.70s] Got it
+[264.54s - 283.57s] Just the money hands up some fucking stick a moment
+[297.05s - 297.53s] Don't
+[297.53s - 299.51s] You cash in the counter right fucking now
+[301.27s - 302.13s] Fuck up
+[302.13s - 305.05s] Take it
+[314.17s - 319.75s] You're done. You're done to the fuck out. Oh shit. Yo chill come down girl
+[325.71s - 326.85s] Stay down
+[326.85s - 330.65s] Stay back. Don't let me stop shooting
+[361.70s - 363.88s] Late-time fucking perfect
+[376.80s - 377.12s] What
+[377.12s - 383.10s] Okay, okay, I got to get back to the coffee shop. It's right there. I gotta I gotta get back
+[384.54s - 387.38s] No, wait, no, I said wait. I gotta get back there
+[388.28s - 392.28s] I gotta get back to the coffee shop. You don't understand. I gotta get back
+[394.95s - 398.67s] What's she saying something like a coffee shop she left something behind
+[399.37s - 405.15s] Copy. Yeah, copy that copy. We're here. Oh, yeah, we've been calling you. She just walked out and left it here
+[405.15s - 409.01s] We don't know what to do with this. You know, I got free hallways burning back. Yeah, we have the baby
+[409.01s - 413.45s] I'm gonna need a CPS officer here right away. Are you gonna be able to take it away from us?
+[413.55s - 417.03s] I mean, we're not running a daycare here calling you. Okay. I call child welfare
+[417.03s - 423.99s] They're gonna send someone as soon as they can in the meantime. You're just gonna have to hold tight. I
+[423.99s - 428.67s] Do I honey, you don't know how many bids we need to free up
+[430.07s - 431.39s] If you let me out
+[432.53s - 434.37s] supervised release or whatever
+[435.53s - 437.51s] Does that mean I get the most back
+[438.69s - 440.35s] Custody of your son is a different matter
+[441.15s - 446.19s] That's the case with the Department of Children and Families. I don't think you'll get visitation right away
+[446.19s - 451.99s] But reintegrating yourself into the community showing that you can be a part of society a home a job
+[451.99s - 454.61s] Those are all steps in the right direction
+[455.93s - 457.33s] I see on your form
+[457.99s - 462.75s] You've put the father's address as your intended residence at Jason Duvall. Yeah
+[463.45s - 466.91s] He's got a record. Are you sure that's the best place for you?
+[467.69s - 473.92s] To start your new life. I hear what you're saying
+[474.82s - 477.94s] But this was a wake-up call for the both of us
+[480.41s - 481.11s] He's straight
+[482.17s - 483.11s] Best behavior
+[484.05s - 508.72s] No more stupid shit. That is what I'm telling you man
+[508.72s - 514.46s] They are all in on this shit check the transit logs every yacht files and report man
+[514.46s - 517.22s] I could show you they have all been on there. Whoa
+[517.94s - 522.94s] Beer no, I don't want a beer. I'm done drinking. Of course. I want a fucking beer all of the man
+[523.46s - 523.94s] politicians
+[524.70s - 525.18s] actors
+[525.80s - 527.66s] you know billionaires that
+[527.66s - 530.10s] Funny fat dude from dad mom
+[530.10s - 536.62s] Everyone as soon as you get like a little bit famous like when people start shouting your name on the street when they're like
+[536.62s - 543.78s] Give me something. I want something that you have man. That's when it happens. Okay, they invite you on the yacht and bam
+[543.78s - 549.14s] You are immediately part of their free club. Who invites you on? Oh come on, bro
+[549.14s - 553.80s] The IAA the FIB the CC global poll
+[553.80s - 560.52s] Fucking clock and belt chicken the psychopaths are in charge man get used to it
+[560.52s - 566.60s] I mean do I actually think that Andrew node is harvesting shit at his waste treatment plant to steal?
+[566.62s - 573.69s] My DNA we are just
+[575.13s - 576.39s] Moments away gentlemen
+[577.09s - 581.97s] Stay close behind me boys. Come on. Let's go man. Okay?
+[582.67s - 585.29s] Okay, you drive follow hook. Let's go
+[592.79s - 597.73s] Hey, hey, whatever happens, I am not diving in there. It's gross
+[597.73s - 604.21s] Plus sharks and barracudas, and you know, I just can't I won't so don't ask
+[604.21s - 609.37s] Hey, slow it down or I'm gonna miss it. Oh
+[609.37s - 622.64s] Shit missed it. That's it now forward
+[638.76s - 645.29s] What story you looking at for tribes in case we get busted with all this stuff just keep your eyes open and we won't
+[648.63s - 651.83s] There's gonna be some high shit seagulls in a minute, bro
+[663.69s - 667.25s] I could use the new world dose as soon as we get off this boat
+[673.38s - 680.11s] That's all brick. Okay. It's right there. Just just line me up. Okay
+[698.93s - 703.01s] Hey, how's that chick ears man inmate 69, what's her name?
+[703.79s - 707.13s] You shut the fuck up and hook us a brick you are uptight bro
+[707.13s - 713.29s] You better call her and book in a conjugal because I'm getting some pent up vibes over here girl. Okay
+[718.03s - 730.82s] There it is right there hey, you got a ease up for me to hook it
+[732.02s - 732.86s] Just a little
+[736.32s - 742.50s] Boom all right. Nice. That's all of them bro. We're good
+[744.59s - 745.05s] Hey
+[746.73s - 751.31s] Bob's away, and I'm touching that I need you with me while I make this delivery
+[751.31s - 757.81s] That's all one of these little islands over here. These dumbasses ain't gonna know we took a taste of that putt
+[757.81s - 764.85s] But just in case they're trying to think funny find a spot near the dock stay close and stay quiet
+[764.85s - 769.93s] Okay, get that I need all eyes on me until I'm on my way out
+[769.93s - 771.97s] First with that we'll hang around
+[778.05s - 785.91s] All right, come take the wheel dude. You're getting that crazy look in your eyes. Just be quiet Donny's up shit
+[785.91s - 787.49s] It's about to go down
+[802.96s - 806.20s] What I said you're late. We expected you hours ago
+[807.30s - 812.00s] Well, I must still be living on that sweet island time compadre
+[812.00s - 818.09s] You got the moolah what happened to you
+[820.65s - 824.09s] Nothing talking shaving accident. He's powder
+[825.21s - 828.23s] We're gonna have to count this I want you to call the
+[828.75s - 833.51s] Dominicans double-check come with us. No, you don't need to do this guys. Well, I
+[834.65s - 835.73s] Said come with us
+[836.57s - 842.97s] Sit tight to check on a couple things. Come on check on a couple of things. That's right
+[843.47s - 850.35s] Yeah, I don't see the money. It's just one foot in front of the other come on some people ain't gonna be too happy about this
+[851.85s - 853.41s] Fuck can't hit him from the front
+[853.95s - 859.87s] Let's find a sideway in why are we doing either of those things? They grabbed Donnie taking him somewhere. What?
+[860.49s - 860.89s] Seriously
+[861.75s - 865.11s] All right, I guess we're doing this pull up somewhere. I can get on
+[865.73s - 866.51s] Fuck me
+[867.59s - 868.83s] Hey, you know what?
+[868.83s - 874.67s] Let's not let's just head back and say the fuck out of this. He's talking about they got Donnie
+[874.67s - 879.07s] I don't want to get involved with those guys man. They like piss blood and torture baby animals
+[879.07s - 884.05s] Well, you want to tell Brian we saw everything and backed off screw Brian. We don't need to do this
+[884.05s - 887.97s] Let's just tell him that we didn't see shit. I have fucked that. We got to come back with something
+[888.79s - 891.41s] We are not getting paid enough for this man
+[892.65s - 893.85s] Is that gun still back there?
+[898.50s - 899.30s] Okay, so
+[899.30s - 903.92s] So what we're just gonna we're just gonna what I'll go get Donnie
+[904.74s - 907.10s] Don't get out of the boat. Never get out of the boat
+[908.12s - 909.50s] Absolutely goddamn right
+[910.38s - 916.04s] Cal sorry. Okay. All right. Just just tell me as soon as you got him. Okay, and haul ass man
+[926.87s - 928.81s] Y'all out hunting this morning
+[935.60s - 937.38s] Radio tower still giving you problems
+[938.10s - 939.32s] That's your serious hardware
+[939.82s - 944.00s] Like about it. I could probably get it tuned up for you while I'm here. No charge of course
+[944.56s - 954.64s] Hey, you still got those tigers. Come on. You dragged me all the way with the camp to this tiny little shag next to the turbine
+[955.60s - 957.34s] Hey, you talking to somebody?
+[957.96s - 960.02s] Yeah, motherfucker. I'm talking to you
+[960.02s - 968.06s] I said we're on the west side of the camp and I'm in a tiny little shag next to the turbine from what I could see in here
+[968.06s - 974.30s] In the shot shit. He's talking to somebody get that thing out of his ear. No, no
+[976.18s - 991.87s] You got Donnie in a shit
+[992.63s - 994.61s] They let him off. I'm gonna be pissed
+[995.29s - 996.33s] You can cry
+[998.45s - 999.59s] Get out of here
+[1026.67s - 1027.23s] Nice
+[1027.23s - 1037.59s] Donnie what the fuck get my hands come on get me out of this Donnie you fucking motherfucker
+[1059.56s - 1060.16s] Oh
+[1060.86s - 1061.78s] Yeah, hey
+[1062.64s - 1066.70s] Something something might come in handy. Come on. We've got a haul ass. Let's go
+[1073.93s - 1077.05s] Leave the way Padre. We all shit brown
+[1077.65s - 1083.16s] You move by move man. You'll make Padre
+[1085.76s - 1087.40s] Best watch your backs
+[1088.56s - 1090.78s] We go quiet and steady
+[1090.78s - 1097.30s] I mean, there's cash in the trailer over there. I know it. So what's enough to make Donnie side worth it?
+[1098.44s - 1098.88s] shit
+[1103.14s - 1104.60s] Like we can make it
+[1108.76s - 1112.16s] Reckon your bladder, I think we can make it to like that do run
+[1121.60s - 1123.04s] Fucking crawling everywhere
+[1137.52s - 1146.20s] I think we might just make it out just wait a second. Keep your head off work tooling up. They got all kinds of shit in here
+[1153.84s - 1157.84s] There's more of them. Are you ready? Wait
+[1160.86s - 1165.44s] I'll blow your brains out all over this water. You keep running your mouth
+[1170.20s - 1173.98s] Catch that buck in the end. Yeah, I got a skin the head out. Let's keep moving
+[1174.72s - 1178.68s] Don't get too excited. Yeah, I'm out of here you bastards
+[1182.04s - 1183.08s] Come on
+[1184.04s - 1187.22s] Let's go gotta go go get the plane
+[1187.34s - 1208.31s] Let's go
+[1209.11s - 1210.03s] You're up
+[1210.03s - 1211.67s] I'm just guys 10
+[1212.45s - 1221.09s] I want to breathe that good air get us up there
+[1224.37s - 1229.07s] Only fucking kids should bring the cash man. Got us paid
+[1230.89s - 1234.49s] I'm letting you know that he's room for improvement take note
+[1237.97s - 1241.81s] We have a lot less to explain crying a
+[1241.81s - 1243.27s] None of this happened
+[1244.37s - 1244.85s] That
+[1249.13s - 1253.41s] Yeah, I didn't think about it like that. I was just trying to save your ass. Oh, yeah
+[1253.41s - 1257.27s] Well, let me ask you this even thought about what you're gonna
+[1260.45s - 1263.85s] Whoo, thanks taking too many hits. Hell. No
+[1266.33s - 1272.89s] Right, baby. She's fine. Right. Let's just head back Brian. She'll get us there. Hey, thanks Cal
+[1273.37s - 1279.17s] Yeah, right. Tell him to stay the fuck out of the way and keep his mouth shut
+[1280.57s - 1284.73s] Worth no, we're fine. It's fine. We're fine
+[1286.05s - 1290.91s] Well shit time to show me those skills get this baby bird's feet wet
+[1300.54s - 1302.56s] He's awful little come on
+[1304.93s - 1307.49s] Easy. I said fucking easy
+[1310.17s - 1311.93s] Okay looking good
+[1328.29s - 1333.35s] Not exactly close now all the way. Yes, it's a long taxi
+[1334.27s - 1338.69s] All right, here we go. Just cruise on over pull up next to the guy
+[1338.69s - 1340.79s] Let Brian know we're home
+[1343.25s - 1366.42s] Here we go. What we don't just a skim a couple of points. How do I look?
+[1367.30s - 1368.72s] Yeah, you got a little
+[1369.72s - 1374.04s] Yeah, don't worry. You look great. What the fuck ever just get out
+[1379.07s - 1385.49s] Okay, look just follow my lead. Okay, don't say anything
+[1386.55s - 1389.71s] Starting now just remember who you work for
+[1389.71s - 1395.05s] They work for Brian. No, you fucking you know, we're coming back with our dicks in our fucking hands
+[1395.05s - 1396.39s] You ain't getting paid by nobody bud
+[1397.53s - 1398.07s] Hey
+[1399.47s - 1400.01s] What?
+[1404.07s - 1410.05s] You're fine. You're skinny, but everyone knows rednecks like a fuller figure. I'm fucked really. Yeah
+[1410.65s - 1411.29s] Fucked hard
+[1412.45s - 1418.83s] Come on, man. I'll give you a ride. Hey look thank fuck you radio because as soon as I heard gunshots
+[1418.83s - 1423.41s] I had the bail. Hey, don't worry. This is not the job. I signed up for not even close
+[1423.41s - 1429.43s] I was seeing like way more beer way less guns. Maybe even some shit. You know, I know
+[1430.35s - 1439.20s] Don't overthink it man. We're good. Is this truck still drive? I mean it looks kind of beat
+[1439.20s - 1445.56s] You're not gonna get it fixed up over joey's maybe every time I guess they know it ain't stolen when you pull up at the prison
+[1446.78s - 1448.14s] Another day in paradise, huh?
+[1448.66s - 1449.92s] Yeah, I've seen worse
+[1449.92s - 1456.88s] Seriously, how worried do I have to be or the rednecks like you've been naughty boys pissed or they like I will chase you
+[1456.88s - 1457.88s] To the end of earth pissed
+[1459.14s - 1464.32s] Go to the gun shop tomorrow. I'll make sure I can handle either way. Okay. Yeah, so that's
+[1464.32s - 1465.06s] I'm gonna
+[1466.70s - 1469.66s] Can we give back the coke can't give back the coke
+[1470.42s - 1476.52s] Honey could have been tiger food, man. At least let them sell the shit tiger food. You say I heard stories. They had a tiger
+[1476.52s - 1479.00s] I think they got a few still
+[1488.22s - 1494.06s] Still living with your sister and her husband. Yeah, man. We reached an understanding though
+[1494.06s - 1500.00s] She pays the bills and I don't invite anyone over after midnight. I don't know it works. It's fine
+[1500.60s - 1501.04s] I
+[1505.65s - 1506.65s] Pull up wherever
+[1512.73s - 1527.61s] Alright, yeah, hey, I'm not made for this shit
+[1529.29s - 1530.41s] I don't know man
+[1531.45s - 1536.15s] Bro just be safe. Okay all the guys I met around here. You're
+[1536.93s - 1541.84s] You're the only one who's not a complete piece of shit. Thanks, man
+[1542.58s - 1708.72s] Yana, buddy. His call is subject to monitoring and recording
+[1709.58s - 1710.14s] Hey
+[1712.10s - 1713.38s] Yeah, I'm here
+[1714.06s - 1716.24s] You in trouble that you're calling tomorrow
+[1717.02s - 1720.56s] You're never gonna fucking believe this. They might be letting me out
+[1721.46s - 1722.02s] What?
+[1722.92s - 1724.04s] over crowding
+[1724.66s - 1725.92s] There's a new program
+[1726.68s - 1727.84s] Girls gonna be free
+[1729.10s - 1729.66s] Shit
+[1730.24s - 1737.14s] Look, that's I told you you do your time. Keep your head down. Don't have to shank anyone. Don't even joke
+[1737.78s - 1739.08s] But can you believe this?
+[1740.14s - 1741.12s] It's still processing
+[1741.96s - 1745.70s] There's still paperwork to do, but the woman said I'm like a lock
+[1747.02s - 1750.46s] Hey, you gonna use all your phone time if you let me
+[1751.42s - 1756.42s] You need to get your dick sucked bitch. You know what keep doing that group work. Oh, it's working great
+[1757.18s - 1757.62s] You
+[1758.76s - 1764.52s] Got a problem over there. Oh good. It's gonna take more than that skank to put me in a bad mood today
+[1765.40s - 1768.52s] So you still got that place for me to stay. Yeah
+[1769.48s - 1774.22s] Yeah, I got a place any idea when oh, I don't know they don't tell you
+[1774.22s - 1777.06s] But it sounds like it could be soon soon
+[1778.12s - 1778.56s] Wow
+[1779.62s - 1780.26s] I'm cool
+[1781.16s - 1789.13s] You aren't having second thoughts. Are you? Oh, of course not just trying to get an idea of time frame, you know
+[1790.95s - 1794.81s] Cuz if you are having second thoughts, there's other places I can go
+[1795.63s - 1796.77s] No, I
+[1797.35s - 1803.93s] I want you here. Look, I
+[1804.93s - 1812.70s] Already lost you once and both know what you get into when you left your own devices. So really?
+[1815.20s - 1816.72s] Joking this is great news
+[1818.12s - 1822.56s] Did they they say anything about little man?
+[1823.44s - 1824.32s] That's a whole
+[1825.04s - 1827.74s] Different thing. I'll tell you when I see you
+[1828.40s - 1830.70s] Okay. All right. I'm let you go
+[1831.48s - 1832.98s] You think I'm gonna like it in the keys
+[1833.86s - 1837.56s] What's not to like life sees you down here for the most part
+[1838.82s - 1840.46s] We're gonna have some fun though
+[1841.72s - 1843.48s] Okay, I'll see you soon. Yeah
+[1844.30s - 1845.28s] See you on the outside
+[1857.12s - 1864.19s] Yo up here. What you doing up there? I'll just fix it some weeks
+[1865.41s - 1869.93s] Good, that's good. You don't fix it too good. I'm gonna have to start charging rent
+[1869.93s - 1872.59s] Hey, I'm just looking after the place man
+[1873.59s - 1874.91s] What do you ask me to do?
+[1877.35s - 1884.27s] Seriously, dude, you got some time on your hands. I got some properties with paying tenants. I could use your
+[1885.33s - 1889.73s] Attention just tell me where to go. All right boutique at the back of the art market
+[1889.73s - 1894.89s] Them guys are running a lab. They're late on my check then Cal was gonna
+[1895.41s - 1900.83s] Pick up a payment last night didn't make it. He's fishing off the causeway today
+[1901.31s - 1902.69s] See what the hell is up?
+[1903.41s - 1903.87s] Sure
+[1904.53s - 1909.17s] But that's why you came by you said you wanted to talk just go get me my checks
+[1910.39s - 1912.97s] Jesus too early for a problem like Donnie
+[1914.89s - 1916.11s] See you Brian
+[1917.05s - 1917.95s] Love you Jason
+[1974.83s - 1979.89s] Chucks, this is Andrew Andrew. It's Jason DeVall. Oh, yeah, the Marauder
+[1980.95s - 1988.43s] Waiting for you to call. I tell you I went through Marauder training had to back out cuz of my bunions
+[1989.31s - 1995.43s] Told me something like that. Yeah, sorry. I'm kind of in a hurry. I need to come down and stock up. Oh, well, yeah
+[1995.43s - 2002.05s] Come on down. I'll help you out. Let's see if we can get that burger hook on a banger switch. Okay. Yeah, we'll be there soon
+
+===== TRANSCRIPT SAVING =====
+JSON: D:\AI Journey\LocalVideoAI\output\transcripts\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K.json
+TXT: D:\AI Journey\LocalVideoAI\output\transcripts\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K.txt
+
+Processing completed successfully.
+
+2026-12-02 11:59:07,318 | INFO | COMPLETED: Audio transcription (160.88 seconds)
+2026-12-02 11:59:07,319 | INFO | ============================================================
+2026-12-02 11:59:07,319 | INFO | STARTING: User prompt optimization (qwen3:4b)
+2026-12-02 11:59:30,350 | INFO | COMPLETED: Prompt optimization (23.03 seconds)
+2026-12-02 11:59:30,350 | INFO | ============================================================
+2026-12-02 11:59:30,350 | INFO | STARTING: Frame sampling
+2026-12-02 11:59:30,350 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_sampler.py D:\AI Journey\LocalVideoAI\input\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K.mp4 --interval 85
+2026-12-02 12:03:56,290 | INFO | Using specified frame interval: 85s
+Extracting representative video frames every 85s...
+Successfully extracted 30 frames.
+frame_001.jpg -> 0.00 seconds
+frame_002.jpg -> 85.00 seconds
+frame_003.jpg -> 170.00 seconds
+frame_004.jpg -> 255.00 seconds
+frame_005.jpg -> 340.00 seconds
+frame_006.jpg -> 425.00 seconds
+frame_007.jpg -> 510.00 seconds
+frame_008.jpg -> 595.00 seconds
+frame_009.jpg -> 680.00 seconds
+frame_010.jpg -> 765.00 seconds
+frame_011.jpg -> 850.00 seconds
+frame_012.jpg -> 935.00 seconds
+frame_013.jpg -> 1020.00 seconds
+frame_014.jpg -> 1105.00 seconds
+frame_015.jpg -> 1190.00 seconds
+frame_016.jpg -> 1275.00 seconds
+frame_017.jpg -> 1360.00 seconds
+frame_018.jpg -> 1445.00 seconds
+frame_019.jpg -> 1530.00 seconds
+frame_020.jpg -> 1615.00 seconds
+frame_021.jpg -> 1700.00 seconds
+frame_022.jpg -> 1785.00 seconds
+frame_023.jpg -> 1870.00 seconds
+frame_024.jpg -> 1955.00 seconds
+frame_025.jpg -> 2040.00 seconds
+frame_026.jpg -> 2125.00 seconds
+frame_027.jpg -> 2210.00 seconds
+frame_028.jpg -> 2295.00 seconds
+frame_029.jpg -> 2380.00 seconds
+frame_030.jpg -> 2465.00 seconds
+
+Frame sampling completed.
+Total frames: 30
+
+2026-12-02 12:03:56,290 | INFO | COMPLETED: Frame sampling (265.94 seconds)
+2026-12-02 12:03:56,291 | INFO | ============================================================
+2026-12-02 12:03:56,291 | INFO | STARTING: Visual frame analysis
+2026-12-02 12:03:56,291 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_analyzer.py D:\AI Journey\LocalVideoAI\output\frames\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K --interval 85
+2026-12-02 12:19:24,422 | INFO | 
+Found 30 frames (sampling interval: 85s).
+Starting visual analysis...
+
+
+Processing frame 1/30 at 0.00s
+
+Analyzing image: frame_001.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 2/30 at 85.00s
+
+Analyzing image: frame_002.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 3/30 at 170.00s
+
+Analyzing image: frame_003.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 4/30 at 255.00s
+
+Analyzing image: frame_004.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 5/30 at 340.00s
+
+Analyzing image: frame_005.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 6/30 at 425.00s
+
+Analyzing image: frame_006.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 7/30 at 510.00s
+
+Analyzing image: frame_007.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 8/30 at 595.00s
+
+Analyzing image: frame_008.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 9/30 at 680.00s
+
+Analyzing image: frame_009.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 10/30 at 765.00s
+
+Analyzing image: frame_010.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 11/30 at 850.00s
+
+Analyzing image: frame_011.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 12/30 at 935.00s
+
+Analyzing image: frame_012.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 13/30 at 1020.00s
+
+Analyzing image: frame_013.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 14/30 at 1105.00s
+
+Analyzing image: frame_014.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 15/30 at 1190.00s
+
+Analyzing image: frame_015.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 16/30 at 1275.00s
+
+Analyzing image: frame_016.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 17/30 at 1360.00s
+
+Analyzing image: frame_017.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 18/30 at 1445.00s
+
+Analyzing image: frame_018.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 19/30 at 1530.00s
+
+Analyzing image: frame_019.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 20/30 at 1615.00s
+
+Analyzing image: frame_020.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 21/30 at 1700.00s
+
+Analyzing image: frame_021.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 22/30 at 1785.00s
+
+Analyzing image: frame_022.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 23/30 at 1870.00s
+
+Analyzing image: frame_023.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 24/30 at 1955.00s
+
+Analyzing image: frame_024.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 25/30 at 2040.00s
+
+Analyzing image: frame_025.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 26/30 at 2125.00s
+
+Analyzing image: frame_026.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 27/30 at 2210.00s
+
+Analyzing image: frame_027.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 28/30 at 2295.00s
+
+Analyzing image: frame_028.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 29/30 at 2380.00s
+
+Analyzing image: frame_029.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 30/30 at 2465.00s
+
+Analyzing image: frame_030.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Visual analysis completed.
+Report saved: D:\AI Journey\LocalVideoAI\output\visual_analysis\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_visual_analysis.json
+
+Summary:
+Total frames: 30
+Successful: 30
+Failed: 0
+
+2026-12-02 12:19:24,424 | INFO | COMPLETED: Visual frame analysis (928.13 seconds)
+2026-12-02 12:19:24,425 | INFO | ============================================================
+2026-12-02 12:19:24,425 | INFO | STARTING: AI highlight detection
+2026-12-02 12:19:24,425 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\highlight_detector.py D:\AI Journey\LocalVideoAI\output\transcripts\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K.json --visual D:\AI Journey\LocalVideoAI\output\visual_analysis\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_visual_analysis.json --min-duration 30.0 --max-duration 60.0 --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_prompt.json
+2026-12-02 12:21:11,026 | INFO | 
+===== LOADING TRANSCRIPT =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== LOADING OPTIMIZED PROMPT =====
+
+===== MULTIMODAL AI HIGHLIGHT DETECTION =====
+
+Preparing multimodal context...
+Visual frames: 30
+
+Sending context to Qwen3:4b...
+Strict clip duration boundary: 30s - 60s
+User clipping focus: Action / Peak Hype / Exciting Moments
+Analyzing speech for engaging standalone highlights...
+
+
+Rejected misleading highlight: The Taxi Ride to Redemption
+Reason: The title 'The Taxi Ride to Redemption' implies a narrative of redemption and a journey from danger to safety, but the actual spoken content is fragmented dialogue with no clear narrative structure. The speech mentions 'taxi' but focuses on chaotic, urgent exchanges without any context of 'redemption', 'home', or a complete standalone story. The reason claims a 'hopeful note about being home' and 'journey from danger to safety', but the speech lacks these elements—instead, it's a disjointed conversation about staying out of the way, being 'fine', and a taxi ride described as 'long' without any resolution or hope.
+
+Rejected misleading highlight: The Unlikely Escape Plan
+Reason: The title 'The Unlikely Escape Plan' implies a plan to escape, but the spoken content shows a tense conversation where the group is discussing their situation with Brian, emphasizing obedience and not getting paid. There's no mention of an 'escape plan'—the focus is on following Brian's lead and avoiding payment. The reason describes a 'humorous yet realistic plan to handle their next steps,' but the speech lacks any structured plan; it's chaotic and confrontational, with no resolution or next steps outlined. The title and reason misrepresent the content as an escape plan when the actual content is about obedience and tension.
+
+===== DETECTED HIGHLIGHTS =====
+
+===== SAVING RESULTS =====
+Saved: D:\AI Journey\LocalVideoAI\output\highlights\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_highlights.json
+
+Highlight detection completed.
+
+2026-12-02 12:21:11,027 | INFO | COMPLETED: AI highlight detection (106.60 seconds)
+2026-12-02 12:21:11,027 | INFO | ============================================================
+2026-12-02 12:21:11,028 | INFO | STARTING: Visual enrichment
+2026-12-02 12:21:11,028 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_enricher.py D:\AI Journey\LocalVideoAI\output\highlights\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_highlights.json D:\AI Journey\LocalVideoAI\output\visual_analysis\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_visual_analysis.json
+2026-12-02 12:21:11,197 | INFO | 
+===== LOADING HIGHLIGHTS =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== ENRICHING HIGHLIGHTS =====
+
+===== ENRICHMENT SUMMARY =====
+
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_enriched.json
+
+2026-12-02 12:21:11,197 | INFO | COMPLETED: Visual enrichment (0.17 seconds)
+2026-12-02 12:21:11,197 | INFO | ============================================================
+2026-12-02 12:21:11,198 | INFO | STARTING: Semantic visual relevance
+2026-12-02 12:21:11,198 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_relevance.py D:\AI Journey\LocalVideoAI\output\enriched\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_enriched.json --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_prompt.json
+2026-12-02 12:21:11,413 | INFO | 
+===== LOADING ENRICHED HIGHLIGHTS =====
+
+===== ANALYZING SEMANTIC VISUAL RELEVANCE =====
+
+===== ANALYSIS COMPLETED =====
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_semantic.json
+
+2026-12-02 12:21:11,413 | INFO | COMPLETED: Semantic visual relevance (0.22 seconds)
+2026-12-02 12:21:11,414 | INFO | ============================================================
+2026-12-02 12:21:11,414 | INFO | STARTING: Visual selection
+2026-12-02 12:21:11,414 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_selector.py D:\AI Journey\LocalVideoAI\output\enriched\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_semantic.json
+2026-12-02 12:21:11,542 | INFO | 
+===== LOADING SEMANTIC VISUAL ANALYSIS =====
+
+===== SELECTING DIVERSE VISUAL FRAMES =====
+
+===== SELECTION COMPLETED =====
+Total selected frames: 0
+Saved: D:\AI Journey\LocalVideoAI\output\selected_visuals\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_selected_visuals.json
+
+2026-12-02 12:21:11,543 | INFO | COMPLETED: Visual selection (0.13 seconds)
+2026-12-02 12:21:11,543 | INFO | ============================================================
+2026-12-02 12:21:11,543 | INFO | STARTING: Final clip production
+2026-12-02 12:21:11,544 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\clip_pipeline.py D:\AI Journey\LocalVideoAI\input\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K.mp4 D:\AI Journey\LocalVideoAI\output\transcripts\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K.json D:\AI Journey\LocalVideoAI\output\selected_visuals\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_selected_visuals.json --subtitle-mode animated --encoder auto --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_prompt.json --user-prompt Action / Peak Hype / Exciting Moments
+2026-12-02 12:21:12,045 | INFO | 
+===================================
+ LOCAL AI VIDEO CLIPPING PIPELINE
+===================================
+
+SOURCE VIDEO: GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K
+SUBTITLE MERGE MODE: ANIMATED
+DYNAMIC EDITING ENGINE: ENABLED (auto)
+
+===== STEP 1: CLIP EXTRACTION =====
+No clips generated.
+
+===== FINAL PRODUCTION SUMMARY =====
+Total final videos: 0
+
+Pipeline completed.
+
+2026-12-02 12:21:12,046 | INFO | COMPLETED: Final clip production (0.50 seconds)
+2026-12-02 12:21:12,046 | ERROR | PIPELINE FAILED: Expected output was not created: D:\AI Journey\LocalVideoAI\output\pipeline_results\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_pipeline_results.json
+Traceback (most recent call last):
+  File "D:\AI Journey\LocalVideoAI\app\core\full_pipeline.py", line 515, in run
+    self.verify_file(final_results)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\AI Journey\LocalVideoAI\app\core\full_pipeline.py", line 246, in verify_file
+    raise FileNotFoundError(
+        f"Expected output was not created: {path}"
+    )
+FileNotFoundError: Expected output was not created: D:\AI Journey\LocalVideoAI\output\pipeline_results\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_pipeline_results.json
+2026-12-02 12:21:12,050 | INFO | Processing report: D:\AI Journey\LocalVideoAI\output\pipeline_results\GTA_6_-_Gameplay_of_the_First_40_Minutes_on_PS5_4K_full_pipeline_report.json

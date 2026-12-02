@@ -18,6 +18,13 @@ from subtitle_burner import SubtitleBurner
 from broll_composer import BrollComposer
 from animated_subtitle_renderer import AnimatedSubtitleRenderer
 
+# Ensure project root is importable for app.editing package
+_PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(_PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PROJECT_ROOT))
+
+from app.editing.editing_engine import DynamicEditingEngine
+
 
 class ClipPipeline:
 
@@ -67,7 +74,17 @@ class ClipPipeline:
 
         return path
 
-    def run(self, video_path, transcript_path, highlights_path, subtitle_mode="animated"):
+    def run(
+        self,
+        video_path,
+        transcript_path,
+        highlights_path,
+        subtitle_mode="animated",
+        dynamic_edit=True,
+        encoder="auto",
+        prompt_file=None,
+        user_prompt=None,
+    ):
 
         video_path = Path(video_path).resolve()
         transcript_path = Path(transcript_path).resolve()
@@ -85,8 +102,16 @@ class ClipPipeline:
         with open(highlights_path, "r", encoding="utf-8") as file:
             highlights = json.load(file)
 
+        optimized_prompt = None
+        if prompt_file and Path(prompt_file).exists():
+            with open(prompt_file, "r", encoding="utf-8") as pf:
+                optimized_prompt = json.load(pf)
+
+        editing_engine = DynamicEditingEngine(encoder=encoder) if dynamic_edit else None
+
         print(f"\nSOURCE VIDEO: {video_name}")
         print(f"SUBTITLE MERGE MODE: {subtitle_mode.upper()}")
+        print(f"DYNAMIC EDITING ENGINE: {'ENABLED (' + encoder + ')' if dynamic_edit else 'DISABLED'}")
 
         # STEP 1: CLIP EXTRACTION
         print("\n===== STEP 1: CLIP EXTRACTION =====")
@@ -96,11 +121,11 @@ class ClipPipeline:
             highlights
         )
 
+        highlight_items = highlights.get("highlights", [])
+        final_results = []
+
         if not clips:
             print("No clips generated.")
-            return []
-
-        final_results = []
 
         for index, clip in enumerate(clips, start=1):
 
@@ -110,6 +135,24 @@ class ClipPipeline:
 
             clip_name = Path(clip["filename"]).stem
             safe_name = self.clean_filename(clip_name)
+
+            # Match highlight metadata for AI edit planning
+            matching_hl = next(
+                (
+                    hl for hl in highlight_items
+                    if abs(float(hl.get("start", -1)) - float(clip["start"])) < 0.05
+                    and abs(float(hl.get("end", -1)) - float(clip["end"])) < 0.05
+                ),
+                {
+                    "start": clip["start"],
+                    "end": clip["end"],
+                    "duration": clip["duration"],
+                    "title": clip.get("title", safe_name),
+                    "category": clip.get("category"),
+                    "transcript": clip.get("transcript", ""),
+                    "selected_visuals": {"frames": clip.get("selected_visuals", [])},
+                },
+            )
 
             # STEP 2: B-ROLL COMPOSITION
             print("\nSTEP 2: B-ROLL COMPOSITION")
@@ -152,13 +195,42 @@ class ClipPipeline:
                 "Vertical formatting"
             )
 
+            # STEP 3.5: DYNAMIC VIDEO EDITING ENGINE (ZOOMS, VFX, COLOR, SFX, DUCKED MUSIC)
+            render_source_path = vertical_path
+            subtitle_transcript = transcript
+            effective_clip_end = clip["end"]
+            edit_plan_path = None
+            editing_style = None
+            editing_summary = None
+
+            if editing_engine is not None:
+                print("\nSTEP 3.5: DYNAMIC VIDEO EDITING ENGINE")
+                edit_res = editing_engine.apply(
+                    video_path=vertical_path,
+                    highlight=matching_hl,
+                    transcript_data=transcript,
+                    video_name=video_name,
+                    clip_stem=safe_name,
+                    optimized_prompt=optimized_prompt,
+                    user_prompt=user_prompt,
+                )
+                render_source_path = self.verify_output(
+                    edit_res["edited_video"],
+                    "Dynamic video editing"
+                )
+                subtitle_transcript = edit_res["subtitle_transcript"]
+                effective_clip_end = edit_res["effective_clip_end"]
+                edit_plan_path = str(edit_res["edit_plan_path"])
+                editing_style = edit_res["edit_plan"].get("style")
+                editing_summary = edit_res["edit_plan"].get("editing_summary")
+
             # STEP 4: STANDARD SUBTITLE GENERATION
             print("\nSTEP 4: STANDARD SUBTITLE GENERATION")
 
             entries = self.subtitle_generator.build_subtitles(
-                transcript,
+                subtitle_transcript,
                 clip["start"],
-                clip["end"]
+                effective_clip_end
             )
 
             subtitle_name = f"{safe_name}.srt"
@@ -175,13 +247,13 @@ class ClipPipeline:
             )
 
             # STEP 5: ANIMATED CAPTION DATA GENERATION
-            print("\nSTEP 5: ANIMATED CAPTION GENERATION")
+            print("\nSTEP 5: ANIMATED CAPTION DATA GENERATION")
 
             animated_data = (
                 self.subtitle_generator.build_animated_subtitles(
-                    transcript,
+                    subtitle_transcript,
                     clip["start"],
-                    clip["end"]
+                    effective_clip_end
                 )
             )
 
@@ -208,7 +280,7 @@ class ClipPipeline:
             if subtitle_mode == "animated":
                 print("\nSTEP 6: MERGING ANIMATED SUBTITLES")
                 final_path = self.animated_subtitle_renderer.render(
-                    str(vertical_path),
+                    str(render_source_path),
                     str(animated_json_path),
                     final_name,
                     video_name=video_name
@@ -220,7 +292,7 @@ class ClipPipeline:
             else:
                 print("\nSTEP 6: MERGING STANDARD SUBTITLES")
                 final_path = self.subtitle_burner.burn(
-                    str(vertical_path),
+                    str(render_source_path),
                     str(subtitle_path),
                     final_name,
                     video_name=video_name
@@ -243,7 +315,7 @@ class ClipPipeline:
 
                 "end": clip["end"],
 
-                "duration": clip["duration"],
+                "duration": round(effective_clip_end - clip["start"], 3),
 
                 "transcript": clip.get("transcript", ""),
 
@@ -261,6 +333,16 @@ class ClipPipeline:
                 "broll_video": str(broll_path),
 
                 "vertical_video": str(vertical_path),
+
+                "dynamic_edit_enabled": bool(dynamic_edit),
+
+                "edited_video": str(render_source_path) if dynamic_edit else None,
+
+                "edit_plan_file": edit_plan_path,
+
+                "editing_style": editing_style,
+
+                "editing_summary": editing_summary,
 
                 "subtitle_file": str(subtitle_path),
 
@@ -330,6 +412,27 @@ if __name__ == "__main__":
         default="animated",
         help="Subtitle merge mode: 'animated' (word-by-word highlighted) or 'standard' (static SRT). Default: animated"
     )
+    parser.add_argument(
+        "--no-dynamic-edit",
+        action="store_true",
+        help="Disable AI dynamic video editing engine (zooms, SFX, music, VFX)"
+    )
+    parser.add_argument(
+        "--encoder",
+        choices=["auto", "amf", "cpu"],
+        default="auto",
+        help="Video encoder preference: auto (uses AMD AMF if available), amf, or cpu (libx264)"
+    )
+    parser.add_argument(
+        "--prompt-file",
+        default=None,
+        help="Optional optimized prompt JSON path"
+    )
+    parser.add_argument(
+        "--user-prompt",
+        default=None,
+        help="Optional user clip style override"
+    )
 
     args = parser.parse_args()
 
@@ -343,7 +446,11 @@ if __name__ == "__main__":
         args.video,
         args.transcript,
         args.highlights,
-        subtitle_mode=args.subtitle_mode
+        subtitle_mode=args.subtitle_mode,
+        dynamic_edit=not args.no_dynamic_edit,
+        encoder=args.encoder,
+        prompt_file=args.prompt_file,
+        user_prompt=args.user_prompt,
     )
 
     print("\n===== FINAL PRODUCTION SUMMARY =====")

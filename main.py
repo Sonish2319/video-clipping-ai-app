@@ -84,6 +84,19 @@ def main():
         help="Subtitle style for final clips: 'animated' (word-by-word highlighted) or 'standard' (static SRT). Default: animated"
     )
 
+    parser.add_argument(
+        "--no-dynamic-edit",
+        action="store_true",
+        help="Disable the AI Dynamic Video Editing Engine (zooms, SFX, music, VFX)"
+    )
+
+    parser.add_argument(
+        "--encoder",
+        choices=["auto", "amf", "cpu"],
+        default="auto",
+        help="Video encoder preference: auto (uses AMD AMF if available), amf, or cpu (libx264)"
+    )
+
     args = parser.parse_args()
 
     downloader = VideoDownloader()
@@ -100,7 +113,9 @@ def main():
         min_duration=args.min_duration,
         max_duration=args.max_duration,
         subtitle_mode=args.subtitle_mode,
-        user_prompt=resolved_prompt
+        user_prompt=resolved_prompt,
+        dynamic_edit=not args.no_dynamic_edit,
+        encoder=args.encoder
     )
 
     pipeline.run()

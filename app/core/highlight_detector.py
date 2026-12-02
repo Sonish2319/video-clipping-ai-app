@@ -624,7 +624,7 @@ Return valid JSON only.
             )
 
             prompt = f"""
-You are a strict video highlight fact checker.
+You are a video highlight fact checker.
 
 Compare the AI-generated highlight title and reason against the actual speech.
 
@@ -637,13 +637,12 @@ HIGHLIGHT REASON:
 ACTUAL SPOKEN CONTENT:
 {actual_speech}
 
-Determine whether the title and reason accurately reflect or summarize the spoken content.
+Determine whether the title and reason reasonably match or summarize the spoken moment.
 
 Rules:
-- The title must truthfully describe or summarize the actual spoken topic.
-- The reason must be supported by the actual speech.
-- Reject completely unrelated, fabricated, or misleading descriptions.
-- Allow natural summary titles and conversational takeaways.
+- Accept catchy YouTube Shorts / Reels titles, summaries, and inferred situational context supported by the dialogue.
+- In action, gaming, comedy, sports, or casual reaction videos, speech is naturally rapid, emotional, or fragmented banter — accept highlights whose mood, action, or conversation aligns with the speech.
+- Reject ONLY blatant fabrications or completely unrelated topics (e.g., claiming a cooking tutorial when the dialogue is about driving a boat).
 
 Return JSON only:
 
@@ -685,7 +684,49 @@ Return JSON only:
                     highlight["validation"] = "Fallback: speech verified directly."
                     verified.append(highlight)
 
+        # Safety retention: if grounded highlights exist with real speech but all were rejected strictly, retain top 2
+        if highlights and not verified:
+            top_fallback = sorted(
+                [h for h in highlights if h.get("transcript", "").strip()],
+                key=lambda h: h.get("score", 0),
+                reverse=True
+            )[:2]
+            for h in top_fallback:
+                h["validation"] = "Retained top grounded highlight (semantic filter fallback)."
+                verified.append(h)
+
         return verified
+
+    @staticmethod
+    def _chunk_transcript_segments(segments, max_chars=9000, overlap_segments=4):
+        """
+        Split long transcripts into overlapping character-bounded chunks so local LLMs
+        stay well within num_ctx without losing recall on 30-60 minute videos.
+        """
+        chunks = []
+        n = len(segments)
+        start_idx = 0
+
+        while start_idx < n:
+            char_count = 0
+            end_idx = start_idx
+            while end_idx < n:
+                seg_text = segments[end_idx].get("text", "").strip()
+                line_len = len(seg_text) + 25
+                if end_idx > start_idx and (char_count + line_len) > max_chars:
+                    break
+                char_count += line_len
+                end_idx += 1
+
+            chunk_segs = segments[start_idx:end_idx]
+            if chunk_segs:
+                chunks.append(chunk_segs)
+
+            if end_idx >= n:
+                break
+            start_idx = max(start_idx + 1, end_idx - overlap_segments)
+
+        return chunks
 
     def detect(
         self,
@@ -704,14 +745,15 @@ Return JSON only:
             raise ValueError(f"min_duration ({min_dur}s) cannot exceed max_duration ({max_dur}s).")
 
         duration = float(transcript.get("duration", 0))
+        all_segments = transcript.get("segments", [])
 
-        if not transcript.get("segments"):
+        if not all_segments:
             raise ValueError("Transcript contains no speech segments.")
 
         if optimized_prompt is None and user_prompt:
             preview = " ".join(
                 seg.get("text", "").strip()
-                for seg in transcript.get("segments", [])[:15]
+                for seg in all_segments[:15]
             )
             optimized_prompt = self.prompt_optimizer.optimize(
                 user_prompt=user_prompt,
@@ -732,31 +774,73 @@ Return JSON only:
         else:
             print("No visual analysis supplied. Using transcript only.")
 
-        prompt = self.build_prompt(
-            transcript,
-            visual_analysis,
-            min_dur,
-            max_dur,
-            optimized_prompt=optimized_prompt
-        )
-
-        print("\nSending context to Qwen3:4b...")
+        total_chars = sum(len(s.get("text", "").strip()) + 25 for s in all_segments)
         print(f"Strict clip duration boundary: {min_dur:.0f}s - {max_dur:.0f}s")
         if optimized_prompt:
             print(f"User clipping focus: {optimized_prompt.get('detected_intent', '')}")
-        print("Analyzing speech for engaging standalone highlights...\n")
 
-        result = self.llm.generate_json(prompt)
+        all_candidates = []
 
-        highlights = self.validate_highlights(result, duration, min_dur, max_dur)
+        if total_chars > 11000:
+            chunks = self._chunk_transcript_segments(all_segments, max_chars=9000, overlap_segments=4)
+            print(f"\nLong transcript ({total_chars} chars): processing in {len(chunks)} overlapping chunks with Qwen3:4b...")
+            all_frames = visual_analysis.get("frames", []) if visual_analysis else []
+
+            for c_idx, chunk_segs in enumerate(chunks, start=1):
+                c_start = float(chunk_segs[0].get("start", 0))
+                c_end = float(chunk_segs[-1].get("end", duration))
+                chunk_transcript = {
+                    "language": transcript.get("language"),
+                    "duration": duration,
+                    "segments": chunk_segs,
+                }
+                chunk_visual = None
+                if all_frames:
+                    chunk_frames = [
+                        fr for fr in all_frames
+                        if (c_start - 30.0) <= float(fr.get("timestamp", -999)) <= (c_end + 30.0)
+                    ]
+                    if chunk_frames:
+                        chunk_visual = {"total_frames": len(chunk_frames), "frames": chunk_frames}
+
+                print(f"  Chunk {c_idx}/{len(chunks)} [{c_start:.1f}s - {c_end:.1f}s]...")
+                prompt = self.build_prompt(
+                    chunk_transcript,
+                    chunk_visual,
+                    min_dur,
+                    max_dur,
+                    optimized_prompt=optimized_prompt
+                )
+                try:
+                    res = self.llm.generate_json(prompt)
+                    chunk_cands = self.validate_highlights(res, duration, min_dur, max_dur)
+                    print(f"    -> {len(chunk_cands)} candidates found")
+                    all_candidates.extend(chunk_cands)
+                except Exception as chunk_err:
+                    print(f"    -> Chunk {c_idx} failed ({chunk_err}), continuing...")
+        else:
+            prompt = self.build_prompt(
+                transcript,
+                visual_analysis,
+                min_dur,
+                max_dur,
+                optimized_prompt=optimized_prompt
+            )
+            print("\nSending context to Qwen3:4b...")
+            print("Analyzing speech for engaging standalone highlights...\n")
+            result = self.llm.generate_json(prompt)
+            all_candidates = self.validate_highlights(result, duration, min_dur, max_dur)
 
         # Ground AI-generated highlights against actual Whisper segments and enforce strict duration bounds.
         highlights = self.ground_highlights(
-            highlights,
+            all_candidates,
             transcript,
             min_dur,
             max_dur
         )
+
+        # Keep top 8 highest-scoring highlights across the video
+        highlights = highlights[:8]
 
         highlights = self.validate_semantic_relevance(
             highlights,
