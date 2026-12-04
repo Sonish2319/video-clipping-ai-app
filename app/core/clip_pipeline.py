@@ -23,6 +23,7 @@ _PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if str(_PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(_PROJECT_ROOT))
 
+from app.editing.editing_config import EditingConfig, add_editing_cli_args, editing_config_from_args
 from app.editing.editing_engine import DynamicEditingEngine
 
 
@@ -84,6 +85,7 @@ class ClipPipeline:
         encoder="auto",
         prompt_file=None,
         user_prompt=None,
+        editing_config=None,
     ):
 
         video_path = Path(video_path).resolve()
@@ -107,11 +109,21 @@ class ClipPipeline:
             with open(prompt_file, "r", encoding="utf-8") as pf:
                 optimized_prompt = json.load(pf)
 
-        editing_engine = DynamicEditingEngine(encoder=encoder) if dynamic_edit else None
+        cfg = editing_config if isinstance(editing_config, EditingConfig) else EditingConfig(
+            enable_dynamic_edit=bool(dynamic_edit),
+            encoder=encoder,
+        )
+        use_dynamic_edit = bool(dynamic_edit) and bool(cfg.enable_dynamic_edit)
+        editing_engine = DynamicEditingEngine(encoder=cfg.encoder, config=cfg) if use_dynamic_edit else None
 
         print(f"\nSOURCE VIDEO: {video_name}")
         print(f"SUBTITLE MERGE MODE: {subtitle_mode.upper()}")
-        print(f"DYNAMIC EDITING ENGINE: {'ENABLED (' + encoder + ')' if dynamic_edit else 'DISABLED'}")
+        print(f"DYNAMIC EDITING ENGINE: {'ENABLED (' + cfg.encoder + ')' if use_dynamic_edit else 'DISABLED'}")
+        if use_dynamic_edit:
+            print(
+                f"HOOK INTRO: {'ENABLED (' + str(cfg.hook_duration) + 's, anim=' + cfg.hook_animation + ')' if cfg.enable_hook else 'DISABLED'} | "
+                f"ZOOMS: {'ON' if cfg.enable_zoom else 'OFF'} | VFX: {'ON' if cfg.enable_visual_effects else 'OFF'}"
+            )
 
         # STEP 1: CLIP EXTRACTION
         print("\n===== STEP 1: CLIP EXTRACTION =====")
@@ -195,13 +207,16 @@ class ClipPipeline:
                 "Vertical formatting"
             )
 
-            # STEP 3.5: DYNAMIC VIDEO EDITING ENGINE (ZOOMS, VFX, COLOR, SFX, DUCKED MUSIC)
+            # STEP 3.5: DYNAMIC VIDEO EDITING ENGINE (ZOOMS, VFX, HOOK INTRO, COLOR, SFX, DUCKED MUSIC)
             render_source_path = vertical_path
             subtitle_transcript = transcript
+            subtitle_time_offset = 0.0
             effective_clip_end = clip["end"]
+            effective_total_duration = float(clip["duration"])
             edit_plan_path = None
             editing_style = None
             editing_summary = None
+            hook_data = None
 
             if editing_engine is not None:
                 print("\nSTEP 3.5: DYNAMIC VIDEO EDITING ENGINE")
@@ -219,10 +234,13 @@ class ClipPipeline:
                     "Dynamic video editing"
                 )
                 subtitle_transcript = edit_res["subtitle_transcript"]
+                subtitle_time_offset = float(edit_res.get("subtitle_time_offset", 0.0))
                 effective_clip_end = edit_res["effective_clip_end"]
+                effective_total_duration = float(edit_res["effective_duration"])
                 edit_plan_path = str(edit_res["edit_plan_path"])
                 editing_style = edit_res["edit_plan"].get("style")
                 editing_summary = edit_res["edit_plan"].get("editing_summary")
+                hook_data = edit_res.get("hook_data")
 
             # STEP 4: STANDARD SUBTITLE GENERATION
             print("\nSTEP 4: STANDARD SUBTITLE GENERATION")
@@ -230,7 +248,8 @@ class ClipPipeline:
             entries = self.subtitle_generator.build_subtitles(
                 subtitle_transcript,
                 clip["start"],
-                effective_clip_end
+                effective_clip_end,
+                time_offset=subtitle_time_offset,
             )
 
             subtitle_name = f"{safe_name}.srt"
@@ -253,7 +272,9 @@ class ClipPipeline:
                 self.subtitle_generator.build_animated_subtitles(
                     subtitle_transcript,
                     clip["start"],
-                    effective_clip_end
+                    effective_clip_end,
+                    time_offset=subtitle_time_offset,
+                    total_duration=effective_total_duration,
                 )
             )
 
@@ -315,7 +336,7 @@ class ClipPipeline:
 
                 "end": clip["end"],
 
-                "duration": round(effective_clip_end - clip["start"], 3),
+                "duration": round(effective_total_duration, 3),
 
                 "transcript": clip.get("transcript", ""),
 
@@ -334,15 +355,25 @@ class ClipPipeline:
 
                 "vertical_video": str(vertical_path),
 
-                "dynamic_edit_enabled": bool(dynamic_edit),
+                "dynamic_edit_enabled": bool(use_dynamic_edit),
 
-                "edited_video": str(render_source_path) if dynamic_edit else None,
+                "edited_video": str(render_source_path) if use_dynamic_edit else None,
 
                 "edit_plan_file": edit_plan_path,
 
                 "editing_style": editing_style,
 
                 "editing_summary": editing_summary,
+
+                "hook_enabled": bool(hook_data is not None),
+
+                "hook_text": hook_data.get("hook_text") if hook_data else None,
+
+                "hook_duration": hook_data.get("duration") if hook_data else 0.0,
+
+                "hook_animation": hook_data.get("animation") if hook_data else None,
+
+                "subtitle_time_offset": subtitle_time_offset,
 
                 "subtitle_file": str(subtitle_path),
 
@@ -413,17 +444,6 @@ if __name__ == "__main__":
         help="Subtitle merge mode: 'animated' (word-by-word highlighted) or 'standard' (static SRT). Default: animated"
     )
     parser.add_argument(
-        "--no-dynamic-edit",
-        action="store_true",
-        help="Disable AI dynamic video editing engine (zooms, SFX, music, VFX)"
-    )
-    parser.add_argument(
-        "--encoder",
-        choices=["auto", "amf", "cpu"],
-        default="auto",
-        help="Video encoder preference: auto (uses AMD AMF if available), amf, or cpu (libx264)"
-    )
-    parser.add_argument(
         "--prompt-file",
         default=None,
         help="Optional optimized prompt JSON path"
@@ -433,8 +453,10 @@ if __name__ == "__main__":
         default=None,
         help="Optional user clip style override"
     )
+    add_editing_cli_args(parser)
 
     args = parser.parse_args()
+    cfg = editing_config_from_args(args)
 
     pipeline = ClipPipeline()
 
@@ -451,6 +473,7 @@ if __name__ == "__main__":
         encoder=args.encoder,
         prompt_file=args.prompt_file,
         user_prompt=args.user_prompt,
+        editing_config=cfg,
     )
 
     print("\n===== FINAL PRODUCTION SUMMARY =====")

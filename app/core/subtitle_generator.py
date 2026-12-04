@@ -61,10 +61,12 @@ class SubtitleGenerator:
         self,
         transcript,
         clip_start,
-        clip_end
+        clip_end,
+        time_offset=0.0
     ):
 
         words = []
+        offset = float(time_offset or 0.0)
 
         for segment in transcript.get("segments", []):
 
@@ -86,12 +88,12 @@ class SubtitleGenerator:
                     "word": text,
 
                     "start": round(
-                        max(start, clip_start) - clip_start,
+                        max(start, clip_start) - clip_start + offset,
                         3
                     ),
 
                     "end": round(
-                        min(end, clip_end) - clip_start,
+                        min(end, clip_end) - clip_start + offset,
                         3
                     )
 
@@ -136,13 +138,15 @@ class SubtitleGenerator:
         transcript,
         clip_start,
         clip_end,
-        max_words=5
+        max_words=5,
+        time_offset=0.0
     ):
 
         words = self.extract_clip_words(
             transcript,
             clip_start,
-            clip_end
+            clip_end,
+            time_offset=time_offset
         )
 
         groups = self.group_words(
@@ -183,13 +187,16 @@ class SubtitleGenerator:
         transcript,
         clip_start,
         clip_end,
-        max_words=5
+        max_words=5,
+        time_offset=0.0,
+        total_duration=None
     ):
 
         words = self.extract_clip_words(
             transcript,
             clip_start,
-            clip_end
+            clip_end,
+            time_offset=time_offset
         )
 
         groups = self.group_words(
@@ -271,6 +278,12 @@ class SubtitleGenerator:
 
             })
 
+        final_duration = (
+            round(float(total_duration), 3)
+            if total_duration is not None
+            else round((clip_end - clip_start) + float(time_offset or 0.0), 3)
+        )
+
         return {
 
             "version": 1,
@@ -279,7 +292,9 @@ class SubtitleGenerator:
 
             "clip_end": clip_end,
 
-            "duration": round(clip_end - clip_start, 3),
+            "time_offset": round(float(time_offset or 0.0), 3),
+
+            "duration": final_duration,
 
             "total_captions": len(captions),
 

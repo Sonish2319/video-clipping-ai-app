@@ -13,11 +13,15 @@ if hasattr(sys.stdout, "reconfigure"):
 if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
-# Add app/core to sys.path
-core_dir = Path(__file__).resolve().parent / "app" / "core"
+# Add project root & app/core to sys.path
+_ROOT_DIR = Path(__file__).resolve().parent
+if str(_ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(_ROOT_DIR))
+core_dir = _ROOT_DIR / "app" / "core"
 if str(core_dir) not in sys.path:
     sys.path.insert(0, str(core_dir))
 
+from app.editing.editing_config import add_editing_cli_args, editing_config_from_args
 from full_pipeline import FullVideoPipeline
 from video_downloader import VideoDownloader
 import argparse
@@ -83,21 +87,10 @@ def main():
         default="animated",
         help="Subtitle style for final clips: 'animated' (word-by-word highlighted) or 'standard' (static SRT). Default: animated"
     )
-
-    parser.add_argument(
-        "--no-dynamic-edit",
-        action="store_true",
-        help="Disable the AI Dynamic Video Editing Engine (zooms, SFX, music, VFX)"
-    )
-
-    parser.add_argument(
-        "--encoder",
-        choices=["auto", "amf", "cpu"],
-        default="auto",
-        help="Video encoder preference: auto (uses AMD AMF if available), amf, or cpu (libx264)"
-    )
+    add_editing_cli_args(parser)
 
     args = parser.parse_args()
+    cfg = editing_config_from_args(args)
 
     downloader = VideoDownloader()
     video_target = args.url or args.video
@@ -114,8 +107,7 @@ def main():
         max_duration=args.max_duration,
         subtitle_mode=args.subtitle_mode,
         user_prompt=resolved_prompt,
-        dynamic_edit=not args.no_dynamic_edit,
-        encoder=args.encoder
+        editing_config=cfg
     )
 
     pipeline.run()

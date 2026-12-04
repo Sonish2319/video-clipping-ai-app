@@ -40,28 +40,29 @@ def build_vignette_filter(vignette):
     return f"vignette=angle=PI/{divisor}"
 
 
-def build_transition_filters(edit_plan, clip_duration):
+def build_transition_filters(edit_plan, clip_duration, skip_intro=False):
     """
     Build timeline-aware intro and outro transition filters.
     """
     filters = []
     duration = float(clip_duration)
 
-    tin = edit_plan.get("transition_in", {}) or {}
-    tin_type = tin.get("type", "none")
-    tin_dur = max(0.15, min(1.0, float(tin.get("duration", 0.35))))
+    if not skip_intro:
+        tin = edit_plan.get("transition_in", {}) or {}
+        tin_type = tin.get("type", "none")
+        tin_dur = max(0.15, min(1.0, float(tin.get("duration", 0.35))))
 
-    if tin_type == "fade_in":
-        filters.append(f"fade=t=in:st=0:d={tin_dur:.2f}")
-    elif tin_type == "whip_blur":
-        mid = round(tin_dur * 0.5, 2)
-        filters.append(f"gblur=sigma=8.0:enable='between(t,0,{mid:.2f})'")
-        filters.append(f"gblur=sigma=3.5:enable='between(t,{mid:.2f},{tin_dur:.2f})'")
-        filters.append(f"fade=t=in:st=0:d={min(0.15, tin_dur):.2f}")
-    elif tin_type == "flash_cut":
-        filters.append(
-            f"eq=brightness='0.42*(1-t/{tin_dur:.2f})':eval=frame:enable='between(t,0,{tin_dur:.2f})'"
-        )
+        if tin_type == "fade_in":
+            filters.append(f"fade=t=in:st=0:d={tin_dur:.2f}")
+        elif tin_type == "whip_blur":
+            mid = round(tin_dur * 0.5, 2)
+            filters.append(f"gblur=sigma=8.0:enable='between(t,0,{mid:.2f})'")
+            filters.append(f"gblur=sigma=3.5:enable='between(t,{mid:.2f},{tin_dur:.2f})'")
+            filters.append(f"fade=t=in:st=0:d={min(0.15, tin_dur):.2f}")
+        elif tin_type == "flash_cut":
+            filters.append(
+                f"eq=brightness='0.42*(1-t/{tin_dur:.2f})':eval=frame:enable='between(t,0,{tin_dur:.2f})'"
+            )
 
     tout = edit_plan.get("transition_out", {}) or {}
     tout_type = tout.get("type", "none")
@@ -106,13 +107,19 @@ def build_timeline_vfx_filters(visual_effects, width=1080, height=1920):
 
         elif v_type == "motion_blur":
             sigma = round(2.5 + 4.5 * intensity, 2)
-            filters.append(f"gblur=sigma={sigma}:enable='between(t,{ts:.3f},{end:.3f})'")
+            soft = round(sigma * 0.45, 2)
+            edge = round(dur * 0.25, 3)
+            filters.append(f"gblur=sigma={soft}:enable='between(t,{ts:.3f},{ts + edge:.3f})'")
+            filters.append(f"gblur=sigma={sigma}:enable='between(t,{ts + edge:.3f},{end - edge:.3f})'")
+            filters.append(f"gblur=sigma={soft}:enable='between(t,{end - edge:.3f},{end:.3f})'")
 
         elif v_type == "pulse_glow":
-            b_boost = round(0.12 * intensity, 3)
-            s_boost = round(1.0 + 0.28 * intensity, 3)
+            b_boost = round(0.14 * intensity, 3)
+            s_boost = round(0.32 * intensity, 3)
+            b_expr = f"{b_boost}*sin(PI*(t-{ts:.3f})/{dur:.3f})"
+            s_expr = f"1+{s_boost}*sin(PI*(t-{ts:.3f})/{dur:.3f})"
             filters.append(
-                f"eq=brightness={b_boost}:saturation={s_boost}:enable='between(t,{ts:.3f},{end:.3f})'"
+                f"eq=brightness='{b_expr}':saturation='{s_expr}':eval=frame:enable='between(t,{ts:.3f},{end:.3f})'"
             )
 
         elif v_type == "shake_subtle":
@@ -295,7 +302,17 @@ class VisualEffectsRenderer:
         )
         return float(json.loads(res.stdout)["format"]["duration"])
 
-    def build_filter_chain(self, edit_plan, clip_duration, speed_ramps=None):
+    def build_filter_chain(
+        self,
+        edit_plan,
+        clip_duration,
+        speed_ramps=None,
+        enable_zoom=True,
+        enable_visual_effects=True,
+        enable_color_grade=True,
+        enable_vignette=True,
+        skip_intro_transition=False,
+    ):
         """
         Assemble the ordered FFmpeg video filter chain:
         zoom -> timeline visual FX -> color grade -> vignette -> transitions -> fps/format.
@@ -304,35 +321,41 @@ class VisualEffectsRenderer:
         ramps = speed_ramps or []
 
         # Remap zoom and VFX timestamps if speed ramps shifted timeline
-        zooms = []
-        for z in edit_plan.get("zooms", []):
-            z_copy = z.copy()
-            z_copy["start"] = remap_timestamp(z["start"], ramps)
-            z_copy["end"] = remap_timestamp(z["end"], ramps)
-            if z_copy["end"] > z_copy["start"]:
-                zooms.append(z_copy)
+        if enable_zoom:
+            zooms = []
+            for z in edit_plan.get("zooms", []):
+                z_copy = z.copy()
+                z_copy["start"] = remap_timestamp(z["start"], ramps)
+                z_copy["end"] = remap_timestamp(z["end"], ramps)
+                if z_copy["end"] > z_copy["start"]:
+                    zooms.append(z_copy)
 
-        zoom_filter = build_zoom_filter(zooms, target_width=self.width, target_height=self.height)
-        if zoom_filter:
-            filters.append(zoom_filter)
+            zoom_filter = build_zoom_filter(zooms, target_width=self.width, target_height=self.height)
+            if zoom_filter:
+                filters.append(zoom_filter)
 
-        vfx_list = []
-        for v in edit_plan.get("visual_effects", []):
-            v_copy = v.copy()
-            v_copy["timestamp"] = remap_timestamp(v["timestamp"], ramps)
-            vfx_list.append(v_copy)
+        if enable_visual_effects:
+            vfx_list = []
+            for v in edit_plan.get("visual_effects", []):
+                v_copy = v.copy()
+                v_copy["timestamp"] = remap_timestamp(v["timestamp"], ramps)
+                vfx_list.append(v_copy)
 
-        filters.extend(build_timeline_vfx_filters(vfx_list, width=self.width, height=self.height))
+            filters.extend(build_timeline_vfx_filters(vfx_list, width=self.width, height=self.height))
 
-        grade_filter = build_color_grade_filter(edit_plan.get("color_grade", "neutral_crisp"))
-        if grade_filter:
-            filters.append(grade_filter)
+        if enable_color_grade:
+            grade_filter = build_color_grade_filter(edit_plan.get("color_grade", "neutral_crisp"))
+            if grade_filter:
+                filters.append(grade_filter)
 
-        vig_filter = build_vignette_filter(edit_plan.get("vignette"))
-        if vig_filter:
-            filters.append(vig_filter)
+        if enable_vignette:
+            vig_filter = build_vignette_filter(edit_plan.get("vignette"))
+            if vig_filter:
+                filters.append(vig_filter)
 
-        filters.extend(build_transition_filters(edit_plan, clip_duration))
+        if enable_visual_effects:
+            filters.extend(build_transition_filters(edit_plan, clip_duration, skip_intro=skip_intro_transition))
+
         filters.append(f"fps={self.fps},format=yuv420p")
         return ",".join(filters)
 
@@ -368,7 +391,17 @@ class VisualEffectsRenderer:
             errors="replace",
         )
 
-    def render(self, input_video, edit_plan, output_path):
+    def render(
+        self,
+        input_video,
+        edit_plan,
+        output_path,
+        enable_zoom=True,
+        enable_visual_effects=True,
+        enable_color_grade=True,
+        enable_vignette=True,
+        skip_intro_transition=False,
+    ):
         """
         Render all visual edits (zooms, color grade, vignette, transitions, VFX, speed ramps)
         to output_path and return (output_path, remapped_duration).
@@ -378,13 +411,18 @@ class VisualEffectsRenderer:
         output_path.parent.mkdir(parents=True, exist_ok=True)
 
         actual_duration = self.get_video_duration(input_path)
-        ramps = edit_plan.get("speed_ramps") or []
+        ramps = (edit_plan.get("speed_ramps") or []) if enable_visual_effects else []
 
         ramp_fc, v_in, a_in, remapped_duration = _build_speed_ramp_filter_complex(ramps, actual_duration)
         vf_chain = self.build_filter_chain(
             edit_plan=edit_plan,
             clip_duration=remapped_duration,
             speed_ramps=ramps if ramp_fc else None,
+            enable_zoom=enable_zoom,
+            enable_visual_effects=enable_visual_effects,
+            enable_color_grade=enable_color_grade,
+            enable_vignette=enable_vignette,
+            skip_intro_transition=skip_intro_transition,
         )
 
         if ramp_fc:

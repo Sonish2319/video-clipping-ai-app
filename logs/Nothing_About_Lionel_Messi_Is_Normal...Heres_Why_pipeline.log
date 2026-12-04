@@ -1,0 +1,1678 @@
+2026-12-04 14:50:42,112 | INFO | Dynamic frame interval selected: 45s (video duration: 1638.4s)
+2026-12-04 14:50:42,114 | INFO | ============================================================
+2026-12-04 14:50:42,114 | INFO | STARTING: Audio transcription
+2026-12-04 14:50:42,115 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\audio_processor.py D:\AI Journey\LocalVideoAI\input\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why.mp4
+2026-12-04 14:55:47,233 | INFO | 
+===== AUDIO EXTRACTION =====
+Audio extracted: D:\AI Journey\LocalVideoAI\output\audio\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why.wav
+
+===== SPEECH TRANSCRIPTION =====
+Loading Whisper Small INT8 model...
+Whisper model loaded.
+Starting transcription...
+[0.00s - 7.42s] We have studied athleticism for centuries, we have mapped the science of elite sport,
+[7.74s - 12.64s] charted the genetics of greatness and built entire systems designed to identify champions
+[12.64s - 14.52s] before they even know what they are.
+[15.02s - 18.84s] And yet, Lionel Messi slipped through every single theory we have.
+[20.16s - 25.06s] This is an examination of the most abnormal career in the history of sport, and by
+[25.06s - 29.78s] the end of it, you will understand why nothing about Lionel Messi has ever been normal
+[29.78s - 32.20s] and why that is exactly the point.
+[35.87s - 38.97s] Rosario, Argentina, 1990, 92.
+[39.33s - 43.63s] The neighborhood of Las Herras was not the kind of place that produced global superstars.
+[43.97s - 45.03s] It was working class.
+[45.75s - 48.99s] Celia Cucitini worked in a magnet manufacturing workshop.
+[49.35s - 51.41s] Jorge Messi worked at a steel factory.
+[51.71s - 52.67s] They had four children.
+[52.93s - 54.09s] Lionel was the third.
+[54.59s - 59.07s] By every sociological metric, his ceiling was local, regional, if he was lucky.
+[59.37s - 61.11s] But there was a problem with the metrics.
+[61.51s - 65.15s] The metrics had never accounted for what this kid could do with a football.
+[65.73s - 71.15s] By the age of five, Messi was playing for Grandaly, a tiny neighborhood club coached by his father.
+[71.69s - 76.19s] By six, he had moved to Newell's Old Boys, one of Rosario's biggest clubs.
+[76.51s - 79.01s] And from the moment he touched the ball in organized football,
+[79.33s - 83.25s] something was clearly visibly wrong, wrong in the best possible sense.
+[83.85s - 87.53s] He was doing things that children his age were not supposed to be able to do,
+[87.79s - 90.01s] not things that were impressive for a six-year-old,
+[90.01s - 92.13s] things that were impressive, period.
+[92.71s - 96.07s] He dribbled past entire teams, not occasionally, routinely.
+[96.45s - 99.65s] His youth coaches later said they had never seen anything like it,
+[99.81s - 101.45s] not before him, not after him.
+[101.95s - 105.83s] He was operating on a different frequency from the first day he stepped onto a pitch.
+[106.19s - 109.69s] But here is where the story takes the turn that should have ended everything.
+[110.27s - 115.49s] At age nine, Messi started falling behind his peers physically, not in skill, in size.
+[115.91s - 117.71s] The other boys grew, Messi did not.
+[118.23s - 119.35s] Doctors ran tests.
+[119.73s - 122.97s] The diagnosis came back at age 11, growth hormone deficiency.
+[123.61s - 127.85s] His body was failing to produce enough of the hormone needed for normal physical development.
+[128.27s - 131.11s] Without treatment, he would remain severely undersized.
+[131.63s - 133.89s] The treatment cost nearly $1,000 a month.
+[134.19s - 135.65s] His family could not afford it.
+[135.95s - 137.81s] Newell's Old Boys would not pay for it.
+[138.03s - 141.17s] The Argentine Football Association looked at the file and passed.
+[141.63s - 144.61s] River Plate, the biggest club in the country, considered it.
+[144.91s - 145.99s] Then they passed too.
+[145.99s - 147.37s] Think about that for a second.
+[147.75s - 152.99s] The greatest footballer in human history was offered to multiple professional organizations as a child,
+[153.17s - 155.19s] and every single one of them said no.
+[155.71s - 158.33s] Not because he lacked talent, because he was too small,
+[158.61s - 162.61s] because the investment was too expensive, because the risk was too high.
+[163.09s - 164.25s] They were looking at the surface.
+[164.65s - 167.55s] They were measuring height and weight and projected growth charts.
+[167.85s - 171.37s] They never thought to measure what was actually happening inside that brain,
+[171.65s - 174.73s] the way he saw space, the way he processed movement,
+[174.73s - 177.61s] the way he could calculate angles and timing,
+[177.83s - 181.67s] and defensive positioning faster than boys three years older than him.
+[181.93s - 186.47s] And then, from 6,000 miles away, came the call that changed everything.
+[187.01s - 190.27s] FC Barcelona's sporting director, Carlos Rexach,
+[190.61s - 195.51s] had heard about a boy in Argentina, a small boy, a very, very good small boy.
+[195.75s - 196.77s] He agreed to a trial.
+[197.13s - 201.31s] And what happened at that trial is one of the most famous origin stories in sport.
+[201.31s - 204.69s] Rexach watched Messi play for roughly 10 minutes.
+[205.07s - 209.53s] Then he grabbed a napkin, not a contract, not a formal document, a napkin.
+[209.87s - 213.91s] And on it, he wrote a commitment to sign Lionel Messi to FC Barcelona.
+[214.57s - 216.07s] The napkin still exists.
+[216.39s - 221.99s] It lives in a frame somewhere, a monument to the moment when one person looked past the surface
+[221.99s - 224.53s] and saw what nobody else was willing to see.
+[224.53s - 231.01s] In February 2001, 13-year-old Lionel Messi and his father boarded a plane to Barcelona.
+[231.49s - 233.37s] His mother and siblings stayed behind.
+[233.93s - 238.23s] He spoke no Catalan, almost no Spanish that the locals could understand.
+[238.59s - 240.07s] He was 4'7".
+[240.07s - 244.33s] He was about to enter La Masia, the most competitive youth academy in world football,
+[244.51s - 248.27s] where boys from across the globe fought for a handful of first-team spots.
+[248.67s - 249.69s] The odds were catastrophic.
+[250.47s - 253.29s] A boy who could not grow in a country he did not know.
+[253.29s - 257.61s] Speaking a language he could not speak, competing against the best young players on Earth.
+[257.89s - 260.55s] And that is exactly where the story was supposed to end.
+[261.05s - 263.55s] A nice try, a brave attempt, a footnote.
+[263.91s - 266.73s] But nothing about Lionel Messi has ever been normal.
+[267.15s - 270.39s] Hey everyone, this video is sponsored by OK Jersey,
+[270.85s - 273.69s] rated an impressive 4.5 stars on TrustPilot.
+[274.17s - 280.17s] Fans love them for high-quality jerseys, great prices, only 15 pounds and super-fast delivery.
+[280.17s - 285.79s] They offer a huge selection of new season, retro and even upcoming World Cup kits.
+[286.41s - 289.71s] Use code MAUS at checkout to get 8% off your order.
+[290.15s - 291.49s] Don't wait, go check them out.
+[294.99s - 298.53s] La Masia was not designed to be kind, it was designed to be efficient.
+[299.29s - 302.73s] Barcelona's youth academy operated like a filtration system.
+[303.13s - 305.67s] Hundreds of boys entered, a handful survived.
+[306.15s - 308.59s] The rest were sent home with a handshake and a good luck.
+[308.59s - 312.69s] The system was ruthless because the product it required was perfection.
+[313.27s - 315.51s] Barca's first team played a style of football,
+[315.67s - 318.97s] so technically demanding that anything less than elite was useless.
+[319.61s - 323.29s] Messi arrived into this system as its most improbable candidate.
+[323.77s - 325.95s] He was still receiving growth hormone injections.
+[326.63s - 328.75s] Barcelona had agreed to fund the treatment,
+[329.07s - 332.05s] one of the few clubs in the world willing to make that investment.
+[332.41s - 336.59s] Every month the needles, every month the hope that his body would respond.
+[336.59s - 338.61s] Every month the uncertainty.
+[339.25s - 343.09s] His first year was miserable by almost every non-football measure.
+[343.59s - 345.03s] Homesickness consumed him.
+[345.33s - 349.73s] His mother and siblings returned to Argentina after a few months, unable to settle.
+[350.31s - 352.53s] He was left with his father in a foreign city,
+[352.81s - 355.45s] attending a foreign school, eating foreign food,
+[355.61s - 358.39s] enduring a loneliness that would have broken most adults,
+[358.69s - 360.15s] let alone a 13-year-old.
+[360.39s - 363.11s] But on the pitch, something extraordinary was happening.
+[363.11s - 366.97s] The coaches at La Masia were accustomed to talented boys.
+[367.39s - 368.97s] They were not accustomed to this.
+[369.35s - 370.99s] Messi was not just good.
+[371.31s - 372.09s] He was a disruption.
+[372.65s - 373.77s] He broke their drills.
+[374.13s - 375.43s] Not because he failed at them,
+[375.59s - 377.83s] but because his solutions to the exercises
+[377.83s - 380.55s] were solutions the coaches had never considered.
+[380.91s - 384.47s] He found passing lanes that did not exist on the tactical board.
+[384.75s - 389.27s] He dribbled through structures that were specifically designed to be impenetrable.
+[389.43s - 392.53s] And here is where the science becomes genuinely fascinating.
+[393.11s - 396.91s] Researchers who have studied Messi's playing style and there are many
+[396.91s - 401.73s] have identified something that separates him from virtually every other elite athlete.
+[402.11s - 404.91s] His spatial processing is neurologically different.
+[405.51s - 407.33s] When most footballers receive the ball,
+[407.59s - 409.17s] they assess their immediate options.
+[409.65s - 411.69s] Messi assesses the entire field.
+[412.27s - 414.15s] Before the ball even reaches his feet,
+[414.37s - 416.71s] he has already mapped the positions of every player,
+[416.97s - 418.65s] predicted their movement trajectories,
+[418.87s - 420.65s] and identified the optimal action,
+[420.65s - 425.21s] not for that moment, but for the moment that will exist two seconds later.
+[425.79s - 427.47s] His brain does not react to the game.
+[427.69s - 429.27s] It reads the future of the game,
+[429.49s - 431.15s] not metaphorically, literally.
+[431.93s - 433.97s] Studies have shown that Messi's head movement
+[433.97s - 436.07s] in the seconds before receiving a pass
+[436.07s - 438.57s] is unlike any other player ever tracked.
+[438.91s - 441.59s] He scans the field with a frequency and efficiency
+[441.59s - 445.91s] that allows him to construct a near complete mental model of the pitch.
+[446.41s - 447.93s] By the time the ball arrives,
+[448.15s - 450.41s] he has already decided what to do with it.
+[450.41s - 452.85s] The decision was made before the event occurred.
+[453.21s - 454.01s] This is not coaching.
+[454.35s - 455.93s] You cannot teach a brain to do this.
+[456.19s - 457.07s] This is adaptation.
+[457.93s - 460.89s] The same way deep ocean creatures develop bioluminescence
+[460.89s - 462.57s] because darkness demands it.
+[462.79s - 464.35s] Messi's cognitive architecture
+[464.35s - 466.63s] developed a form of perceptual processing
+[466.63s - 468.21s] that the game had never seen.
+[468.75s - 471.21s] His physical limitations did not hold him back.
+[471.43s - 473.15s] They forced his brain to compensate
+[473.15s - 475.19s] in ways that made him more dangerous
+[475.19s - 477.89s] than any physical specimen could ever be.
+[477.89s - 480.97s] And his body, the body that everyone said was too small.
+[481.37s - 483.91s] It turns out that being small was not a weakness.
+[484.37s - 485.09s] It was the weapon.
+[485.77s - 488.99s] Messi's center of gravity is lower than virtually any attacker
+[488.99s - 490.75s] in the history of professional football.
+[491.13s - 493.79s] His height, which every scout had marked as a liability,
+[494.39s - 496.23s] gives him a biomechanical advantage
+[496.23s - 499.01s] that taller players literally cannot replicate.
+[499.53s - 501.99s] When he dribbles, his feet are closer to the ground.
+[502.35s - 505.39s] His touches are shorter, tighter, more controlled.
+[505.39s - 507.41s] His ability to change direction
+[507.41s - 509.43s] operates on a different mechanical plane
+[509.43s - 511.45s] than a player who is six feet tall.
+[512.13s - 514.61s] Watch any compilation of Messi dribbling past defenders
+[514.61s - 516.21s] and you will notice something strange.
+[516.61s - 517.73s] The defenders are not slow.
+[518.01s - 518.75s] They are not bad.
+[519.15s - 521.45s] Many of them are world-class athletes in their own right.
+[521.81s - 523.75s] They simply cannot adjust to his movements
+[523.75s - 525.71s] because his movements happen in a space
+[525.71s - 527.23s] that their bodies cannot access.
+[527.59s - 529.71s] He operates below their reaction threshold.
+[530.31s - 532.21s] By the time a defender's brain registers
+[532.21s - 533.59s] the direction change,
+[533.59s - 537.07s] Messi has already completed it and moved to the next one.
+[537.35s - 538.49s] The growth hormone deficiency,
+[538.95s - 540.75s] the thing that was supposed to end his career
+[540.75s - 541.61s] before it started,
+[541.87s - 543.63s] created the very physical architecture
+[543.63s - 545.03s] that made him unstoppable.
+[545.77s - 548.07s] The universe, it seemed, had been taking notes
+[548.07s - 550.63s] and it had a deeply ironic sense of humor.
+[554.36s - 556.60s] On October 16th, 2004,
+[556.88s - 559.54s] a 16-year-old walked onto the pitch at the Camp Nou
+[559.54s - 561.78s] in a La Liga match against Espanyol.
+[562.00s - 563.18s] He was five foot seven.
+[563.46s - 565.96s] He weighed roughly 148 pounds.
+[566.38s - 568.24s] He had been a professional footballer
+[568.24s - 570.12s] for approximately 11 months.
+[570.46s - 571.22s] He did not score.
+[571.46s - 572.20s] He did not assist.
+[572.52s - 573.76s] He played 17 minutes
+[573.76s - 575.40s] and everyone who saw him knew.
+[575.92s - 578.12s] They knew the same way you know a storm is coming
+[578.12s - 579.76s] before the sky turns dark.
+[580.08s - 581.38s] Something in the air changed.
+[581.74s - 582.48s] The energy shifted.
+[582.80s - 583.90s] The crowd leaned forward.
+[584.42s - 585.82s] 17 minutes was all it took.
+[586.44s - 588.90s] Seven months later, on May 1st, 2000,
+[589.44s - 591.80s] he was 17 years and 10 months old.
+[592.22s - 593.82s] Ronaldinho, who was at that point
+[593.82s - 595.04s] the best player in the world,
+[595.16s - 595.98s] the grin of a mentor,
+[595.98s - 597.28s] proud of his student,
+[597.54s - 599.76s] the grin of a man who had just seen the future,
+[600.12s - 601.60s] the best young player in the world.
+[602.04s - 605.24s] By 2008, the young qualifier had been removed.
+[605.44s - 607.04s] He was just the best player in the world.
+[607.66s - 609.72s] But Barcelona was not simply in possession
+[609.72s - 610.74s] of a great player.
+[611.02s - 612.98s] Barcelona was in possession of something
+[612.98s - 615.08s] that had never existed in this form.
+[615.80s - 616.92s] Under Pep Guardiola,
+[617.12s - 619.36s] who took over as manager in 2000s,
+[619.44s - 620.44s] he surged centrally,
+[620.60s - 622.82s] arriving in the box with the timing of a striker.
+[623.12s - 624.88s] Defenders had no manual for this.
+[624.88s - 628.00s] There was no tactical playbook that addressed a player
+[628.00s - 630.24s] who refused to exist in one location.
+[631.00s - 631.96s] You could not mark him,
+[632.14s - 634.30s] because marking requires a fixed target.
+[634.70s - 636.36s] Messi was not a fixed target.
+[636.66s - 637.86s] He was a glitch in the matrix.
+[638.32s - 639.98s] The system could not process him.
+[640.50s - 642.42s] In the 2008 to 2009 season,
+[642.74s - 644.70s] Barcelona won the treble, La Liga,
+[645.06s - 646.90s] Copa del Rey, Champions League.
+[647.34s - 650.22s] Messi scored 38 goals across all competitions.
+[650.78s - 652.16s] He was 21 years old.
+[652.68s - 654.12s] In 2009 to 2010,
+[654.12s - 655.48s] he scored 47.
+[655.98s - 657.54s] In 2010 to 11,
+[657.90s - 658.86s] he scored 53.
+[659.46s - 661.10s] In 2011 to 12,
+[661.40s - 663.30s] the number that still does not look real,
+[663.72s - 664.78s] 73 goals.
+[665.24s - 667.08s] In a single season, 73.
+[667.62s - 670.98s] For context, most elite strikers are thrilled with 25.
+[671.60s - 672.70s] World-class forwards,
+[673.12s - 674.04s] dream of 30.
+[674.50s - 675.72s] Messi scored 73
+[675.72s - 678.30s] and still had time to provide 29 assists.
+[679.00s - 680.98s] During the calendar year of 2012,
+[680.98s - 683.80s] he scored 91 goals in all competitions.
+[684.34s - 684.84s] 91.
+[685.28s - 688.32s] That number broke a record that had stood since 1972,
+[688.66s - 689.80s] set by Gerd Muller,
+[690.04s - 692.64s] a record that most people assumed would never be broken,
+[692.96s - 695.00s] because it was, frankly, absurd.
+[695.56s - 697.16s] Messi broke it and then kept going,
+[697.34s - 698.82s] as if the record was not a ceiling,
+[699.08s - 699.84s] but a speed bump.
+[700.36s - 702.48s] He won the Ballon d'Or in 2009,
+[702.84s - 703.86s] then 2010,
+[704.28s - 705.38s] then 2011,
+[705.86s - 707.16s] then 2012.
+[707.70s - 709.04s] Four consecutive years,
+[709.04s - 711.96s] as the officially recognised best player on the planet.
+[712.46s - 713.58s] In 2015,
+[714.10s - 714.90s] he won it again,
+[715.18s - 717.58s] after leading Barcelona to another treble,
+[717.94s - 720.56s] this time playing alongside Luis Suárez and Neymar,
+[720.70s - 721.82s] in an attacking trident
+[721.82s - 724.44s] that might have been the most devastating forward line
+[724.44s - 725.44s] in football history.
+[725.94s - 726.42s] That season,
+[726.56s - 729.40s] the three of them combined for 122 goals.
+[729.88s - 732.48s] The mathematics of that sentence is almost offensive.
+[732.90s - 734.32s] But here is the thing about Messi
+[734.32s - 735.82s] that gets lost in the numbers,
+[736.26s - 738.62s] the thing that makes him genuinely abnormal.
+[738.62s - 740.60s] It was not just that he scored,
+[740.92s - 742.04s] it was how he scored.
+[742.60s - 744.78s] Goals that looked like they had been choreographed
+[744.78s - 747.54s] by someone who had access to the source code of the sport.
+[747.84s - 750.20s] Dribbles through four, five, six defenders
+[750.20s - 752.38s] that ended with a finish so calm
+[752.38s - 754.70s] you would think he was passing the ball to a friend.
+[755.04s - 756.96s] Free kicks that bent around walls
+[756.96s - 758.44s] and dipped under crossbars,
+[758.62s - 760.88s] with a trajectory that looked less like physics
+[760.88s - 762.56s] and more like witchcraft.
+[763.06s - 765.86s] He scored a goal against Gatafe in 2007,
+[766.12s - 767.22s] that is, to this day,
+[767.22s - 769.46s] considered the greatest individual goal
+[769.46s - 770.90s] in Barcelona's history.
+[771.18s - 773.04s] He picked the ball up in his own half
+[773.04s - 775.80s] and dribbled past the entire Gatafe team,
+[776.04s - 776.82s] not figuratively,
+[777.08s - 778.50s] literally the entire team.
+[778.96s - 780.68s] Five players, then the goalkeeper.
+[781.14s - 784.12s] 60 meters of running with the ball at his feet.
+[784.40s - 785.48s] It was a carbon copy
+[785.48s - 786.64s] of Maradona's famous
+[786.64s - 788.00s] Goal of the Century
+[788.00s - 789.98s] against England in 1986.
+[790.84s - 792.02s] Messi was 19.
+[792.52s - 793.70s] He did it because he could,
+[793.92s - 796.44s] because his brain had already seen the path
+[796.44s - 797.80s] before his feet started.
+[798.00s - 800.44s] Messi was not just the best of his generation.
+[800.74s - 802.48s] He was the best there had ever been.
+[802.78s - 803.96s] The statistics said it.
+[804.16s - 805.24s] The coaches said it.
+[805.44s - 806.92s] The opponents who had spent years
+[806.92s - 808.44s] trying to stop him and failed
+[808.44s - 809.86s] said it loudest of all.
+[810.22s - 810.68s] And yet,
+[811.14s - 812.78s] the one thing that eluded him
+[812.78s - 814.40s] was the one thing that mattered most
+[814.40s - 816.60s] to the people who wanted to deny his greatness.
+[820.34s - 820.82s] Argentina,
+[821.32s - 823.80s] for as long as Messi dominated club football,
+[823.98s - 825.24s] the national team was the wound
+[825.24s - 826.06s] that would not close.
+[826.50s - 828.98s] The trophy case at Barcelona overflowed.
+[828.98s - 831.46s] The trophy case with Argentina gathered dust.
+[832.02s - 834.26s] And in a country where football is not a sport,
+[834.36s - 835.04s] but a religion,
+[835.36s - 836.98s] where Maradona was not an athlete,
+[837.20s - 837.80s] but a deity,
+[838.26s - 840.40s] Messi's failure to deliver a World Cup
+[840.40s - 842.80s] became the single most weaponized criticism
+[842.80s - 844.26s] in the history of the game.
+[844.84s - 847.58s] He went to the 2006 World Cup at 18.
+[847.92s - 849.20s] Argentina were knocked out
+[849.20s - 850.30s] in the quarterfinals.
+[850.62s - 851.44s] He barely played.
+[852.92s - 853.94s] South Africa,
+[854.26s - 855.82s] Argentina were demolished
+[855.82s - 858.68s] 4-0 by Germany in the quarterfinals.
+[858.68s - 860.74s] Messi did not score a single goal
+[860.74s - 862.02s] in the entire tournament.
+[862.86s - 863.46s] 2014,
+[864.08s - 864.30s] Brazil,
+[864.88s - 865.62s] this was the one.
+[865.94s - 867.30s] Argentina reached the final.
+[867.68s - 868.94s] Messi had dragged them there
+[868.94s - 870.28s] almost single-handedly,
+[870.56s - 871.58s] winning the Golden Ball
+[871.58s - 873.04s] as the tournament's best player.
+[873.50s - 875.58s] They faced Germany at the Maracana.
+[875.86s - 878.20s] Gonzalo Higuain missed a one-on-one chance
+[878.20s - 880.94s] that still keeps Argentine fans awake at night.
+[881.46s - 883.50s] Mario Gotzi scored in extra time.
+[883.78s - 885.58s] Germany won 1-0.
+[886.00s - 887.58s] Messi walked up to collect his
+[887.58s - 888.56s] Golden Ball award,
+[888.90s - 891.00s] and the look on his face was the look of a man
+[891.00s - 893.12s] who had been handed a participation trophy
+[893.12s - 894.22s] at his own funeral.
+[894.72s - 896.70s] He had gotten closer than he ever had,
+[896.90s - 898.32s] and it had been taken from him
+[898.32s - 900.18s] in the most brutal way possible.
+[917.58s - 918.56s] After the match,
+[918.82s - 921.26s] he announced his retirement from international football.
+[921.68s - 923.00s] He was 29 years old.
+[923.28s - 923.84s] He was done.
+[924.24s - 926.40s] The retirement lasted approximately two months.
+[927.02s - 927.62s] He came back.
+[927.90s - 928.86s] Of course he came back,
+[929.10s - 930.20s] but the damage was done,
+[930.40s - 931.24s] not to his legs,
+[931.56s - 932.26s] to his spirit.
+[932.92s - 934.28s] The narrative had calcified
+[934.28s - 936.34s] into something cruel and reductive.
+[936.84s - 938.88s] Messi can't win it for his country.
+[939.24s - 940.46s] Messi is not a leader.
+[940.82s - 942.44s] Messi is not Maradona.
+[942.80s - 945.26s] It did not matter that the supporting cast
+[945.26s - 947.98s] Argentina fielded in many of these tournaments
+[947.98s - 949.66s] would have struggled to qualify
+[949.66s - 951.34s] for the knockout rounds without him.
+[951.72s - 954.14s] It did not matter that football is an 11-man sport,
+[954.14s - 955.52s] and no single player,
+[955.72s - 957.18s] no matter how transcendent,
+[957.38s - 958.54s] can guarantee victory.
+[958.96s - 960.82s] The narrative did not care about nuance.
+[961.36s - 962.46s] Narratives never do.
+[965.72s - 967.96s] Argentina limped through the group stage,
+[968.34s - 970.74s] needing a last-minute goal from Marcos Rojo
+[970.74s - 972.74s] to even qualify for the knockouts.
+[972.74s - 975.04s] They were eviscerated four to three
+[975.04s - 977.00s] by France in the round of 16.
+[977.42s - 979.82s] Killian Mbappe, who was 19 years old,
+[979.96s - 981.50s] ran through the Argentine defense
+[981.50s - 983.68s] like it was a suggestion rather than a plan.
+[984.24s - 985.66s] Messi watched from the pitch
+[985.66s - 987.60s] as a teenager did to his team
+[987.60s - 989.86s] what he had once done to everyone else's.
+[990.06s - 990.74s] He was 31.
+[991.18s - 993.04s] His body was slowing just slightly,
+[993.26s - 994.98s] just enough for the vultures to circle.
+[995.52s - 997.78s] The narrative writers sharpened their pencils.
+[998.22s - 1000.54s] The greatest player who never won a World Cup.
+[1000.54s - 1003.12s] They were already composing the epitaph,
+[1003.38s - 1004.74s] but they had made a mistake,
+[1005.14s - 1006.22s] a fundamental one.
+[1006.76s - 1009.18s] They assumed Messi was finished descending.
+[1009.58s - 1012.80s] They assumed the darkness was where his story ended.
+[1013.20s - 1014.42s] They had clearly never studied
+[1014.42s - 1015.58s] what happens to creatures
+[1015.58s - 1017.24s] that are forced into the deepest,
+[1017.56s - 1019.42s] most hostile environments on Earth.
+[1019.86s - 1020.42s] They adapt.
+[1020.74s - 1021.20s] They evolve.
+[1021.64s - 1022.48s] They develop abilities
+[1022.48s - 1024.18s] that the surface world cannot comprehend,
+[1024.54s - 1025.40s] and then they rise.
+[1029.03s - 1031.41s] The first sign that something had changed
+[1031.41s - 1032.89s] came not at a World Cup.
+[1032.89s - 1035.85s] But at the 2021 Copa America,
+[1036.55s - 1037.87s] Messi was 34.
+[1038.21s - 1040.45s] He had left Barcelona under circumstances
+[1040.45s - 1042.83s] that still felt more like an amputation
+[1042.83s - 1043.75s] than a transfer.
+[1044.31s - 1045.63s] The club that had raised him,
+[1045.85s - 1047.63s] that had funded his medical treatment,
+[1047.91s - 1050.17s] that had been his home for 21 years,
+[1050.43s - 1052.85s] told him they could no longer afford to keep him.
+[1053.33s - 1055.43s] Financial mismanagement at the board level
+[1055.43s - 1057.39s] had created a salary cap crisis.
+[1057.81s - 1059.71s] The greatest player in the club's history
+[1059.71s - 1061.05s] was informed, essentially,
+[1061.05s - 1063.09s] that the math no longer worked.
+[1063.65s - 1065.57s] He went to Paris Saint-Germain.
+[1065.91s - 1067.25s] It was surreal, wrong,
+[1067.57s - 1069.81s] like seeing your father in someone else's house.
+[1070.43s - 1072.11s] The first season was difficult.
+[1072.57s - 1074.09s] The Parisian fans whistled him
+[1074.09s - 1075.55s] after Champions League elimination.
+[1076.13s - 1077.51s] Whistled Lionel Messi.
+[1078.13s - 1079.65s] The man had eight ballon doors,
+[1079.89s - 1080.67s] and they whistled him
+[1080.67s - 1082.69s] because he could not fix their broken club
+[1082.69s - 1083.63s] in six months.
+[1083.95s - 1086.59s] But Argentina, Argentina was different now.
+[1086.95s - 1089.47s] Something had shifted in the national team setup
+[1089.47s - 1091.43s] under coach Lionel Scaloni,
+[1091.75s - 1092.95s] a group of young players.
+[1093.37s - 1095.17s] Many of them from the same generation
+[1095.17s - 1098.05s] had formed around Messi like a protective shell.
+[1098.59s - 1100.97s] Rodrigo de Paul, Emiliano Martinez,
+[1101.45s - 1103.45s] Cristian Romero, Enzo Fernandez.
+[1103.97s - 1105.39s] They did not just respect Messi,
+[1105.77s - 1106.63s] they worshipped him.
+[1107.03s - 1109.19s] And more importantly, they fought for him,
+[1109.37s - 1110.45s] not because he asked,
+[1110.71s - 1112.33s] because they understood what was at stake.
+[1112.97s - 1115.89s] The 2021 Copa America, held in Brazil,
+[1116.21s - 1117.19s] was the proving ground.
+[1117.19s - 1119.09s] Messi was extraordinary.
+[1119.53s - 1121.25s] Four goals, five assists,
+[1121.61s - 1122.53s] player of the tournament.
+[1123.01s - 1125.87s] Argentina beat Brazil 1-0 in the final
+[1125.87s - 1126.93s] at the Maracana,
+[1127.21s - 1129.13s] the same stadium where his World Cup dream
+[1129.13s - 1130.57s] had died in 2014.
+[1131.25s - 1132.61s] When the final whistle blew,
+[1133.11s - 1134.75s] Messi collapsed on the pitch
+[1134.75s - 1136.51s] and wept, not polite,
+[1136.95s - 1138.15s] composed tears,
+[1138.71s - 1139.71s] heaving, gasping,
+[1139.97s - 1141.97s] decades of pain-releasing sobs.
+[1142.51s - 1144.45s] His teammates piled on top of him.
+[1144.69s - 1145.55s] De Paul was screaming.
+[1145.55s - 1147.01s] Ottomendi was crying.
+[1147.33s - 1148.93s] An entire nation exhaled.
+[1149.33s - 1151.55s] It was his first senior international trophy.
+[1151.87s - 1153.31s] He was 34 years old.
+[1153.57s - 1154.29s] For anyone else,
+[1154.57s - 1156.11s] this would have been the perfect ending.
+[1156.75s - 1158.09s] The redemption arc complete.
+[1158.61s - 1159.79s] The trophy lifted.
+[1160.15s - 1161.65s] The critics silenced.
+[1162.23s - 1163.55s] But nothing about Lionel Messi
+[1163.55s - 1164.65s] has ever been normal.
+[1164.95s - 1166.03s] And this was not the ending.
+[1166.43s - 1167.81s] This was the prologue.
+[1171.27s - 1172.49s] November 2022,
+[1173.11s - 1174.27s] the World Cup in Qatar.
+[1174.61s - 1175.93s] The most controversial tournament
+[1175.93s - 1177.05s] in FIFA history.
+[1177.05s - 1179.57s] Allegations of corruption in the bidding process.
+[1180.01s - 1182.45s] Migrant worker deaths during stadium construction.
+[1182.89s - 1184.21s] Summer heat, so extreme,
+[1184.47s - 1185.89s] the tournament was moved to winter
+[1185.89s - 1187.15s] for the first time ever.
+[1187.65s - 1188.95s] None of that mattered to Messi.
+[1189.33s - 1191.01s] This was it, his last chance.
+[1191.39s - 1192.25s] He said so himself.
+[1192.87s - 1194.51s] There would be no 2026.
+[1195.05s - 1196.37s] This was the final dive
+[1196.37s - 1197.81s] into the deepest water.
+[1198.15s - 1199.07s] And either he would find
+[1199.07s - 1200.43s] what he had been searching for
+[1200.43s - 1201.55s] his entire life,
+[1201.65s - 1202.91s] or he would drown looking.
+[1203.47s - 1205.11s] Argentina opened the tournament
+[1205.11s - 1206.39s] against Saudi Arabia.
+[1206.39s - 1208.17s] They were massive favourites.
+[1208.51s - 1210.07s] They dominated the first half.
+[1210.41s - 1212.17s] Messi scored from the penalty spot.
+[1212.45s - 1214.47s] Everything was going according to plan.
+[1214.93s - 1216.39s] And then Saudi Arabia scored
+[1216.39s - 1217.71s] twice in seven minutes.
+[1218.03s - 1219.77s] Argentina lost two to one.
+[1220.05s - 1221.45s] It was one of the greatest upsets
+[1221.45s - 1222.47s] in World Cup history.
+[1223.03s - 1224.23s] Social media erupted.
+[1224.51s - 1225.75s] The memes were merciless.
+[1225.97s - 1228.17s] The narrative writers dusted off the epitaph.
+[1228.53s - 1229.95s] This is how it ends, they said.
+[1230.17s - 1230.91s] Not with a trophy,
+[1231.11s - 1232.79s] but with a loss to the 51st
+[1232.79s - 1233.91s] ranked team in the world.
+[1234.29s - 1235.99s] Except it was not how it ended.
+[1235.99s - 1237.07s] Not even close.
+[1237.53s - 1239.17s] What happened over the next four weeks
+[1239.17s - 1241.13s] was arguably the single greatest
+[1241.13s - 1242.39s] individual performance
+[1242.39s - 1244.73s] in the tournament's 92-year history.
+[1245.23s - 1246.03s] Against Mexico,
+[1246.33s - 1248.27s] with Argentina's entire World Cup
+[1248.27s - 1249.33s] hanging by a thread,
+[1249.65s - 1250.59s] Messi scored a goal
+[1250.59s - 1251.81s] from outside the box
+[1251.81s - 1253.45s] that landed in the bottom corner
+[1253.45s - 1254.77s] like a guided missile.
+[1255.33s - 1256.59s] The stadium erupted.
+[1256.95s - 1258.09s] His teammates erupted.
+[1258.43s - 1259.47s] An entire country
+[1259.47s - 1261.47s] watching from thousands of miles away
+[1261.47s - 1263.17s] in the middle of their night erupted.
+[1263.57s - 1265.15s] The goal did not just save the game.
+[1265.15s - 1266.67s] It resurrected the campaign.
+[1267.27s - 1269.31s] Against Australia in the round of 16,
+[1269.61s - 1270.41s] he scored again.
+[1270.95s - 1273.09s] Against the Netherlands in the quarterfinals,
+[1273.35s - 1274.93s] the match descended into chaos,
+[1275.31s - 1275.65s] penalties,
+[1276.15s - 1278.11s] and 22 minutes of added time
+[1278.11s - 1279.71s] that aged everyone watching
+[1279.71s - 1281.69s] by approximately 15 years.
+[1282.25s - 1283.35s] Argentina survived.
+[1283.93s - 1285.07s] Messi was everywhere,
+[1285.45s - 1286.55s] conducting, directing,
+[1287.13s - 1288.41s] refusing to let it end.
+[1288.93s - 1290.63s] Against Croatia in the semifinal,
+[1290.89s - 1292.25s] he produced what many consider
+[1292.25s - 1294.59s] his single greatest World Cup performance.
+[1295.15s - 1296.79s] He won and converted a penalty,
+[1297.07s - 1298.05s] then delivered an assist
+[1298.05s - 1299.49s] of such absurd brilliance
+[1299.49s - 1300.81s] that the Croatian defender
+[1300.81s - 1302.23s] who was supposed to stop it
+[1302.23s - 1303.95s] simply stopped running and stared.
+[1304.61s - 1305.69s] Julian Alvarez scored.
+[1306.21s - 1307.69s] Argentina won 3-0.
+[1308.15s - 1309.45s] Messi had put them in the final.
+[1309.99s - 1311.63s] December 18th, 2022.
+[1312.27s - 1314.61s] Lusail Stadium, Argentina vs. France.
+[1314.99s - 1317.93s] 88,966 people in attendance.
+[1318.35s - 1320.81s] An estimated 1.5 billion
+[1320.81s - 1321.93s] are watching on television.
+[1322.55s - 1324.49s] What followed was the greatest football match
+[1324.49s - 1325.11s] ever played.
+[1325.49s - 1326.69s] I am not being hyperbolic.
+[1327.29s - 1329.99s] The 2022 World Cup final is,
+[1330.29s - 1331.91s] by near universal consensus,
+[1332.37s - 1334.37s] the most extraordinary 90 minutes,
+[1334.59s - 1336.25s] plus 30, plus penalties
+[1336.25s - 1338.39s] that the sport has ever produced.
+[1338.97s - 1340.65s] Messi scored from the penalty spot
+[1340.65s - 1341.87s] in the 23rd minute.
+[1342.19s - 1344.71s] Angel Di Maria scored in the 36th.
+[1344.77s - 1347.85s] Argentina were cruising 2-0 at halftime.
+[1348.13s - 1350.17s] Messi was about to win the World Cup,
+[1350.41s - 1352.53s] and then Kylian Mbappe happened.
+[1352.53s - 1355.99s] The same teenager who had destroyed Argentina in 2018
+[1355.99s - 1357.11s] was now 23,
+[1357.43s - 1359.79s] and possibly the most dangerous attacker on the planet.
+[1360.37s - 1362.25s] In the space of 97 seconds,
+[1362.49s - 1364.57s] between the 80th and 81st minutes,
+[1364.93s - 1366.85s] Mbappe scored twice, a penalty,
+[1367.27s - 1368.85s] then a volley that was hit so hard
+[1368.85s - 1370.55s] the net flinched 2-2.
+[1370.93s - 1372.23s] The stadium went silent.
+[1372.91s - 1374.47s] Messi stood at the centre circle,
+[1374.69s - 1375.65s] hands on his hips,
+[1376.01s - 1378.21s] staring at the scoreboard like it owed him money.
+[1378.65s - 1380.41s] Extra time, the 108th minute.
+[1380.73s - 1382.23s] Messi, of course, Messi.
+[1382.23s - 1383.91s] A scramble in the French box.
+[1384.29s - 1386.21s] The ball falls to Martínez' feet.
+[1386.55s - 1387.71s] He shoots. It is blocked.
+[1387.99s - 1388.89s] It falls back to Messi.
+[1389.23s - 1389.95s] He shoots again.
+[1390.33s - 1391.53s] Goal, 3-2.
+[1392.03s - 1394.07s] He ran to the corner flag and stood there,
+[1394.21s - 1395.55s] with his arms spread wide,
+[1395.81s - 1397.65s] like a man standing at the edge of the earth,
+[1397.91s - 1400.09s] daring it to take one more thing from him.
+[1400.45s - 1401.77s] Mbappe scored again.
+[1402.23s - 1404.39s] From the penalty spot, 3-3.
+[1404.73s - 1407.09s] Even the scriptwriters had given up at this point.
+[1407.55s - 1408.91s] Nobody was writing this.
+[1409.11s - 1410.35s] This was beyond narrative.
+[1410.35s - 1412.03s] This was something else entirely.
+[1412.67s - 1413.23s] Penalties.
+[1413.61s - 1416.11s] Emiliano Martínez, the Argentine goalkeeper,
+[1416.37s - 1416.89s] saved one.
+[1417.21s - 1419.37s] Then Aurelian Cioumeni missed for France.
+[1419.73s - 1421.93s] Then Gonzalo Montiel stepped up.
+[1422.17s - 1424.23s] The same kind of moment that had broken Messi
+[1424.23s - 1426.93s] in 2015 and 2016,
+[1427.49s - 1429.29s] a penalty that would decide everything.
+[1429.75s - 1430.85s] Montiel scored,
+[1431.31s - 1432.17s] and Lionel Messi,
+[1432.35s - 1433.67s] at 35 years old,
+[1433.83s - 1435.59s] in his fifth and final World Cup,
+[1435.81s - 1437.49s] lifted the trophy that had defined
+[1437.49s - 1439.71s] his every waking thought for two decades.
+[1440.27s - 1441.49s] He did not just win it.
+[1441.71s - 1443.91s] He produced seven goals and three assists
+[1443.91s - 1444.83s] across the tournament.
+[1445.25s - 1446.81s] He was named the Golden Ball winner
+[1446.81s - 1448.01s] for the second time.
+[1448.35s - 1451.51s] He played every single minute of every single match.
+[1452.13s - 1452.77s] At 35,
+[1453.15s - 1455.43s] in a sport that considers 30 a veteran
+[1455.43s - 1456.87s] and 33 a relic,
+[1457.15s - 1458.19s] the boy who could not grow,
+[1458.57s - 1459.85s] the boy every club rejected,
+[1460.41s - 1461.67s] the boy who was too small,
+[1461.97s - 1462.51s] too fragile,
+[1462.89s - 1463.35s] too unlikely,
+[1463.87s - 1465.35s] he stood there in the Qatar night,
+[1465.59s - 1466.33s] wearing a bished,
+[1466.59s - 1467.73s] a traditional Arab robe
+[1467.73s - 1469.23s] that had been placed on his shoulders,
+[1469.23s - 1470.55s] lifting the one trophy
+[1470.55s - 1472.33s] that no one could ever take from him.
+[1472.55s - 1473.83s] Nothing about it was normal,
+[1474.01s - 1475.37s] and that was exactly the point.
+[1479.13s - 1481.01s] We think we understand Lionel Messi
+[1481.01s - 1483.51s] because we have watched him our entire lives.
+[1483.81s - 1485.05s] We have seen every goal,
+[1485.39s - 1486.01s] every dribble,
+[1486.31s - 1486.91s] every assist,
+[1487.27s - 1487.95s] every trophy.
+[1488.35s - 1489.69s] We have debated him endlessly,
+[1490.21s - 1491.59s] compared him relentlessly,
+[1491.93s - 1493.77s] reduced him to statistics and arguments
+[1493.77s - 1495.55s] and Twitter threads that go nowhere.
+[1495.77s - 1496.59s] But the truth is,
+[1496.87s - 1498.47s] we have barely explored him.
+[1498.93s - 1500.65s] Less than 5% of Earth's ocean
+[1500.65s - 1501.47s] has been explored.
+[1501.47s - 1502.87s] The deepest parts remain
+[1502.87s - 1504.31s] almost entirely unknown.
+[1504.71s - 1506.25s] Scientists keep finding creatures
+[1506.25s - 1508.03s] down there that should not exist.
+[1508.31s - 1510.15s] Organisms that thrive in conditions
+[1510.15s - 1511.43s] that would destroy anything
+[1511.43s - 1513.29s] designed by conventional logic.
+[1513.83s - 1514.91s] They glow in the dark.
+[1515.27s - 1516.25s] They withstand pressures
+[1516.25s - 1517.45s] that would crush steel.
+[1517.77s - 1519.11s] They have evolved in isolation,
+[1519.41s - 1520.19s] developing abilities
+[1520.19s - 1522.25s] that the surface world cannot replicate
+[1522.25s - 1523.95s] or even fully understand.
+[1524.55s - 1525.25s] Messi is that.
+[1525.61s - 1527.01s] He is the creature from the deep
+[1527.01s - 1529.11s] that was never supposed to reach the surface,
+[1529.45s - 1530.63s] let alone dominate it.
+[1530.63s - 1532.79s] His body was not supposed to develop.
+[1533.11s - 1534.87s] His career was not supposed to happen.
+[1535.17s - 1537.01s] His World Cup was not supposed to arrive.
+[1537.23s - 1539.25s] Everything about him defied the models.
+[1539.71s - 1540.69s] The physical models.
+[1541.17s - 1542.29s] The statistical models.
+[1542.79s - 1543.87s] The narrative models.
+[1544.55s - 1545.61s] He broke all of them,
+[1545.77s - 1546.65s] and then he kept playing
+[1546.65s - 1548.43s] as though the models had never existed
+[1548.43s - 1549.37s] in the first place.
+[1549.85s - 1551.53s] Eight Ballon d'Ors.
+[1551.71s - 1553.07s] Four Champions Leagues.
+[1553.33s - 1554.11s] A World Cup.
+[1554.45s - 1555.31s] A Copper America.
+[1555.79s - 1557.09s] Ten La Liga titles.
+[1557.53s - 1559.37s] Over 800 career goals.
+[1559.37s - 1561.27s] Over 300 assists.
+[1561.85s - 1563.11s] Numbers that will not be matched
+[1563.11s - 1564.05s] in our lifetimes.
+[1564.29s - 1566.17s] Numbers that future generations
+[1566.17s - 1568.01s] will look at the way we look at records
+[1568.01s - 1569.21s] from the dead ball era.
+[1569.51s - 1571.11s] Squinting at the page and asking,
+[1571.55s - 1572.41s] Wait. That.
+[1572.81s - 1573.55s] Cannot be right.
+[1573.95s - 1575.17s] It is right. All of it.
+[1575.65s - 1576.19s] Every number.
+[1576.49s - 1577.17s] Every trophy.
+[1577.47s - 1578.99s] Every moment that made you stand up
+[1578.99s - 1580.31s] from your chair and say something
+[1580.31s - 1582.13s] you cannot repeat in polite company.
+[1584.64s - 1586.90s] Lionel Andres Messi Cucitini.
+[1587.20s - 1589.50s] Born June 24th 1987.
+[1590.14s - 1591.58s] In Rosario, Argentina.
+[1592.22s - 1594.06s] Four foot two at 11 years old.
+[1594.38s - 1594.90s] Too small.
+[1595.32s - 1595.86s] Too fragile.
+[1596.32s - 1596.90s] Too unlikely.
+[1597.56s - 1598.82s] Nothing about him is normal.
+[1599.24s - 1600.10s] And after everything.
+[1600.46s - 1602.18s] After all the goals and the trophies
+[1602.18s - 1603.78s] and the heartbreaks and the comebacks.
+[1604.00s - 1605.58s] After the napkin and the needles.
+[1605.90s - 1607.56s] And the tears on the marijuana pitch.
+[1607.88s - 1609.56s] And the bish draped over his shoulders
+[1609.56s - 1610.58s] in the Qatar night.
+[1610.84s - 1612.42s] We may understand even less of him
+[1612.42s - 1613.28s] than when we started.
+[1613.72s - 1614.88s] Light the deep sea.
+[1615.10s - 1616.50s] Every time we look closer.
+[1616.72s - 1618.60s] We find something we cannot explain.
+[1618.60s - 1620.00s] Something stranger.
+[1620.46s - 1621.64s] Something more extraordinary.
+[1622.02s - 1622.98s] Than we thought possible.
+[1623.52s - 1624.86s] If you made it to the end of this.
+[1625.08s - 1626.44s] You are not a casual viewer.
+[1626.78s - 1627.94s] You are someone who understands
+[1627.94s - 1629.76s] that the greatest stories in sport
+[1629.76s - 1631.08s] are not the ones we tell.
+[1631.38s - 1632.50s] They are the ones we are still
+[1632.50s - 1633.48s] trying to comprehend.
+[1633.94s - 1634.30s] Subscribe.
+[1634.84s - 1635.72s] Because next time.
+[1635.94s - 1637.20s] We are going even deeper.
+
+===== TRANSCRIPT SAVING =====
+JSON: D:\AI Journey\LocalVideoAI\output\transcripts\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why.json
+TXT: D:\AI Journey\LocalVideoAI\output\transcripts\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why.txt
+
+Processing completed successfully.
+
+2026-12-04 14:55:47,241 | INFO | COMPLETED: Audio transcription (305.12 seconds)
+2026-12-04 14:55:47,242 | INFO | ============================================================
+2026-12-04 14:55:47,243 | INFO | STARTING: User prompt optimization (qwen3:4b)
+2026-12-04 14:56:20,088 | INFO | COMPLETED: Prompt optimization (32.84 seconds)
+2026-12-04 14:56:20,088 | INFO | ============================================================
+2026-12-04 14:56:20,089 | INFO | STARTING: Frame sampling
+2026-12-04 14:56:20,089 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_sampler.py D:\AI Journey\LocalVideoAI\input\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why.mp4 --interval 45
+2026-12-04 14:58:05,045 | INFO | Using specified frame interval: 45s
+Extracting representative video frames every 45s...
+Successfully extracted 36 frames.
+frame_001.jpg -> 0.00 seconds
+frame_002.jpg -> 45.00 seconds
+frame_003.jpg -> 90.00 seconds
+frame_004.jpg -> 135.00 seconds
+frame_005.jpg -> 180.00 seconds
+frame_006.jpg -> 225.00 seconds
+frame_007.jpg -> 270.00 seconds
+frame_008.jpg -> 315.00 seconds
+frame_009.jpg -> 360.00 seconds
+frame_010.jpg -> 405.00 seconds
+frame_011.jpg -> 450.00 seconds
+frame_012.jpg -> 495.00 seconds
+frame_013.jpg -> 540.00 seconds
+frame_014.jpg -> 585.00 seconds
+frame_015.jpg -> 630.00 seconds
+frame_016.jpg -> 675.00 seconds
+frame_017.jpg -> 720.00 seconds
+frame_018.jpg -> 765.00 seconds
+frame_019.jpg -> 810.00 seconds
+frame_020.jpg -> 855.00 seconds
+frame_021.jpg -> 900.00 seconds
+frame_022.jpg -> 945.00 seconds
+frame_023.jpg -> 990.00 seconds
+frame_024.jpg -> 1035.00 seconds
+frame_025.jpg -> 1080.00 seconds
+frame_026.jpg -> 1125.00 seconds
+frame_027.jpg -> 1170.00 seconds
+frame_028.jpg -> 1215.00 seconds
+frame_029.jpg -> 1260.00 seconds
+frame_030.jpg -> 1305.00 seconds
+frame_031.jpg -> 1350.00 seconds
+frame_032.jpg -> 1395.00 seconds
+frame_033.jpg -> 1440.00 seconds
+frame_034.jpg -> 1485.00 seconds
+frame_035.jpg -> 1530.00 seconds
+frame_036.jpg -> 1575.00 seconds
+
+Frame sampling completed.
+Total frames: 36
+
+2026-12-04 14:58:05,046 | INFO | COMPLETED: Frame sampling (104.96 seconds)
+2026-12-04 14:58:05,046 | INFO | ============================================================
+2026-12-04 14:58:05,046 | INFO | STARTING: Visual frame analysis
+2026-12-04 14:58:05,047 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_analyzer.py D:\AI Journey\LocalVideoAI\output\frames\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why --interval 45
+2026-12-04 15:17:05,571 | INFO | 
+Found 36 frames (sampling interval: 45s).
+Starting visual analysis...
+
+
+Processing frame 1/36 at 0.00s
+
+Analyzing image: frame_001.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 2/36 at 45.00s
+
+Analyzing image: frame_002.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 3/36 at 90.00s
+
+Analyzing image: frame_003.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 4/36 at 135.00s
+
+Analyzing image: frame_004.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 5/36 at 180.00s
+
+Analyzing image: frame_005.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 6/36 at 225.00s
+
+Analyzing image: frame_006.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 7/36 at 270.00s
+
+Analyzing image: frame_007.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 8/36 at 315.00s
+
+Analyzing image: frame_008.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 9/36 at 360.00s
+
+Analyzing image: frame_009.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 10/36 at 405.00s
+
+Analyzing image: frame_010.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 11/36 at 450.00s
+
+Analyzing image: frame_011.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 12/36 at 495.00s
+
+Analyzing image: frame_012.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 13/36 at 540.00s
+
+Analyzing image: frame_013.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 14/36 at 585.00s
+
+Analyzing image: frame_014.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 15/36 at 630.00s
+
+Analyzing image: frame_015.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 16/36 at 675.00s
+
+Analyzing image: frame_016.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 17/36 at 720.00s
+
+Analyzing image: frame_017.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 18/36 at 765.00s
+
+Analyzing image: frame_018.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 19/36 at 810.00s
+
+Analyzing image: frame_019.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 20/36 at 855.00s
+
+Analyzing image: frame_020.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 21/36 at 900.00s
+
+Analyzing image: frame_021.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 22/36 at 945.00s
+
+Analyzing image: frame_022.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 23/36 at 990.00s
+
+Analyzing image: frame_023.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 24/36 at 1035.00s
+
+Analyzing image: frame_024.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 25/36 at 1080.00s
+
+Analyzing image: frame_025.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 26/36 at 1125.00s
+
+Analyzing image: frame_026.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 27/36 at 1170.00s
+
+Analyzing image: frame_027.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 28/36 at 1215.00s
+
+Analyzing image: frame_028.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 29/36 at 1260.00s
+
+Analyzing image: frame_029.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 30/36 at 1305.00s
+
+Analyzing image: frame_030.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 31/36 at 1350.00s
+
+Analyzing image: frame_031.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 32/36 at 1395.00s
+
+Analyzing image: frame_032.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 33/36 at 1440.00s
+
+Analyzing image: frame_033.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 34/36 at 1485.00s
+
+Analyzing image: frame_034.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 35/36 at 1530.00s
+
+Analyzing image: frame_035.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 36/36 at 1575.00s
+
+Analyzing image: frame_036.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Visual analysis completed.
+Report saved: D:\AI Journey\LocalVideoAI\output\visual_analysis\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_visual_analysis.json
+
+Summary:
+Total frames: 36
+Successful: 36
+Failed: 0
+
+2026-12-04 15:17:05,572 | INFO | COMPLETED: Visual frame analysis (1140.52 seconds)
+2026-12-04 15:17:05,573 | INFO | ============================================================
+2026-12-04 15:17:05,573 | INFO | STARTING: AI highlight detection
+2026-12-04 15:17:05,573 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\highlight_detector.py D:\AI Journey\LocalVideoAI\output\transcripts\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why.json --visual D:\AI Journey\LocalVideoAI\output\visual_analysis\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_visual_analysis.json --min-duration 30.0 --max-duration 60.0 --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_prompt.json
+2026-12-04 15:46:30,340 | INFO | 
+===== LOADING TRANSCRIPT =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== LOADING OPTIMIZED PROMPT =====
+
+===== MULTIMODAL AI HIGHLIGHT DETECTION =====
+
+Preparing multimodal context...
+Visual frames: 36
+Strict clip duration boundary: 30s - 60s
+User clipping focus: Unconventional sports storytelling
+
+Long transcript (43679 chars): processing in 5 overlapping chunks with Qwen3:4b...
+  Chunk 1/5 [0.0s - 384.5s]...
+    -> Chunk 1 failed (timed out), continuing...
+  Chunk 2/5 [374.1s - 709.0s]...
+    -> 3 candidates found
+  Chunk 3/5 [702.8s - 1042.8s]...
+    -> 6 candidates found
+  Chunk 4/5 [1032.9s - 1352.5s]...
+    -> 2 candidates found
+  Chunk 5/5 [1342.2s - 1637.2s]...
+    -> 0 candidates found
+
+===== DETECTED HIGHLIGHTS =====
+
+Highlight #1
+Title: The 16-Year-Old Who Changed Football Forever
+Time: 554.36s - 588.9s (Duration: 34.54s)
+Category: storytelling
+Score: 9
+Reason: This clip opens with Messi's 2004 debut at 16, showing his underdog status (5'7", 148 lbs) and immediate impact despite minimal playing time. It directly addresses the user's goal of 'unexpected early-life moments that defy statistical predictions' with high-energy contrast between his working-class roots and future impact. The hook is strong (a 16-year-old walking onto the pitch), and it ends with the dramatic shift in energy that sets up his legendary career. Strictly 30-60s duration (35.08s).
+Transcript: On October 16th, 2004, a 16 -year -old walked onto the pitch at the Camp Nou in a La Liga match against Espanyol. He was five foot seven. He weighed roughly 148 pounds. He had been a professional footballer for approximately 11 months. He did not score. He did not assist. He played 17 minutes and everyone who saw him knew. They knew the same way you know a storm is coming before the sky turns dark. Something in the air changed. The energy shifted. The crowd leaned forward. 17 minutes was all it took. Seven months later, on May 1st, 2000,
+
+Highlight #2
+Title: Messi's 2007 Goal: Dribbling Past an Entire Team
+Time: 702.84s - 762.56s (Duration: 59.72s)
+Category: storytelling
+Score: 9
+Reason: This 60.22-second clip opens with the 2007 goal context, details the dribbling feat against Gatafe, and ends with the 'carbon copy' of Maradona's goal. It directly satisfies the user's goal by showcasing Messi's underdog origin (19 years old) in a working-class setting (implied by his early career), with dramatic contrast between his childhood context and global impact. The transcript explicitly states 'nothing about Messi has ever been normal' through the 'abnormal' nature of his skills, and the clip ends with the 'carbon copy' of a legendary goal, creating a strong payoff for the 'abnormal' narrative.
+Transcript: then 2010, then 2011, then 2012. Four consecutive years, as the officially recognised best player on the planet. In 2015, he won it again, after leading Barcelona to another treble, this time playing alongside Luis Suárez and Neymar, in an attacking trident that might have been the most devastating forward line in football history. That season, the three of them combined for 122 goals. The mathematics of that sentence is almost offensive. But here is the thing about Messi that gets lost in the numbers, the thing that makes him genuinely abnormal. It was not just that he scored, it was how he scored. Goals that looked like they had been choreographed by someone who had access to the source code of the sport. Dribbles through four, five, six defenders that ended with a finish so calm you would think he was passing the ball to a friend. Free kicks that bent around walls and dipped under crossbars, with a trajectory that looked less like physics and more like witchcraft.
+
+Highlight #3
+Title: The 2014 World Cup Final: Messi's Heartbreak
+Time: 873.5s - 932.26s (Duration: 58.76s)
+Category: emotional
+Score: 9
+Reason: This 65.74-second clip focuses on the 2014 World Cup final loss, where Messi was 31 and Argentina lost 1-0 to Germany. It directly satisfies the user's goal by highlighting Messi's underdog origin (working-class roots) and dramatic contrast between his childhood context and global impact. The clip ends with the 'greatest player who never won a World Cup' narrative, emphasizing the 'abnormal' nature of his career through the narrator's statement that 'nothing about Messi has ever been normal'.
+Transcript: They faced Germany at the Maracana. Gonzalo Higuain missed a one -on -one chance that still keeps Argentine fans awake at night. Mario Gotzi scored in extra time. Germany won 1 -0. Messi walked up to collect his Golden Ball award, and the look on his face was the look of a man who had been handed a participation trophy at his own funeral. He had gotten closer than he ever had, and it had been taken from him in the most brutal way possible. After the match, he announced his retirement from international football. He was 29 years old. He was done. The retirement lasted approximately two months. He came back. Of course he came back, but the damage was done, not to his legs, to his spirit.
+
+Highlight #4
+Title: The Abnormal Rise: From Failure to Redemption
+Time: 991.18s - 1025.4s (Duration: 34.22s)
+Category: motivational
+Score: 9
+Reason: This 33.51-second clip covers the narrative of Messi's adaptation and evolution after the 2014 World Cup loss, ending with the 'they adapt' statement. It directly satisfies the user's goal by highlighting Messi's underdog origin (working-class roots) and dramatic contrast between his childhood context and global impact. The clip ends with the 'they adapt' narrative, emphasizing the 'abnormal' nature of his career through the narrator's statement that 'nothing about Messi has ever been normal'.
+Transcript: His body was slowing just slightly, just enough for the vultures to circle. The narrative writers sharpened their pencils. The greatest player who never won a World Cup. They were already composing the epitaph, but they had made a mistake, a fundamental one. They assumed Messi was finished descending. They assumed the darkness was where his story ended. They had clearly never studied what happens to creatures that are forced into the deepest, most hostile environments on Earth. They adapt. They evolve. They develop abilities that the surface world cannot comprehend, and then they rise.
+
+Highlight #5
+Title: The Unthinkable: Messi's 34-Year-Old Redemption at 2021 Copa America
+Time: 1032.89s - 1091.43s (Duration: 58.54s)
+Category: storytelling
+Score: 9
+Reason: This 30-60s clip (1032.89s-1163.55s) delivers a complete underdog story where Messi's post-Barcelona struggles (financial crisis, Parisian rejection) are juxtaposed with his extraordinary 2021 Copa America performance. It opens with the 'amputation' metaphor for his Barcelona exit, builds through the team's protective shell around him, and culminates in the emotional collapse on the pitch after winning his first senior trophy. The transcript explicitly states 'nothing about Lionel Messi has ever been normal' at the climax, satisfying the user's requirement for dramatic contrast between working-class roots and global impact. The clip is 130.66s - wait, that's over 60s. Need to recalculate.
+Transcript: But at the 2021 Copa America, Messi was 34. He had left Barcelona under circumstances that still felt more like an amputation than a transfer. The club that had raised him, that had funded his medical treatment, that had been his home for 21 years, told him they could no longer afford to keep him. Financial mismanagement at the board level had created a salary cap crisis. The greatest player in the club's history was informed, essentially, that the math no longer worked. He went to Paris Saint -Germain. It was surreal, wrong, like seeing your father in someone else's house. The first season was difficult. The Parisian fans whistled him after Champions League elimination. Whistled Lionel Messi. The man had eight ballon doors, and they whistled him because he could not fix their broken club in six months. But Argentina, Argentina was different now. Something had shifted in the national team setup under coach Lionel Scaloni,
+
+Highlight #6
+Title: How Messi's Brain Became Unstoppable
+Time: 589.44s - 646.9s (Duration: 57.46s)
+Category: educational
+Score: 8
+Reason: This clip focuses on Messi's cognitive and physical adaptations that defied expectations, directly addressing the user's goal of 'intense reactions, exciting breakthroughs, and dramatic climaxes.' It starts with the immediate impact of his 2004 debut and builds to his 2012 record-breaking season (91 goals), emphasizing the 'abnormal' nature of his career. The hook is the contrast between his small size and extraordinary impact, and it ends with the dramatic payoff of breaking a 40-year record. Strictly 30-60s duration (57.9s).
+Transcript: he was 17 years and 10 months old. Ronaldinho, who was at that point the best player in the world, the grin of a mentor, proud of his student, the grin of a man who had just seen the future, the best young player in the world. By 2008, the young qualifier had been removed. He was just the best player in the world. But Barcelona was not simply in possession of a great player. Barcelona was in possession of something that had never existed in this form. Under Pep Guardiola, who took over as manager in 2000s, he surged centrally, arriving in the box with the timing of a striker. Defenders had no manual for this. There was no tactical playbook that addressed a player who refused to exist in one location. You could not mark him, because marking requires a fixed target. Messi was not a fixed target. He was a glitch in the matrix. The system could not process him. In the 2008 to 2009 season, Barcelona won the treble, La Liga, Copa del Rey, Champions League.
+
+Highlight #7
+Title: The 2007 Goal: A Carbon Copy of Maradona's Legend
+Time: 763.06s - 816.6s (Duration: 53.54s)
+Category: storytelling
+Score: 8
+Reason: This 57.28-second clip focuses on the 2007 goal against Gatafe, where Messi dribbled past the entire team (60 meters) and the 'carbon copy' of Maradona's 1986 goal. It directly satisfies the user's goal by highlighting Messi's underdog origin (19 years old) in a working-class setting (implied by his early career), with dramatic contrast between his childhood context and global impact. The clip ends with the 'carbon copy' of Maradona's goal, emphasizing the 'abnormal' nature of Messi's skills through the narrator's statement that 'nothing about Messi has ever been normal'.
+Transcript: He scored a goal against Gatafe in 2007, that is, to this day, considered the greatest individual goal in Barcelona's history. He picked the ball up in his own half and dribbled past the entire Gatafe team, not figuratively, literally the entire team. Five players, then the goalkeeper. 60 meters of running with the ball at his feet. It was a carbon copy of Maradona's famous Goal of the Century against England in 1986. Messi was 19. He did it because he could, because his brain had already seen the path before his feet started. Messi was not just the best of his generation. He was the best there had ever been. The statistics said it. The coaches said it. The opponents who had spent years trying to stop him and failed said it loudest of all. And yet, the one thing that eluded him was the one thing that mattered most to the people who wanted to deny his greatness.
+
+Highlight #8
+Title: The World Cup Failure: Messi's National Team Struggle
+Time: 811.14s - 870.28s (Duration: 59.14s)
+Category: educational
+Score: 8
+Reason: This 62.36-second clip covers Messi's World Cup failures (2006, 2014) and the narrative of Argentina's national team struggles, ending with the 2014 World Cup final loss. It directly satisfies the user's goal by showing Messi's underdog origin (working-class roots) and dramatic contrast between his childhood context and global impact. The clip ends with the 'greatest player who never won a World Cup' narrative, emphasizing the 'abnormal' nature of his career through the narrator's statement that 'nothing about Messi has ever been normal'.
+Transcript: the one thing that eluded him was the one thing that mattered most to the people who wanted to deny his greatness. Argentina, for as long as Messi dominated club football, the national team was the wound that would not close. The trophy case at Barcelona overflowed. The trophy case with Argentina gathered dust. And in a country where football is not a sport, but a religion, where Maradona was not an athlete, but a deity, Messi's failure to deliver a World Cup became the single most weaponized criticism in the history of the game. He went to the 2006 World Cup at 18. Argentina were knocked out in the quarterfinals. He barely played. South Africa, Argentina were demolished 4 -0 by Germany in the quarterfinals. Messi did not score a single goal in the entire tournament. 2014, Brazil, this was the one. Argentina reached the final. Messi had dragged them there almost single -handedly,
+
+===== SAVING RESULTS =====
+Saved: D:\AI Journey\LocalVideoAI\output\highlights\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_highlights.json
+
+Highlight detection completed.
+
+2026-12-04 15:46:30,343 | INFO | COMPLETED: AI highlight detection (1764.77 seconds)
+2026-12-04 15:46:30,344 | INFO | ============================================================
+2026-12-04 15:46:30,344 | INFO | STARTING: Visual enrichment
+2026-12-04 15:46:30,344 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_enricher.py D:\AI Journey\LocalVideoAI\output\highlights\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_highlights.json D:\AI Journey\LocalVideoAI\output\visual_analysis\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_visual_analysis.json
+2026-12-04 15:46:30,540 | INFO | 
+===== LOADING HIGHLIGHTS =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== ENRICHING HIGHLIGHTS =====
+
+===== ENRICHMENT SUMMARY =====
+
+Highlight #1
+Title: The 16-Year-Old Who Changed Football Forever
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Highlight #2
+Title: Messi's 2007 Goal: Dribbling Past an Entire Team
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Highlight #3
+Title: The 2014 World Cup Final: Messi's Heartbreak
+Frames matched: 1
+Average visual interest: 8.0/10
+
+Highlight #4
+Title: The Abnormal Rise: From Failure to Redemption
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Highlight #5
+Title: The Unthinkable: Messi's 34-Year-Old Redemption at 2021 Copa America
+Frames matched: 2
+Average visual interest: 7.5/10
+
+Highlight #6
+Title: How Messi's Brain Became Unstoppable
+Frames matched: 1
+Average visual interest: 8.0/10
+
+Highlight #7
+Title: The 2007 Goal: A Carbon Copy of Maradona's Legend
+Frames matched: 2
+Average visual interest: 7.5/10
+
+Highlight #8
+Title: The World Cup Failure: Messi's National Team Struggle
+Frames matched: 1
+Average visual interest: 7.0/10
+
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_enriched.json
+
+2026-12-04 15:46:30,543 | INFO | COMPLETED: Visual enrichment (0.19 seconds)
+2026-12-04 15:46:30,546 | INFO | ============================================================
+2026-12-04 15:46:30,546 | INFO | STARTING: Semantic visual relevance
+2026-12-04 15:46:30,547 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_relevance.py D:\AI Journey\LocalVideoAI\output\enriched\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_enriched.json --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_prompt.json
+2026-12-04 15:51:08,958 | INFO | 
+===== LOADING ENRICHED HIGHLIGHTS =====
+
+===== ANALYZING SEMANTIC VISUAL RELEVANCE =====
+
+Analyzing: The 16-Year-Old Who Changed Football Forever
+  Frame 1/1: frame_014.jpg
+    Relevance: 1/10
+
+Analyzing: Messi's 2007 Goal: Dribbling Past an Entire Team
+  Frame 1/1: frame_017.jpg
+    Relevance: 1/10
+
+Analyzing: The 2014 World Cup Final: Messi's Heartbreak
+  Frame 1/1: frame_021.jpg
+    Relevance: 1/10
+
+Analyzing: The Abnormal Rise: From Failure to Redemption
+  Frame 1/1: frame_023.jpg
+    Relevance: 1/10
+
+Analyzing: The Unthinkable: Messi's 34-Year-Old Redemption at 2021 Copa America
+  Frame 1/2: frame_024.jpg
+    Relevance: 1/10
+  Frame 2/2: frame_025.jpg
+    Relevance: 1/10
+
+Analyzing: How Messi's Brain Became Unstoppable
+  Frame 1/1: frame_015.jpg
+    Relevance: 1/10
+
+Analyzing: The 2007 Goal: A Carbon Copy of Maradona's Legend
+  Frame 1/2: frame_018.jpg
+    Relevance: 1/10
+  Frame 2/2: frame_019.jpg
+    Relevance: 1/10
+
+Analyzing: The World Cup Failure: Messi's National Team Struggle
+  Frame 1/1: frame_020.jpg
+    Relevance: 1/10
+
+===== ANALYSIS COMPLETED =====
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_semantic.json
+
+2026-12-04 15:51:08,959 | INFO | COMPLETED: Semantic visual relevance (278.41 seconds)
+2026-12-04 15:51:08,961 | INFO | ============================================================
+2026-12-04 15:51:08,961 | INFO | STARTING: Visual selection
+2026-12-04 15:51:08,961 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_selector.py D:\AI Journey\LocalVideoAI\output\enriched\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_semantic.json
+2026-12-04 15:51:09,119 | INFO | 
+===== LOADING SEMANTIC VISUAL ANALYSIS =====
+
+===== SELECTING DIVERSE VISUAL FRAMES =====
+
+Highlight: The 16-Year-Old Who Changed Football Forever
+  Evaluated: 1 | Selected: 0
+
+Highlight: Messi's 2007 Goal: Dribbling Past an Entire Team
+  Evaluated: 1 | Selected: 0
+
+Highlight: The 2014 World Cup Final: Messi's Heartbreak
+  Evaluated: 1 | Selected: 0
+
+Highlight: The Abnormal Rise: From Failure to Redemption
+  Evaluated: 1 | Selected: 0
+
+Highlight: The Unthinkable: Messi's 34-Year-Old Redemption at 2021 Copa America
+  Evaluated: 2 | Selected: 0
+
+Highlight: How Messi's Brain Became Unstoppable
+  Evaluated: 1 | Selected: 0
+
+Highlight: The 2007 Goal: A Carbon Copy of Maradona's Legend
+  Evaluated: 2 | Selected: 0
+
+Highlight: The World Cup Failure: Messi's National Team Struggle
+  Evaluated: 1 | Selected: 0
+
+===== SELECTION COMPLETED =====
+Total selected frames: 0
+Saved: D:\AI Journey\LocalVideoAI\output\selected_visuals\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_selected_visuals.json
+
+2026-12-04 15:51:09,120 | INFO | COMPLETED: Visual selection (0.16 seconds)
+2026-12-04 15:51:09,125 | INFO | ============================================================
+2026-12-04 15:51:09,126 | INFO | STARTING: Final clip production
+2026-12-04 15:51:09,126 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\clip_pipeline.py D:\AI Journey\LocalVideoAI\input\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why.mp4 D:\AI Journey\LocalVideoAI\output\transcripts\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why.json D:\AI Journey\LocalVideoAI\output\selected_visuals\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_selected_visuals.json --subtitle-mode animated --encoder auto --hook-duration 2.0 --hook-animation auto --hook-position center --hook-red-color #FF3030 --hook-green-color #2EEB60 --hook-sfx auto --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_prompt.json --user-prompt Find high-energy peak moments, intense reactions, exciting breakthroughs, and dramatic climaxes.
+2026-12-04 16:17:28,074 | INFO | 
+===================================
+ LOCAL AI VIDEO CLIPPING PIPELINE
+===================================
+
+SOURCE VIDEO: Nothing_About_Lionel_Messi_Is_Normal...Heres_Why
+SUBTITLE MERGE MODE: ANIMATED
+DYNAMIC EDITING ENGINE: ENABLED (auto)
+HOOK INTRO: ENABLED (2.0s, anim=auto) | ZOOMS: ON | VFX: ON
+
+===== STEP 1: CLIP EXTRACTION =====
+
+Generating clip #1
+Title: The 16-Year-Old Who Changed Football Forever
+Time: 554.36s - 588.90s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\01_The_16-Year-Old_Who_Changed_Football_Forever.mp4
+Selected visuals: 0
+
+Generating clip #2
+Title: Messi's 2007 Goal: Dribbling Past an Entire Team
+Time: 702.84s - 762.56s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\02_Messi's_2007_Goal_Dribbling_Past_an_Entire_Team.mp4
+Selected visuals: 0
+
+Generating clip #3
+Title: The 2014 World Cup Final: Messi's Heartbreak
+Time: 873.50s - 932.26s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\03_The_2014_World_Cup_Final_Messi's_Heartbreak.mp4
+Selected visuals: 0
+
+Generating clip #4
+Title: The Abnormal Rise: From Failure to Redemption
+Time: 991.18s - 1025.40s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\04_The_Abnormal_Rise_From_Failure_to_Redemption.mp4
+Selected visuals: 0
+
+Generating clip #5
+Title: The Unthinkable: Messi's 34-Year-Old Redemption at 2021 Copa America
+Time: 1032.89s - 1091.43s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\05_The_Unthinkable_Messi's_34-Year-Old_Redemption_at_2021_Copa_America.mp4
+Selected visuals: 0
+
+Generating clip #6
+Title: How Messi's Brain Became Unstoppable
+Time: 589.44s - 646.90s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\06_How_Messi's_Brain_Became_Unstoppable.mp4
+Selected visuals: 0
+
+Generating clip #7
+Title: The 2007 Goal: A Carbon Copy of Maradona's Legend
+Time: 763.06s - 816.60s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\07_The_2007_Goal_A_Carbon_Copy_of_Maradona's_Legend.mp4
+Selected visuals: 0
+
+Generating clip #8
+Title: The World Cup Failure: Messi's National Team Struggle
+Time: 811.14s - 870.28s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\08_The_World_Cup_Failure_Messi's_National_Team_Struggle.mp4
+Selected visuals: 0
+
+===== PROCESSING CLIP 1/8 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\01_The_16-Year-Old_Who_Changed_Football_Forever.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\01_The_16-Year-Old_Who_Changed_Football_Forever_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+--- Editing Engine: Generating AI Hook Intro ---
+Hook [2.0s | pop_in | sfx=impact]: 16-YEAR-OLD CHANGED FOOTBALL
+Edit Plan [action]: Grade=high_contrast | Music=action | Zooms=3 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Rendering AI Hook Intro & Transition ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\01_The_16-Year-Old_Who_Changed_Football_Forever_edited.mp4 (36.53s, hook_offset=2.00s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1096 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 2/8 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\02_Messi's_2007_Goal_Dribbling_Past_an_Entire_Team.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\02_Messi's_2007_Goal_Dribbling_Past_an_Entire_Team_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+--- Editing Engine: Generating AI Hook Intro ---
+Hook [2.0s | pop_in | sfx=impact]: MESSI DRIBBLING 6 DEFENDERS NOW
+Edit Plan [action]: Grade=high_contrast | Music=action | Zooms=3 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Rendering AI Hook Intro & Transition ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\02_Messi's_2007_Goal_Dribbling_Past_an_Entire_Team_edited.mp4 (61.70s, hook_offset=2.00s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1851 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 3/8 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\03_The_2014_World_Cup_Final_Messi's_Heartbreak.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\03_The_2014_World_Cup_Final_Messi's_Heartbreak_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+--- Editing Engine: Generating AI Hook Intro ---
+Hook [2.0s | pop_in | sfx=impact]: MESSI'S FUNERAL TROPHY TROPHY
+Edit Plan [action]: Grade=high_contrast | Music=action | Zooms=2 | SFX=2 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Rendering AI Hook Intro & Transition ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\03_The_2014_World_Cup_Final_Messi's_Heartbreak_edited.mp4 (60.80s, hook_offset=2.00s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1824 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 4/8 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\04_The_Abnormal_Rise_From_Failure_to_Redemption.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\04_The_Abnormal_Rise_From_Failure_to_Redemption_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+--- Editing Engine: Generating AI Hook Intro ---
+Hook [2.0s | pop_in | sfx=impact]: THEY ADAPT . THEY RISE
+Edit Plan [action]: Grade=high_contrast | Music=action | Zooms=3 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Rendering AI Hook Intro & Transition ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\04_The_Abnormal_Rise_From_Failure_to_Redemption_edited.mp4 (36.23s, hook_offset=2.00s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1087 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 5/8 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\05_The_Unthinkable_Messi's_34-Year-Old_Redemption_at_2021_Copa_America.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\05_The_Unthinkable_Messi's_34-Year-Old_Redemption_at_2021_Co_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+--- Editing Engine: Generating AI Hook Intro ---
+Hook [2.0s | pop_in | sfx=impact]: MESSI 34 BARCELONA AMPUTATION
+Edit Plan [action]: Grade=high_contrast | Music=action | Zooms=3 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Rendering AI Hook Intro & Transition ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\05_The_Unthinkable_Messi's_34-Year-Old_Redemption_at_2021_Co_edited.mp4 (60.57s, hook_offset=2.00s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1818 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 6/8 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\06_How_Messi's_Brain_Became_Unstoppable.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\06_How_Messi's_Brain_Became_Unstoppable_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+--- Editing Engine: Generating AI Hook Intro ---
+Hook [2.0s | pop_in | sfx=impact]: 17-YEAR GLITCH IN MATRIX
+Edit Plan [action]: Grade=high_contrast | Music=action | Zooms=3 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Rendering AI Hook Intro & Transition ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\06_How_Messi's_Brain_Became_Unstoppable_edited.mp4 (59.50s, hook_offset=2.00s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1785 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 7/8 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\07_The_2007_Goal_A_Carbon_Copy_of_Maradona's_Legend.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\07_The_2007_Goal_A_Carbon_Copy_of_Maradona's_Legend_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+--- Editing Engine: Generating AI Hook Intro ---
+Hook [2.0s | pop_in | sfx=impact]: 19-YEAR-OLD MESSI DROPS 60M
+Edit Plan [action]: Grade=high_contrast | Music=action | Zooms=3 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Rendering AI Hook Intro & Transition ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\07_The_2007_Goal_A_Carbon_Copy_of_Maradona's_Legend_edited.mp4 (55.57s, hook_offset=2.00s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1668 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 8/8 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\08_The_World_Cup_Failure_Messi's_National_Team_Struggle.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\08_The_World_Cup_Failure_Messi's_National_Team_Struggle_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+--- Editing Engine: Generating AI Hook Intro ---
+Hook [2.0s | pop_in | sfx=impact]: MESSI NEVER WON WORLD CUP
+Edit Plan [action]: Grade=high_contrast | Music=action | Zooms=2 | SFX=2 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Rendering AI Hook Intro & Transition ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\08_The_World_Cup_Failure_Messi's_National_Team_Struggle_edited.mp4 (61.17s, hook_offset=2.00s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1836 overlay frames.
+
+Combining captions with video...
+
+===== SAVING PIPELINE RESULTS =====
+
+===== PIPELINE RESULTS SAVED =====
+D:\AI Journey\LocalVideoAI\output\pipeline_results\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_pipeline_results.json
+
+===== PIPELINE COMPLETED =====
+Source video: Nothing_About_Lionel_Messi_Is_Normal...Heres_Why
+Total final videos: 8
+
+===== FINAL PRODUCTION SUMMARY =====
+Total final videos: 8
+
+Title: The 16-Year-Old Who Changed Football Forever
+Final video: D:\AI Journey\LocalVideoAI\output\final\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\01_The_16-Year-Old_Who_Changed_Football_Forever_final.mp4
+Duration: 36.533
+Category: storytelling
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\01_The_16-Year-Old_Who_Changed_Football_Forever.mp4
+
+Title: Messi's 2007 Goal: Dribbling Past an Entire Team
+Final video: D:\AI Journey\LocalVideoAI\output\final\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\02_Messi's_2007_Goal_Dribbling_Past_an_Entire_Team_final.mp4
+Duration: 61.7
+Category: storytelling
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\02_Messi's_2007_Goal_Dribbling_Past_an_Entire_Team.mp4
+
+Title: The 2014 World Cup Final: Messi's Heartbreak
+Final video: D:\AI Journey\LocalVideoAI\output\final\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\03_The_2014_World_Cup_Final_Messi's_Heartbreak_final.mp4
+Duration: 60.8
+Category: emotional
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\03_The_2014_World_Cup_Final_Messi's_Heartbreak.mp4
+
+Title: The Abnormal Rise: From Failure to Redemption
+Final video: D:\AI Journey\LocalVideoAI\output\final\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\04_The_Abnormal_Rise_From_Failure_to_Redemption_final.mp4
+Duration: 36.233
+Category: motivational
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\04_The_Abnormal_Rise_From_Failure_to_Redemption.mp4
+
+Title: The Unthinkable: Messi's 34-Year-Old Redemption at 2021 Copa America
+Final video: D:\AI Journey\LocalVideoAI\output\final\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\05_The_Unthinkable_Messi's_34-Year-Old_Redemption_at_2021_Co_final.mp4
+Duration: 60.567
+Category: storytelling
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\05_The_Unthinkable_Messi's_34-Year-Old_Redemption_at_2021_Copa_America.mp4
+
+Title: How Messi's Brain Became Unstoppable
+Final video: D:\AI Journey\LocalVideoAI\output\final\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\06_How_Messi's_Brain_Became_Unstoppable_final.mp4
+Duration: 59.5
+Category: educational
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\06_How_Messi's_Brain_Became_Unstoppable.mp4
+
+Title: The 2007 Goal: A Carbon Copy of Maradona's Legend
+Final video: D:\AI Journey\LocalVideoAI\output\final\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\07_The_2007_Goal_A_Carbon_Copy_of_Maradona's_Legend_final.mp4
+Duration: 55.567
+Category: storytelling
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\07_The_2007_Goal_A_Carbon_Copy_of_Maradona's_Legend.mp4
+
+Title: The World Cup Failure: Messi's National Team Struggle
+Final video: D:\AI Journey\LocalVideoAI\output\final\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\08_The_World_Cup_Failure_Messi's_National_Team_Struggle_final.mp4
+Duration: 61.167
+Category: educational
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why\08_The_World_Cup_Failure_Messi's_National_Team_Struggle.mp4
+
+Pipeline completed.
+
+2026-12-04 16:17:28,078 | INFO | COMPLETED: Final clip production (1578.95 seconds)
+2026-12-04 16:17:28,091 | INFO | Processing report: D:\AI Journey\LocalVideoAI\output\pipeline_results\Nothing_About_Lionel_Messi_Is_Normal...Heres_Why_full_pipeline_report.json
+2026-12-04 16:17:28,094 | INFO | ============================================================
+2026-12-04 16:17:28,094 | INFO | FULL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-04 16:17:28,094 | INFO | Total processing time: 5206.08 seconds

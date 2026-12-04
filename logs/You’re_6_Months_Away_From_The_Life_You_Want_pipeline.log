@@ -1,0 +1,798 @@
+2026-12-02 22:22:25,298 | INFO | Dynamic frame interval selected: 20s (video duration: 572.4s)
+2026-12-02 22:22:25,300 | INFO | ============================================================
+2026-12-02 22:22:25,300 | INFO | STARTING: Audio transcription
+2026-12-02 22:22:25,301 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\audio_processor.py D:\AI Journey\LocalVideoAI\input\You’re_6_Months_Away_From_The_Life_You_Want.mp4
+2026-12-02 22:24:37,074 | INFO | 
+===== AUDIO EXTRACTION =====
+Audio extracted: D:\AI Journey\LocalVideoAI\output\audio\You’re_6_Months_Away_From_The_Life_You_Want.wav
+
+===== SPEECH TRANSCRIPTION =====
+Loading Whisper Small INT8 model...
+Whisper model loaded.
+Starting transcription...
+[0.00s - 5.16s] You are just six months away from living the life of your dreams and all that it takes is killing
+[5.16s - 10.70s] the current version of yourself. A lot of you guys have lived every single year of your life
+[10.70s - 15.60s] and every single year you keep doing the same things. You keep telling yourself that your life
+[15.60s - 20.90s] is going to change but you don't do anything different. Now let me tell you something about
+[20.90s - 25.34s] myself and my life because I used to be in the exact same position as you guys struggling,
+[25.54s - 29.30s] trying to make it work and had these massive dreams for myself but I really didn't know
+[29.30s - 34.14s] what to do and it wasn't until I started reading and actually listening to all these
+[34.14s - 39.56s] money making podcasts where I finally actually understood what I had to do and that was just
+[39.56s - 46.62s] doing something in the first place. A lot of you guys are playing this mental masturbation game
+[46.62s - 52.36s] where you guys are watching videos maybe something like this or you guys are pretending to learn
+[52.36s - 57.32s] a skill set like e-commerce trading or whatever it may be section 8, amazon fba, whatever the
+[57.32s - 62.04s] fucking side hustle that you guys want to learn and you guys are just watching, watching, watching,
+[62.08s - 67.36s] watching, watching and consuming and not doing anything with your life. That is where the
+[67.36s - 72.10s] first big shift in my life came was when I actually decided to start taking action
+[72.10s - 76.78s] instead of just watching and consuming and funny enough for me it actually took me
+[77.58s - 81.28s] consuming this content in order to actually realize that I have to start taking action
+[81.28s - 85.62s] first. I was watching these podcasts and I was reading these books and then I finally
+[85.62s - 90.68s] realized that every single one of them was pretty much saying stop doing what you're doing right now
+[90.68s - 95.06s] and actually start pursuing this dream because every single one of you guys is just standing
+[95.06s - 99.78s] at the start line and you haven't even taken your first step forward. Now the first step forward
+[99.78s - 103.66s] can be kind of daunting because a lot of you guys are like well I don't know where to start,
+[103.80s - 106.66s] I don't know anything and that's the awesome thing about growing a skill set
+[106.66s - 111.94s] is you don't have to know anything. As long as you can just say hey look I want to start
+[111.94s - 116.48s] day trading, awesome. What can you do? You get on the fucking charts, you open up a brokerage
+[116.48s - 120.76s] account. These are very simple steps that you can do to start learning the lessons and making
+[120.76s - 124.52s] mistakes in order to get better at whatever craft you guys try and choose to try and pursue
+[124.52s - 130.64s] for yourself but it all starts with day one. The famous saying is one day or day one and
+[130.64s - 134.90s] the best time to start was yesterday, the second best time to start was today
+[134.90s - 138.78s] and as long as you guys can apply that I think that you guys will be pretty well off in this
+[138.78s - 143.86s] journey that I like to call success in life. In order to be able to turn into that version
+[143.86s - 147.58s] of yourself that you guys want to be, you like I said at the beginning of this video
+[147.58s - 153.40s] are going to have to kill the old version of yourself. In order for me to turn into the
+[153.40s - 158.24s] individual that I am today I had to eliminate every single bad habit that I was doing
+[158.24s - 162.16s] on a consistent basis during those periods when I was broke, when I was struggling,
+[162.28s - 167.98s] when I was depressed. In order to rebuild and start creating new good habits for myself
+[167.98s - 174.00s] that helped me propel towards success. I think a lot of us, especially in our early phases or like
+[174.00s - 179.26s] our broke phases, you don't want to give up certain things but that's the thing. The most
+[179.26s - 183.82s] successful people on earth, it's not what they are doing differently, it's what they are not
+[183.82s - 189.52s] doing that makes them a much bigger and a much better person than the other individual and
+[189.52s - 194.10s] that's really the biggest thing is looking at your life currently and looking at the dream
+[194.10s - 198.70s] version of you, whatever that may be, whether it's a profitable trader, whether it's someone
+[198.70s - 202.64s] that's killing it in e-commerce, whether it's an influencer that's making youtube videos and
+[202.64s - 208.18s] absolutely crushing it, you have to look at someone that is successful and say okay what are they doing
+[208.18s - 214.54s] that I'm not and also what am I doing that they are not. When I was struggling, when I was going
+[214.54s - 219.34s] through it, the biggest thing that I was doing incorrectly was like I was going out every weekend,
+[219.34s - 225.04s] I was smoking weed, I was drinking a lot and I was watching all of these fucking NBA games,
+[225.14s - 231.80s] NFL games, I was sports betting with my friends and I was spending literally a total of zero hours
+[231.80s - 237.44s] on trying to pursue something or trying to actually build a skill set versus you look at me now
+[237.44s - 242.20s] every single waking hour that I'm up, I'm pursuing something, I'm trying to get something
+[242.20s - 245.82s] done and I have teams working for me that are actively trying to get something done all
+[245.82s - 250.98s] with this greater goal and this greater mission of continuing to grow, continuing to build and
+[250.98s - 256.24s] that is the biggest difference from being at square one to being a successful individual is
+[256.24s - 261.34s] taking actions every single day and doing something every single day to get yourself one percent
+[261.34s - 265.36s] better and that's the thing, if you guys show up every single day that is going to create
+[265.36s - 272.24s] your own luck. This is something that I strongly believe in, a lot of people say oh this dude
+[272.24s - 277.54s] TJR he got lucky, fuck yeah I got lucky but guess what I got lucky more than once in my life, I got
+[277.54s - 281.38s] lucky more than twice in my life, I got lucky more than three, four, five times, I get lucky every
+[281.38s - 287.04s] single fucking day, why because I put myself in position to be lucky, I put myself in a position
+[287.04s - 291.14s] to be able to take advantage of those lucky opportunities and the way that I do that
+[291.14s - 295.72s] is by showing up every single day, do you think someone can get lucky by showing up only one
+[295.72s - 300.70s] time per year, fuck no because then that means if that one day wasn't that lucky day of
+[300.70s - 304.84s] that year then guess what, boom they're not going to be lucky but if you show up every
+[304.84s - 312.20s] single hour every single day 365 days per year you are bound to hit an exponential growth,
+[312.30s - 317.22s] you're bound to hit something that's going to cause you to get this massive gain in whatever
+[317.22s - 322.96s] you're trying to do in turn get lucky. I find it funny how a lot of people who are unsuccessful
+[322.96s - 327.52s] look at people who are successful and say oh yeah they're an overnight success or they
+[327.52s - 331.28s] just got super lucky but then you actually look at their real timeline of what it took
+[331.28s - 337.76s] and it took five, 10, 20 years even to be able to absolutely crush it and that's the thing,
+[338.10s - 343.38s] people that are broke, people that are unsuccessful, all they do is they point and they say
+[343.38s - 349.52s] this guy got lucky so I'm unable to do it but in reality every single one of them was in
+[349.52s - 353.84s] the exact same position that you guys are in today, they were down bad, they were broke,
+[353.84s - 358.06s] they were depressed, they weren't doing anything with their life and the only thing that caused them
+[358.06s - 363.56s] to change was deciding to take action and deciding to say hey I have a goal in mind and I'm going to
+[363.56s - 367.14s] wake up and I'm going to do something every single day until I can get there and then once they
+[367.14s - 371.28s] get there they say okay on to the next, how can I get to the next goal? Now the reason why
+[371.28s - 375.80s] I say six months is all that it takes for your life to change is because typically these lucky
+[375.80s - 380.70s] periods happen almost every single quarter in my opinion you get lucky twice within
+[381.54s - 386.10s] two quarters that's going to be six months of an entire year your life can change drastically,
+[386.22s - 391.30s] your life can change an insane amount over just half a year in fact like a full year I look back
+[391.30s - 397.36s] at my last year and even this current year as it's about to wrap up I'm like holy shit bro
+[397.36s - 402.24s] where did all the time go I feel like so much shit has changed I've done so much for my life
+[402.24s - 406.64s] and I've done so much for even other people's lives and I've changed so much over this past
+[406.64s - 413.88s] year and it's just like insane how much time actually 365 days is but you will never get closer
+[413.88s - 420.62s] to those dreams and to those goals if you stay here and stay doing the same stupid shit that you
+[420.62s - 426.00s] guys have been doing for your entire life nothing changes if nothing changes and if you wake up
+[426.00s - 430.52s] tomorrow and do the same exact thing that you were doing today you're not going to get
+[430.52s - 437.02s] any closer if you wake up tomorrow and you only do one thing or one hour or just like 30 minutes
+[437.02s - 441.68s] of something new you're still not going to get any closer to that dream life or to that goal that
+[441.68s - 446.90s] you guys are trying to hit you need to make drastic amounts of change in order to see a drastic
+[446.90s - 453.52s] change in your life nothing changes if nothing changes so you can't sit here and say oh I can't
+[453.52s - 457.54s] believe why I'm not a profitable trader or I can't believe why I haven't been able to
+[457.54s - 464.24s] find success in my own life because blah blah blah if you haven't done anything you should be doing
+[464.24s - 470.22s] so much volume and so much work to the point where once you actually achieve the goal that you wanted
+[470.22s - 475.34s] so badly with your life you should be like yeah it should have happened you should be
+[475.34s - 479.68s] expecting that goal to be hit because of the amount of work that you put in every single time I
+[479.68s - 484.32s] hit one of my goals I'm not surprised I'm like yeah it I was expecting this to happen because
+[484.32s - 488.52s] I knew exactly where I was headed I knew exactly that I wanted to hit that goal and I started doing
+[488.52s - 494.00s] things in order to get there so for me I sit down and I say this is the goal that I want to do now
+[494.00s - 497.88s] let me break down every single action that I can do in order to get there and a lot of people
+[497.88s - 503.20s] like you guys you guys are lacking the knowledge and lacking I guess the skill set in order to
+[503.20s - 508.28s] get there but the only way to start building the knowledge and building the skill set is by
+[508.28s - 512.90s] starting today so if there's one thing that I ask you guys to do after watching this video
+[512.90s - 518.88s] is to get up off of your ass and don't say I'll start tomorrow but start today and choose something
+[518.88s - 523.20s] find a goal find something that you've always wanted to do to do with your life and pursue it
+[523.20s - 528.44s] fucking relentlessly because the last thing that I would want with my life is to wake up on my
+[528.44s - 534.54s] deathbed and say man I regret not taking a chance I regret not taking a risk on myself I regret
+[534.54s - 538.82s] not doing this one thing that's the last thing that I want to do and I want to be on my
+[538.82s - 545.28s] deathbed and look back and be like man I'm so proud of myself so I advise every single one of you guys
+[545.28s - 550.94s] to start today at least pursue something get after it and find something that you guys can actually
+[550.94s - 557.24s] pursue relentlessly pursue with a passion and again when you guys go and put in that work
+[557.24s - 560.58s] you guys are bound to get lucky you guys are bound to see a change you guys are bound to
+[560.58s - 564.60s] actually see those exponential growths and I know for a fact that your life can look drastically
+[564.60s - 568.38s] different over the next six months so that being said I love and appreciate you guys if
+[568.38s - 571.44s] you like this video make sure you guys drop a subscribe and I'll catch you guys in the next one
+
+===== TRANSCRIPT SAVING =====
+JSON: D:\AI Journey\LocalVideoAI\output\transcripts\You’re_6_Months_Away_From_The_Life_You_Want.json
+TXT: D:\AI Journey\LocalVideoAI\output\transcripts\You’re_6_Months_Away_From_The_Life_You_Want.txt
+
+Processing completed successfully.
+
+2026-12-02 22:24:37,107 | INFO | COMPLETED: Audio transcription (131.77 seconds)
+2026-12-02 22:24:37,108 | INFO | ============================================================
+2026-12-02 22:24:37,109 | INFO | STARTING: User prompt optimization (qwen3:4b)
+2026-12-02 22:25:18,367 | INFO | COMPLETED: Prompt optimization (41.26 seconds)
+2026-12-02 22:25:18,367 | INFO | ============================================================
+2026-12-02 22:25:18,367 | INFO | STARTING: Frame sampling
+2026-12-02 22:25:18,368 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_sampler.py D:\AI Journey\LocalVideoAI\input\You’re_6_Months_Away_From_The_Life_You_Want.mp4 --interval 20
+2026-12-02 22:26:11,823 | INFO | Using specified frame interval: 20s
+Extracting representative video frames every 20s...
+Successfully extracted 29 frames.
+frame_001.jpg -> 0.00 seconds
+frame_002.jpg -> 20.00 seconds
+frame_003.jpg -> 40.00 seconds
+frame_004.jpg -> 60.00 seconds
+frame_005.jpg -> 80.00 seconds
+frame_006.jpg -> 100.00 seconds
+frame_007.jpg -> 120.00 seconds
+frame_008.jpg -> 140.00 seconds
+frame_009.jpg -> 160.00 seconds
+frame_010.jpg -> 180.00 seconds
+frame_011.jpg -> 200.00 seconds
+frame_012.jpg -> 220.00 seconds
+frame_013.jpg -> 240.00 seconds
+frame_014.jpg -> 260.00 seconds
+frame_015.jpg -> 280.00 seconds
+frame_016.jpg -> 300.00 seconds
+frame_017.jpg -> 320.00 seconds
+frame_018.jpg -> 340.00 seconds
+frame_019.jpg -> 360.00 seconds
+frame_020.jpg -> 380.00 seconds
+frame_021.jpg -> 400.00 seconds
+frame_022.jpg -> 420.00 seconds
+frame_023.jpg -> 440.00 seconds
+frame_024.jpg -> 460.00 seconds
+frame_025.jpg -> 480.00 seconds
+frame_026.jpg -> 500.00 seconds
+frame_027.jpg -> 520.00 seconds
+frame_028.jpg -> 540.00 seconds
+frame_029.jpg -> 560.00 seconds
+
+Frame sampling completed.
+Total frames: 29
+
+2026-12-02 22:26:11,823 | INFO | COMPLETED: Frame sampling (53.45 seconds)
+2026-12-02 22:26:11,824 | INFO | ============================================================
+2026-12-02 22:26:11,824 | INFO | STARTING: Visual frame analysis
+2026-12-02 22:26:11,825 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\frame_analyzer.py D:\AI Journey\LocalVideoAI\output\frames\You’re_6_Months_Away_From_The_Life_You_Want --interval 20
+2026-12-02 22:45:20,979 | INFO | 
+Found 29 frames (sampling interval: 20s).
+Starting visual analysis...
+
+
+Processing frame 1/29 at 0.00s
+
+Analyzing image: frame_001.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 2/29 at 20.00s
+
+Analyzing image: frame_002.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 3/29 at 40.00s
+
+Analyzing image: frame_003.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 4/29 at 60.00s
+
+Analyzing image: frame_004.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 5/29 at 80.00s
+
+Analyzing image: frame_005.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 6/29 at 100.00s
+
+Analyzing image: frame_006.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 7/29 at 120.00s
+
+Analyzing image: frame_007.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 8/29 at 140.00s
+
+Analyzing image: frame_008.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 9/29 at 160.00s
+
+Analyzing image: frame_009.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 10/29 at 180.00s
+
+Analyzing image: frame_010.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 11/29 at 200.00s
+
+Analyzing image: frame_011.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 12/29 at 220.00s
+
+Analyzing image: frame_012.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 13/29 at 240.00s
+
+Analyzing image: frame_013.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 14/29 at 260.00s
+
+Analyzing image: frame_014.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 15/29 at 280.00s
+
+Analyzing image: frame_015.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 16/29 at 300.00s
+
+Analyzing image: frame_016.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 17/29 at 320.00s
+
+Analyzing image: frame_017.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 18/29 at 340.00s
+
+Analyzing image: frame_018.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 19/29 at 360.00s
+
+Analyzing image: frame_019.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 20/29 at 380.00s
+
+Analyzing image: frame_020.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 21/29 at 400.00s
+
+Analyzing image: frame_021.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 22/29 at 420.00s
+
+Analyzing image: frame_022.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 23/29 at 440.00s
+
+Analyzing image: frame_023.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 24/29 at 460.00s
+
+Analyzing image: frame_024.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 25/29 at 480.00s
+
+Analyzing image: frame_025.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 26/29 at 500.00s
+
+Analyzing image: frame_026.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 27/29 at 520.00s
+
+Analyzing image: frame_027.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 28/29 at 540.00s
+
+Analyzing image: frame_028.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Processing frame 29/29 at 560.00s
+
+Analyzing image: frame_029.jpg
+Using model: qwen3-vl:4b
+Analysis completed.
+
+Visual analysis completed.
+Report saved: D:\AI Journey\LocalVideoAI\output\visual_analysis\You’re_6_Months_Away_From_The_Life_You_Want_visual_analysis.json
+
+Summary:
+Total frames: 29
+Successful: 29
+Failed: 0
+
+2026-12-02 22:45:20,980 | INFO | COMPLETED: Visual frame analysis (1149.15 seconds)
+2026-12-02 22:45:20,980 | INFO | ============================================================
+2026-12-02 22:45:20,981 | INFO | STARTING: AI highlight detection
+2026-12-02 22:45:20,981 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\highlight_detector.py D:\AI Journey\LocalVideoAI\output\transcripts\You’re_6_Months_Away_From_The_Life_You_Want.json --visual D:\AI Journey\LocalVideoAI\output\visual_analysis\You’re_6_Months_Away_From_The_Life_You_Want_visual_analysis.json --min-duration 30.0 --max-duration 60.0 --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\You’re_6_Months_Away_From_The_Life_You_Want_prompt.json
+2026-12-02 22:50:53,153 | INFO | 
+===== LOADING TRANSCRIPT =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== LOADING OPTIMIZED PROMPT =====
+
+===== MULTIMODAL AI HIGHLIGHT DETECTION =====
+
+Preparing multimodal context...
+Visual frames: 29
+Strict clip duration boundary: 30s - 60s
+User clipping focus: Educational Motivation
+
+Long transcript (13317 chars): processing in 2 overlapping chunks with Qwen3:4b...
+  Chunk 1/2 [0.0s - 380.7s]...
+    -> 3 candidates found
+  Chunk 2/2 [363.6s - 571.4s]...
+    -> 2 candidates found
+
+===== DETECTED HIGHLIGHTS =====
+
+Highlight #1
+Title: You Keep Telling Yourself Your Life Will Change But You Don't Do Anything
+Time: 0.0s - 34.14s (Duration: 34.14s)
+Category: motivational
+Score: 9
+Reason: Starts with a direct confrontation of the audience's current behavior (watching videos without action) within 3 seconds, identifies the problem of 'doing the same things' and 'telling yourself life will change', then provides the immediate solution: 'start reading podcasts' as the first actionable step. This clip is 30 seconds long and ends with a concrete, urgent call-to-action that viewers can take immediately.
+Transcript: You are just six months away from living the life of your dreams and all that it takes is killing the current version of yourself. A lot of you guys have lived every single year of your life and every single year you keep doing the same things. You keep telling yourself that your life is going to change but you don't do anything different. Now let me tell you something about myself and my life because I used to be in the exact same position as you guys struggling, trying to make it work and had these massive dreams for myself but I really didn't know what to do and it wasn't until I started reading and actually listening to all these
+
+Highlight #2
+Title: How to Start Today: One Day or Day One
+Time: 111.94s - 167.98s (Duration: 56.04s)
+Category: educational
+Score: 9
+Reason: This clip starts with the speaker directly addressing the audience's current habits (watching videos without action) and provides actionable steps to break the cycle. It begins with 'you don't have to know anything' and ends with the concrete step: 'the best time to start was yesterday, the second best time to start was today'. This clip is 48.42 seconds long and delivers a clear, immediate payoff that viewers can take action on right now.
+Transcript: day trading, awesome. What can you do? You get on the fucking charts, you open up a brokerage account. These are very simple steps that you can do to start learning the lessons and making mistakes in order to get better at whatever craft you guys try and choose to try and pursue for yourself but it all starts with day one. The famous saying is one day or day one and the best time to start was yesterday, the second best time to start was today and as long as you guys can apply that I think that you guys will be pretty well off in this journey that I like to call success in life. In order to be able to turn into that version of yourself that you guys want to be, you like I said at the beginning of this video are going to have to kill the old version of yourself. In order for me to turn into the individual that I am today I had to eliminate every single bad habit that I was doing on a consistent basis during those periods when I was broke, when I was struggling, when I was depressed. In order to rebuild and start creating new good habits for myself
+
+Highlight #3
+Title: Why Staying in Your Current Routine Prevents Life Change
+Time: 420.62s - 479.68s (Duration: 59.06s)
+Category: motivational
+Score: 9
+Reason: This clip starts by directly addressing the audience's habit of doing the same things without progress (420.62s: 'you guys have been doing for your entire life'), transitions to the problem (426.00s: 'you wake up tomorrow and do the same exact thing'), and ends with a concrete action (484.32s: 'I knew exactly where I was headed'). It's 63.7s, but the transcript spans 420.62s to 484.32s (63.7s) which is over 60s. Wait, need to check duration: 484.32 - 420.62 = 63.7s. That's over 60s. So need to adjust. Let me recheck the transcript lines.
+Transcript: guys have been doing for your entire life nothing changes if nothing changes and if you wake up tomorrow and do the same exact thing that you were doing today you're not going to get any closer if you wake up tomorrow and you only do one thing or one hour or just like 30 minutes of something new you're still not going to get any closer to that dream life or to that goal that you guys are trying to hit you need to make drastic amounts of change in order to see a drastic change in your life nothing changes if nothing changes so you can't sit here and say oh I can't believe why I'm not a profitable trader or I can't believe why I haven't been able to find success in my own life because blah blah blah if you haven't done anything you should be doing so much volume and so much work to the point where once you actually achieve the goal that you wanted so badly with your life you should be like yeah it should have happened you should be expecting that goal to be hit because of the amount of work that you put in every single time I
+
+Highlight #4
+Title: The First Step Forward: Start Taking Action Today
+Time: 67.36s - 120.76s (Duration: 53.4s)
+Category: motivational
+Score: 8
+Reason: This clip begins with the speaker transitioning from identifying the problem (watching videos without action) to a clear solution within 3 seconds: 'the first big shift in my life came was when I actually decided to start taking action'. It provides a concrete, actionable step (start taking action) and ends with the payoff: 'the best time to start was yesterday, the second best time to start was today'. This clip is 48.66 seconds long and delivers a strong motivational payoff that viewers can immediately apply.
+Transcript: first big shift in my life came was when I actually decided to start taking action instead of just watching and consuming and funny enough for me it actually took me consuming this content in order to actually realize that I have to start taking action first. I was watching these podcasts and I was reading these books and then I finally realized that every single one of them was pretty much saying stop doing what you're doing right now and actually start pursuing this dream because every single one of you guys is just standing at the start line and you haven't even taken your first step forward. Now the first step forward can be kind of daunting because a lot of you guys are like well I don't know where to start, I don't know anything and that's the awesome thing about growing a skill set is you don't have to know anything. As long as you can just say hey look I want to start day trading, awesome. What can you do? You get on the fucking charts, you open up a brokerage account. These are very simple steps that you can do to start learning the lessons and making
+
+Highlight #5
+Title: The 6-Month Rule: How to Start Today for Life Change
+Time: 494.0s - 550.94s (Duration: 56.94s)
+Category: motivational
+Score: 8
+Reason: This clip starts with a clear call to action (494.00s: 'let me break down every single action'), transitions to the solution (503.20s: 'the only way to start building the knowledge'), and ends with a strong payoff (564.60s: 'your life can look drastically different over the next six months'). It's 70.6s, which is over 60s. Need to adjust. Let me check the transcript lines.
+Transcript: let me break down every single action that I can do in order to get there and a lot of people like you guys you guys are lacking the knowledge and lacking I guess the skill set in order to get there but the only way to start building the knowledge and building the skill set is by starting today so if there's one thing that I ask you guys to do after watching this video is to get up off of your ass and don't say I'll start tomorrow but start today and choose something find a goal find something that you've always wanted to do to do with your life and pursue it fucking relentlessly because the last thing that I would want with my life is to wake up on my deathbed and say man I regret not taking a chance I regret not taking a risk on myself I regret not doing this one thing that's the last thing that I want to do and I want to be on my deathbed and look back and be like man I'm so proud of myself so I advise every single one of you guys to start today at least pursue something get after it and find something that you guys can actually
+
+===== SAVING RESULTS =====
+Saved: D:\AI Journey\LocalVideoAI\output\highlights\You’re_6_Months_Away_From_The_Life_You_Want_highlights.json
+
+Highlight detection completed.
+
+2026-12-02 22:50:53,155 | INFO | COMPLETED: AI highlight detection (332.17 seconds)
+2026-12-02 22:50:53,155 | INFO | ============================================================
+2026-12-02 22:50:53,156 | INFO | STARTING: Visual enrichment
+2026-12-02 22:50:53,156 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_enricher.py D:\AI Journey\LocalVideoAI\output\highlights\You’re_6_Months_Away_From_The_Life_You_Want_highlights.json D:\AI Journey\LocalVideoAI\output\visual_analysis\You’re_6_Months_Away_From_The_Life_You_Want_visual_analysis.json
+2026-12-02 22:50:53,397 | INFO | 
+===== LOADING HIGHLIGHTS =====
+
+===== LOADING VISUAL ANALYSIS =====
+
+===== ENRICHING HIGHLIGHTS =====
+
+===== ENRICHMENT SUMMARY =====
+
+Highlight #1
+Title: You Keep Telling Yourself Your Life Will Change But You Don't Do Anything
+Frames matched: 2
+Average visual interest: 7.0/10
+
+Highlight #2
+Title: How to Start Today: One Day or Day One
+Frames matched: 3
+Average visual interest: 7.33/10
+
+Highlight #3
+Title: Why Staying in Your Current Routine Prevents Life Change
+Frames matched: 2
+Average visual interest: 7.0/10
+
+Highlight #4
+Title: The First Step Forward: Start Taking Action Today
+Frames matched: 3
+Average visual interest: 7.0/10
+
+Highlight #5
+Title: The 6-Month Rule: How to Start Today for Life Change
+Frames matched: 3
+Average visual interest: 7.0/10
+
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\You’re_6_Months_Away_From_The_Life_You_Want_enriched.json
+
+2026-12-02 22:50:53,397 | INFO | COMPLETED: Visual enrichment (0.24 seconds)
+2026-12-02 22:50:53,398 | INFO | ============================================================
+2026-12-02 22:50:53,398 | INFO | STARTING: Semantic visual relevance
+2026-12-02 22:50:53,398 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_relevance.py D:\AI Journey\LocalVideoAI\output\enriched\You’re_6_Months_Away_From_The_Life_You_Want_enriched.json --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\You’re_6_Months_Away_From_The_Life_You_Want_prompt.json
+2026-12-02 22:58:07,164 | INFO | 
+===== LOADING ENRICHED HIGHLIGHTS =====
+
+===== ANALYZING SEMANTIC VISUAL RELEVANCE =====
+
+Analyzing: You Keep Telling Yourself Your Life Will Change But You Don't Do Anything
+  Frame 1/2: frame_001.jpg
+    Relevance: 1/10
+  Frame 2/2: frame_002.jpg
+    Relevance: 1/10
+
+Analyzing: How to Start Today: One Day or Day One
+  Frame 1/3: frame_007.jpg
+    Relevance: 1/10
+  Frame 2/3: frame_008.jpg
+    Relevance: 1/10
+  Frame 3/3: frame_009.jpg
+    Relevance: 1/10
+
+Analyzing: Why Staying in Your Current Routine Prevents Life Change
+  Frame 1/2: frame_023.jpg
+    Relevance: 1/10
+  Frame 2/2: frame_024.jpg
+    Relevance: 1/10
+
+Analyzing: The First Step Forward: Start Taking Action Today
+  Frame 1/3: frame_005.jpg
+    Relevance: 1/10
+  Frame 2/3: frame_006.jpg
+    Relevance: 1/10
+  Frame 3/3: frame_007.jpg
+    Relevance: 1/10
+
+Analyzing: The 6-Month Rule: How to Start Today for Life Change
+  Frame 1/3: frame_026.jpg
+    Relevance: 1/10
+  Frame 2/3: frame_027.jpg
+    Relevance: 1/10
+  Frame 3/3: frame_028.jpg
+    Relevance: 1/10
+
+===== ANALYSIS COMPLETED =====
+Saved: D:\AI Journey\LocalVideoAI\output\enriched\You’re_6_Months_Away_From_The_Life_You_Want_semantic.json
+
+2026-12-02 22:58:07,164 | INFO | COMPLETED: Semantic visual relevance (433.76 seconds)
+2026-12-02 22:58:07,165 | INFO | ============================================================
+2026-12-02 22:58:07,165 | INFO | STARTING: Visual selection
+2026-12-02 22:58:07,165 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\visual_selector.py D:\AI Journey\LocalVideoAI\output\enriched\You’re_6_Months_Away_From_The_Life_You_Want_semantic.json
+2026-12-02 22:58:07,377 | INFO | 
+===== LOADING SEMANTIC VISUAL ANALYSIS =====
+
+===== SELECTING DIVERSE VISUAL FRAMES =====
+
+Highlight: You Keep Telling Yourself Your Life Will Change But You Don't Do Anything
+  Evaluated: 2 | Selected: 0
+
+Highlight: How to Start Today: One Day or Day One
+  Evaluated: 3 | Selected: 0
+
+Highlight: Why Staying in Your Current Routine Prevents Life Change
+  Evaluated: 2 | Selected: 0
+
+Highlight: The First Step Forward: Start Taking Action Today
+  Evaluated: 3 | Selected: 0
+
+Highlight: The 6-Month Rule: How to Start Today for Life Change
+  Evaluated: 3 | Selected: 0
+
+===== SELECTION COMPLETED =====
+Total selected frames: 0
+Saved: D:\AI Journey\LocalVideoAI\output\selected_visuals\You’re_6_Months_Away_From_The_Life_You_Want_selected_visuals.json
+
+2026-12-02 22:58:07,377 | INFO | COMPLETED: Visual selection (0.21 seconds)
+2026-12-02 22:58:07,378 | INFO | ============================================================
+2026-12-02 22:58:07,378 | INFO | STARTING: Final clip production
+2026-12-02 22:58:07,379 | INFO | COMMAND: D:\AI Journey\LocalVideoAI\.venv\Scripts\python.exe D:\AI Journey\LocalVideoAI\app\core\clip_pipeline.py D:\AI Journey\LocalVideoAI\input\You’re_6_Months_Away_From_The_Life_You_Want.mp4 D:\AI Journey\LocalVideoAI\output\transcripts\You’re_6_Months_Away_From_The_Life_You_Want.json D:\AI Journey\LocalVideoAI\output\selected_visuals\You’re_6_Months_Away_From_The_Life_You_Want_selected_visuals.json --subtitle-mode animated --encoder auto --prompt-file D:\AI Journey\LocalVideoAI\output\prompts\You’re_6_Months_Away_From_The_Life_You_Want_prompt.json --user-prompt Educational / Informative / Tips
+2026-12-02 23:13:35,159 | INFO | 
+===================================
+ LOCAL AI VIDEO CLIPPING PIPELINE
+===================================
+
+SOURCE VIDEO: You’re_6_Months_Away_From_The_Life_You_Want
+SUBTITLE MERGE MODE: ANIMATED
+DYNAMIC EDITING ENGINE: ENABLED (auto)
+
+===== STEP 1: CLIP EXTRACTION =====
+
+Generating clip #1
+Title: You Keep Telling Yourself Your Life Will Change But You Don't Do Anything
+Time: 0.00s - 34.14s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\01_You_Keep_Telling_Yourself_Your_Life_Will_Change_But_You_Don't_Do_Anyth.mp4
+Selected visuals: 0
+
+Generating clip #2
+Title: How to Start Today: One Day or Day One
+Time: 111.94s - 167.98s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\02_How_to_Start_Today_One_Day_or_Day_One.mp4
+Selected visuals: 0
+
+Generating clip #3
+Title: Why Staying in Your Current Routine Prevents Life Change
+Time: 420.62s - 479.68s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\03_Why_Staying_in_Your_Current_Routine_Prevents_Life_Change.mp4
+Selected visuals: 0
+
+Generating clip #4
+Title: The First Step Forward: Start Taking Action Today
+Time: 67.36s - 120.76s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\04_The_First_Step_Forward_Start_Taking_Action_Today.mp4
+Selected visuals: 0
+
+Generating clip #5
+Title: The 6-Month Rule: How to Start Today for Life Change
+Time: 494.00s - 550.94s
+Generated: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\05_The_6-Month_Rule_How_to_Start_Today_for_Life_Change.mp4
+Selected visuals: 0
+
+===== PROCESSING CLIP 1/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\01_You_Keep_Telling_Yourself_Your_Life_Will_Change_But_You_Don't_Do_Anyth.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\You’re_6_Months_Away_From_The_Life_You_Want\01_You_Keep_Telling_Yourself_Your_Life_Will_Change_But_You_D_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+Edit Plan [educational]: Grade=cool_tech | Music=educational | Zooms=2 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\You’re_6_Months_Away_From_The_Life_You_Want\01_You_Keep_Telling_Yourself_Your_Life_Will_Change_But_You_D_edited.mp4 (34.14s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1025 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 2/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\02_How_to_Start_Today_One_Day_or_Day_One.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\You’re_6_Months_Away_From_The_Life_You_Want\02_How_to_Start_Today_One_Day_or_Day_One_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+Edit Plan [educational]: Grade=cool_tech | Music=educational | Zooms=2 | SFX=2 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\You’re_6_Months_Away_From_The_Life_You_Want\02_How_to_Start_Today_One_Day_or_Day_One_edited.mp4 (56.04s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1682 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 3/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\03_Why_Staying_in_Your_Current_Routine_Prevents_Life_Change.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\You’re_6_Months_Away_From_The_Life_You_Want\03_Why_Staying_in_Your_Current_Routine_Prevents_Life_Change_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+Edit Plan [educational]: Grade=cool_tech | Music=educational | Zooms=1 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\You’re_6_Months_Away_From_The_Life_You_Want\03_Why_Staying_in_Your_Current_Routine_Prevents_Life_Change_edited.mp4 (59.06s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1772 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 4/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\04_The_First_Step_Forward_Start_Taking_Action_Today.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\You’re_6_Months_Away_From_The_Life_You_Want\04_The_First_Step_Forward_Start_Taking_Action_Today_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+Edit Plan [educational]: Grade=cool_tech | Music=educational | Zooms=1 | SFX=1 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\You’re_6_Months_Away_From_The_Life_You_Want\04_The_First_Step_Forward_Start_Taking_Action_Today_edited.mp4 (53.40s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1602 overlay frames.
+
+Combining captions with video...
+
+===== PROCESSING CLIP 5/5 =====
+
+STEP 2: B-ROLL COMPOSITION
+No valid B-roll frames. Returning original clip.
+B-roll video: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\05_The_6-Month_Rule_How_to_Start_Today_for_Life_Change.mp4
+
+STEP 3: VERTICAL FORMATTING
+Formatting video using 'blur' mode...
+Formatted video: D:\AI Journey\LocalVideoAI\output\formatted\You’re_6_Months_Away_From_The_Life_You_Want\05_The_6-Month_Rule_How_to_Start_Today_for_Life_Change_vertical.mp4
+
+STEP 3.5: DYNAMIC VIDEO EDITING ENGINE
+
+--- Editing Engine: Planning AI Edits ---
+Edit Plan [educational]: Grade=cool_tech | Music=educational | Zooms=3 | SFX=2 | VFX=1 | Ramps=0
+--- Editing Engine: Rendering Zooms & Visual FX ---
+--- Editing Engine: Mixing SFX & Ducked Background Music ---
+Dynamic edited video ready: D:\AI Journey\LocalVideoAI\output\edited\You’re_6_Months_Away_From_The_Life_You_Want\05_The_6-Month_Rule_How_to_Start_Today_for_Life_Change_edited.mp4 (56.94s)
+
+STEP 4: STANDARD SUBTITLE GENERATION
+
+STEP 5: ANIMATED CAPTION DATA GENERATION
+
+STEP 6: MERGING ANIMATED SUBTITLES
+
+Generating caption animation frames...
+Generated 1709 overlay frames.
+
+Combining captions with video...
+
+===== SAVING PIPELINE RESULTS =====
+
+===== PIPELINE RESULTS SAVED =====
+D:\AI Journey\LocalVideoAI\output\pipeline_results\You’re_6_Months_Away_From_The_Life_You_Want_pipeline_results.json
+
+===== PIPELINE COMPLETED =====
+Source video: You’re_6_Months_Away_From_The_Life_You_Want
+Total final videos: 5
+
+===== FINAL PRODUCTION SUMMARY =====
+Total final videos: 5
+
+Title: You Keep Telling Yourself Your Life Will Change But You Don't Do Anything
+Final video: D:\AI Journey\LocalVideoAI\output\final\You’re_6_Months_Away_From_The_Life_You_Want\01_You_Keep_Telling_Yourself_Your_Life_Will_Change_But_You_D_final.mp4
+Duration: 34.14
+Category: motivational
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\01_You_Keep_Telling_Yourself_Your_Life_Will_Change_But_You_Don't_Do_Anyth.mp4
+
+Title: How to Start Today: One Day or Day One
+Final video: D:\AI Journey\LocalVideoAI\output\final\You’re_6_Months_Away_From_The_Life_You_Want\02_How_to_Start_Today_One_Day_or_Day_One_final.mp4
+Duration: 56.04
+Category: educational
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\02_How_to_Start_Today_One_Day_or_Day_One.mp4
+
+Title: Why Staying in Your Current Routine Prevents Life Change
+Final video: D:\AI Journey\LocalVideoAI\output\final\You’re_6_Months_Away_From_The_Life_You_Want\03_Why_Staying_in_Your_Current_Routine_Prevents_Life_Change_final.mp4
+Duration: 59.06
+Category: motivational
+Score: 9
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\03_Why_Staying_in_Your_Current_Routine_Prevents_Life_Change.mp4
+
+Title: The First Step Forward: Start Taking Action Today
+Final video: D:\AI Journey\LocalVideoAI\output\final\You’re_6_Months_Away_From_The_Life_You_Want\04_The_First_Step_Forward_Start_Taking_Action_Today_final.mp4
+Duration: 53.4
+Category: motivational
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\04_The_First_Step_Forward_Start_Taking_Action_Today.mp4
+
+Title: The 6-Month Rule: How to Start Today for Life Change
+Final video: D:\AI Journey\LocalVideoAI\output\final\You’re_6_Months_Away_From_The_Life_You_Want\05_The_6-Month_Rule_How_to_Start_Today_for_Life_Change_final.mp4
+Duration: 56.94
+Category: motivational
+Score: 8
+B-roll: D:\AI Journey\LocalVideoAI\output\clips\You’re_6_Months_Away_From_The_Life_You_Want\05_The_6-Month_Rule_How_to_Start_Today_for_Life_Change.mp4
+
+Pipeline completed.
+
+2026-12-02 23:13:35,159 | INFO | COMPLETED: Final clip production (927.78 seconds)
+2026-12-02 23:13:35,164 | INFO | Processing report: D:\AI Journey\LocalVideoAI\output\pipeline_results\You’re_6_Months_Away_From_The_Life_You_Want_full_pipeline_report.json
+2026-12-02 23:13:35,167 | INFO | ============================================================
+2026-12-02 23:13:35,167 | INFO | FULL PIPELINE COMPLETED SUCCESSFULLY
+2026-12-02 23:13:35,168 | INFO | Total processing time: 3070.03 seconds

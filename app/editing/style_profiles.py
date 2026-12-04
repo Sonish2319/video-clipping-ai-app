@@ -7,6 +7,7 @@ ALLOWED_ZOOM_TYPES = {
     "smooth_out",
     "punch_in",
     "dramatic_zoom",
+    "gradual_zoom",
 }
 
 ALLOWED_SFX_TYPES = {
@@ -88,7 +89,7 @@ STYLE_PROFILES = {
     "educational": {
         "name": "educational",
         "description": "Clean, distraction-free educational polish with subtle emphasis zooms and crisp visuals.",
-        "zoom_preferences": ["smooth_in", "smooth_out", "punch_in"],
+        "zoom_preferences": ["smooth_in", "gradual_zoom", "smooth_out", "punch_in"],
         "zoom_factor_range": (1.05, 1.14),
         "max_zooms_per_clip": 5,
         "min_zoom_gap": 3.5,
@@ -116,7 +117,7 @@ STYLE_PROFILES = {
     "motivational": {
         "name": "motivational",
         "description": "Cinematic build-up with slow dramatic zooms, warm film grading, impacts, and uplifting music.",
-        "zoom_preferences": ["smooth_in", "dramatic_zoom", "smooth_out"],
+        "zoom_preferences": ["gradual_zoom", "dramatic_zoom", "smooth_in", "smooth_out"],
         "zoom_factor_range": (1.08, 1.24),
         "max_zooms_per_clip": 5,
         "min_zoom_gap": 3.0,

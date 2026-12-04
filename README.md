@@ -86,10 +86,11 @@ Vision model inference on local hardware can bottleneck if too many frames are e
 - Active word highlighting with subtle scale bounce and outline drop-shadow.
 - Multi-lingual font fallback: automatically detects CJK/Japanese characters and loads system fonts (`Yu Gothic Bold`, `MS Gothic`, `Meiryo`) to prevent missing glyphs or boxes.
 
-### 5. AI-Powered Dynamic Video Editing Engine (`app/editing/`)
+### 5. AI-Powered Dynamic Video Editing Engine & Hook Intro (`app/editing/`)
+- **AI Hook Intro (1–3s, default 2.0s)**: Uses `qwen3:4b` to write a short, non-clickbait opening hook styled with **RED & GREEN** highlighted keywords (+ optional white connectors), bold outlines/shadows, and 5 animations (`pop_in`, `smooth_zoom`, `bounce`, `fade_in`, `word_reveal`) that crossfade smoothly into the full original clip with automatic subtitle & SFX timestamp offset (`+hook_duration`).
 - **AI Edit Planning (`qwen3:4b`)**: Generates a structured JSON editing plan per clip tailored to category (`comedy`, `educational`, `motivational`, `storytelling`, `debate`, `action`, `custom`) and user desire, with strict timestamp/cooldown validation.
-- **Dynamic Zooms**: Smooth zoom-in/out, quick punch-ins, and dramatic zooms via jitter-free FFmpeg `crop`+`scale` expressions.
-- **Professional Visual FX**: Category color grading, subtle vignettes, intro/outro transitions (`fade`, `whip_blur`, `flash_cut`), flashes, motion blur, and optional speed ramps with exact subtitle timestamp remapping.
+- **Dynamic Zooms**: True per-frame `scale(eval=frame)+crop` zoom animations (`smooth_in`, `smooth_out`, `punch_in`, `dramatic_zoom`, `gradual_zoom`).
+- **Professional Visual FX**: Category color grading, subtle vignettes, intro/outro transitions (`fade`, `whip_blur`, `flash_cut`), flashes, motion blur, pulse glow, and optional speed ramps with exact subtitle timestamp remapping.
 - **Intelligent SFX & Voice-Ducked Music**: Places SFX (`boing`, `pop`, `record_scratch`, `impact`, `whoosh`, `swoosh`, `cinematic_impact`, `ambient_riser`) + loops mood-matched music with `sidechaincompress` automatic speech ducking (supports custom files in `assets/sfx/` & `assets/music/` plus built-in procedural offline WAV synthesis).
 - **Hardware Acceleration**: Supports AMD Radeon **`h264_amf`** GPU encoding (`--encoder auto|amf|cpu`) with automatic `libx264` fallback.
 
@@ -143,10 +144,13 @@ LocalVideoAI/
 │       ├── audio_assets.py                 # User assets loader + procedural WAV synthesizer
 │       ├── audio_mixer.py                  # SFX adelay + sidechain-ducked music mixer
 │       ├── edit_planner.py                 # qwen3:4b edit plan generator & strict validator
-│       ├── editing_engine.py               # Dynamic editing orchestrator
+│       ├── editing_config.py               # Hook, Zoom, VFX & color styling configuration
+│       ├── editing_engine.py               # Dynamic editing & hook intro orchestrator
+│       ├── hook_generator.py               # qwen3:4b RED/GREEN hook copy generator
+│       ├── hook_renderer.py                # Animated 1-3s hook intro + xfade transition
 │       ├── style_profiles.py               # Category editing rules & allowlists
 │       ├── visual_effects.py               # Color grade, vignette, VFX, speed ramps & sync
-│       └── zoom_effects.py                 # Smooth zoom-in/out/punch-in expressions
+│       └── zoom_effects.py                 # Per-frame scale(eval=frame)+crop zoom expressions
 ├── input/                                  # Downloaded & source videos
 ├── logs/                                   # Full pipeline run logs
 ├── output/
@@ -255,6 +259,10 @@ The application will download the video and automatically proceed through the en
 - `--min-duration`: Strict minimum clip length in seconds (default: `30.0`).
 - `--max-duration`: Strict maximum clip length in seconds (default: `60.0`).
 - `--subtitle-mode`: Subtitle style: `animated` (default) or `standard` (static SRT).
+- `--no-hook` / `--hook-duration`: Enable/disable AI Hook Intro (`1.0–3.0s`, default `2.0s`).
+- `--hook-animation` / `--hook-position`: Animation (`auto`, `pop_in`, `smooth_zoom`, `bounce`, `fade_in`, `word_reveal`) and position (`center`, `upper_third`, `lower_mid`).
+- `--hook-red-color` / `--hook-green-color` / `--hook-sfx`: Customize RED/GREEN hex colors and intro SFX (`auto`, `whoosh`, `pop`, `impact`, `none`).
+- `--no-zoom` / `--no-vfx` / `--no-dynamic-edit` / `--encoder`: Toggle zooms, visual effects, or select encoder (`auto`, `amf`, `cpu`).
 
 ---
 

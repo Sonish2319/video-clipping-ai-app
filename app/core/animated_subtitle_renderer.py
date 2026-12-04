@@ -330,6 +330,11 @@ class AnimatedSubtitleRenderer:
         )
 
         frame_index = 0
+        blank_png_bytes = None
+        last_render_key = None
+        last_render_bytes = None
+
+        import io
 
         for frame_number in range(total_frames):
 
@@ -368,13 +373,16 @@ class AnimatedSubtitleRenderer:
 
             if active_caption is None:
 
-                image = Image.new(
-                    "RGBA",
-                    (self.width, self.height),
-                    (0, 0, 0, 0)
-                )
+                if blank_png_bytes is None:
+                    buf = io.BytesIO()
+                    Image.new(
+                        "RGBA",
+                        (self.width, self.height),
+                        (0, 0, 0, 0)
+                    ).save(buf, format="PNG")
+                    blank_png_bytes = buf.getvalue()
 
-                image.save(frame_path)
+                frame_path.write_bytes(blank_png_bytes)
 
             else:
 
@@ -396,12 +404,18 @@ class AnimatedSubtitleRenderer:
                             1.0 + 0.18 * (1.0 - progress)
                         )
 
-                self.render_caption(
-                    active_caption,
-                    active_word_index,
-                    frame_path,
-                    scale=scale
-                )
+                render_key = (active_caption.get("index"), active_word_index, round(scale, 2))
+                if render_key == last_render_key and last_render_bytes is not None:
+                    frame_path.write_bytes(last_render_bytes)
+                else:
+                    self.render_caption(
+                        active_caption,
+                        active_word_index,
+                        frame_path,
+                        scale=scale
+                    )
+                    last_render_key = render_key
+                    last_render_bytes = frame_path.read_bytes()
 
             frame_index += 1
 

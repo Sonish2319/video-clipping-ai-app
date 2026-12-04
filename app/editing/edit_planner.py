@@ -49,6 +49,9 @@ ZOOM_ALIASES = {
     "dramatic": "dramatic_zoom",
     "dramatic_zoom_in": "dramatic_zoom",
     "crash_zoom": "dramatic_zoom",
+    "gradual": "gradual_zoom",
+    "slow_zoom": "gradual_zoom",
+    "slow_gradual_zoom": "gradual_zoom",
 }
 
 SFX_ALIASES = {
@@ -277,10 +280,10 @@ VISUAL SCENE NOTES:
 
 PROFESSIONAL EDITING RULES:
 1. Quality over quantity: Never spam effects. Leave breathing room between zooms and SFX.
-2. Distribute events naturally across the ENTIRE clip timeline (early hook, middle development, and climax/ending) anchored directly to actual timestamps from SPEECH TIMELINE and KEY WORD TIMESTAMPS above.
+2. Distribute 2 to {min(5, profile['max_zooms_per_clip'])} zooms and 2 to {min(5, profile['max_sfx_per_clip'])} SFX naturally across the ENTIRE clip timeline (opening, middle development, and climax/ending) anchored directly to actual timestamps from SPEECH TIMELINE and KEY WORD TIMESTAMPS above.
 3. Every timestamp MUST be strictly within [0.00, {clip_duration:.2f}].
 4. Use ONLY allowed canonical values:
-   - zoom type: smooth_in, smooth_out, punch_in, dramatic_zoom
+   - zoom type: smooth_in, smooth_out, punch_in, dramatic_zoom, gradual_zoom
    - sfx type: boing, pop, record_scratch, impact, whoosh, swoosh, cinematic_impact, ambient_riser
    - music mood: comedy, educational, motivational, emotional, cinematic, debate, action, none
    - color_grade: neutral_crisp, warm_cinematic, vibrant_pop, moody_film, high_contrast, cool_tech
@@ -596,12 +599,20 @@ Return valid JSON ONLY matching this schema (replace numeric placeholders with r
                         continue
                     validated_ramps.append(r)
 
-        # Ensure baseline engagement if AI returned zero zooms & zero SFX
-        if not validated_zooms and duration >= 6.0:
-            fallback_zooms = self._generate_baseline_zooms(duration, profile, broll_ranges)
-            validated_zooms.extend(fallback_zooms)
+        # Ensure baseline engagement: at least 1 zoom on short clips, 2+ varied zooms on 20-60s clips
+        min_desired_zooms = 2 if duration >= 20.0 else 1
+        if len(validated_zooms) < min_desired_zooms and duration >= 6.0:
+            fallback_zooms = self._generate_baseline_zooms(
+                duration,
+                profile,
+                broll_ranges,
+                existing_zooms=validated_zooms,
+                target_total=min(3, profile["max_zooms_per_clip"]),
+            )
             if fallback_zooms:
-                adjustments.append("Added baseline category zooms because AI output contained none.")
+                validated_zooms.extend(fallback_zooms)
+                validated_zooms.sort(key=lambda x: x["start"])
+                adjustments.append(f"Added {len(fallback_zooms)} baseline pacing zoom(s) to maintain visual energy.")
 
         if not validated_sfx and duration >= 6.0:
             fallback_sfx = self._generate_baseline_sfx(duration, profile, broll_windows or [], validated_zooms)
@@ -646,23 +657,26 @@ Return valid JSON ONLY matching this schema (replace numeric placeholders with r
             },
         }
 
-    def _generate_baseline_zooms(self, duration, profile, broll_ranges):
-        """Generate clean fallback zooms spaced across the clip if LLM omitted them."""
-        zooms = []
-        z_type = profile["zoom_preferences"][0]
+    def _generate_baseline_zooms(self, duration, profile, broll_ranges, existing_zooms=None, target_total=3):
+        """Generate clean fallback zooms spaced across empty slots in the clip."""
+        existing = list(existing_zooms or [])
+        added = []
+        prefs = profile["zoom_preferences"]
         z_min, z_max = profile["zoom_factor_range"]
         z_factor = round((z_min + z_max) / 2.0, 2)
-        slots = [duration * 0.15, duration * 0.48, duration * 0.78]
-        for start in slots:
-            if len(zooms) >= min(3, profile["max_zooms_per_clip"]):
+        slots = [duration * 0.14, duration * 0.45, duration * 0.76]
+        for idx, start in enumerate(slots):
+            if (len(existing) + len(added)) >= min(target_total, profile["max_zooms_per_clip"]):
                 break
-            dur = 1.4 if z_type == "punch_in" else 3.2
+            z_type = prefs[idx % len(prefs)]
+            dur = 1.5 if z_type == "punch_in" else (4.2 if z_type == "gradual_zoom" else 3.2)
             end = min(duration - 0.3, start + dur)
             if end - start < 0.7 or self._overlaps_any(start, end, broll_ranges):
                 continue
-            if zooms and start < zooms[-1]["end"] + profile["min_zoom_gap"]:
+            occupied = [(z["start"], z["end"]) for z in (existing + added)]
+            if self._overlaps_any(start, end, occupied, padding=profile["min_zoom_gap"]):
                 continue
-            zooms.append({
+            added.append({
                 "start": round(start, 2),
                 "end": round(end, 2),
                 "type": z_type,
@@ -670,7 +684,7 @@ Return valid JSON ONLY matching this schema (replace numeric placeholders with r
                 "intensity": 0.6,
                 "reason": "Baseline pacing zoom",
             })
-        return zooms
+        return added
 
     @staticmethod
     def _generate_baseline_sfx(duration, profile, broll_windows, zooms):

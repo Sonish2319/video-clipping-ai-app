@@ -10,6 +10,17 @@ import time
 from datetime import datetime
 from pathlib import Path
 
+_PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(_PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PROJECT_ROOT))
+
+from app.editing.editing_config import (
+    EditingConfig,
+    add_editing_cli_args,
+    editing_config_from_args,
+    editing_config_to_cli_args,
+)
+
 # Ensure UTF-8 output on Windows consoles
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -29,7 +40,8 @@ class FullVideoPipeline:
         quality="720p",
         user_prompt=None,
         dynamic_edit=True,
-        encoder="auto"
+        encoder="auto",
+        editing_config=None
     ):
 
         self.project_root = Path(__file__).resolve().parents[2]
@@ -51,8 +63,13 @@ class FullVideoPipeline:
             )
         self.subtitle_mode = subtitle_mode
         self.user_prompt = user_prompt
-        self.dynamic_edit = bool(dynamic_edit)
-        self.encoder = encoder
+        self.editing_config = (
+            editing_config
+            if isinstance(editing_config, EditingConfig)
+            else EditingConfig(enable_dynamic_edit=bool(dynamic_edit), encoder=encoder)
+        )
+        self.dynamic_edit = self.editing_config.enable_dynamic_edit
+        self.encoder = self.editing_config.encoder
 
         self.core_dir = self.project_root / "app" / "core"
         self.output_dir = self.project_root / "output"
@@ -491,15 +508,12 @@ class FullVideoPipeline:
                 self.selected_visuals_path,
                 "--subtitle-mode",
                 self.subtitle_mode,
-                "--encoder",
-                self.encoder,
             ]
+            clip_args.extend(editing_config_to_cli_args(self.editing_config))
             if self.prompt_path.exists():
                 clip_args.extend(["--prompt-file", self.prompt_path])
             if self.user_prompt:
                 clip_args.extend(["--user-prompt", self.user_prompt])
-            if not self.dynamic_edit:
-                clip_args.append("--no-dynamic-edit")
 
             self.run_command(
                 "Final clip production",
@@ -616,21 +630,10 @@ if __name__ == "__main__":
         default="animated",
         help="Subtitle style to merge into final clips: 'animated' (word-by-word highlighted) or 'standard' (static SRT). Default: animated"
     )
-
-    parser.add_argument(
-        "--no-dynamic-edit",
-        action="store_true",
-        help="Disable the AI Dynamic Video Editing Engine (zooms, SFX, music, VFX)"
-    )
-
-    parser.add_argument(
-        "--encoder",
-        choices=["auto", "amf", "cpu"],
-        default="auto",
-        help="Video encoder preference: auto (uses AMD AMF if available), amf, or cpu (libx264)"
-    )
+    add_editing_cli_args(parser)
 
     args = parser.parse_args()
+    cfg = editing_config_from_args(args)
 
     from video_downloader import VideoDownloader
     downloader = VideoDownloader()
@@ -649,8 +652,7 @@ if __name__ == "__main__":
         max_duration=args.max_duration,
         subtitle_mode=args.subtitle_mode,
         user_prompt=resolved_prompt,
-        dynamic_edit=not args.no_dynamic_edit,
-        encoder=args.encoder
+        editing_config=cfg
     )
 
     pipeline.run()

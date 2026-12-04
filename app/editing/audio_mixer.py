@@ -42,9 +42,19 @@ class AudioMixer:
         duration = float(data["format"]["duration"])
         return has_audio, duration
 
-    def mix(self, video_path, edit_plan, output_path):
+    def mix(
+        self,
+        video_path,
+        edit_plan,
+        output_path,
+        time_offset=0.0,
+        hook_sfx=None,
+        enable_sfx=True,
+        enable_music=True,
+    ):
         """
         Mix SFX + ducked background music onto `video_path` without re-encoding video.
+        `time_offset` shifts edit_plan SFX timestamps when a hook intro is prepended.
         Returns output Path.
         """
         input_path = Path(video_path).resolve()
@@ -53,26 +63,37 @@ class AudioMixer:
 
         has_voice, duration = self.probe_audio_info(input_path)
         speed_ramps = edit_plan.get("speed_ramps") or []
+        offset = max(0.0, float(time_offset or 0.0))
 
         music_cfg = edit_plan.get("music") or {}
-        music_mood = music_cfg.get("mood", "none")
+        music_mood = music_cfg.get("mood", "none") if enable_music else "none"
         music_volume = max(0.02, min(0.35, float(music_cfg.get("volume", 0.12))))
         ducking_enabled = bool(music_cfg.get("ducking", True))
         duck_strength = max(0.3, min(0.95, float(music_cfg.get("ducking_strength", 0.78))))
         music_path = self.asset_manager.get_music_path(music_mood)
 
         sfx_events = []
-        for sfx in edit_plan.get("sfx", []):
-            raw_ts = float(sfx.get("timestamp", 0.0))
-            ts = remap_timestamp(raw_ts, speed_ramps)
-            if 0.0 <= ts < max(0.0, duration - 0.05):
-                sfx_path = self.asset_manager.get_sfx_path(sfx.get("type", "whoosh"))
-                if sfx_path and sfx_path.exists():
+        if enable_sfx:
+            if hook_sfx and str(hook_sfx).lower() != "none":
+                h_path = self.asset_manager.get_sfx_path(hook_sfx)
+                if h_path and h_path.exists():
                     sfx_events.append({
-                        "path": sfx_path,
-                        "timestamp": ts,
-                        "intensity": max(0.15, min(1.0, float(sfx.get("intensity", 0.6)))),
+                        "path": h_path,
+                        "timestamp": 0.05,
+                        "intensity": 0.70,
                     })
+
+            for sfx in edit_plan.get("sfx", []):
+                raw_ts = float(sfx.get("timestamp", 0.0))
+                ts = remap_timestamp(raw_ts, speed_ramps) + offset
+                if 0.0 <= ts < max(0.0, duration - 0.05):
+                    sfx_path = self.asset_manager.get_sfx_path(sfx.get("type", "whoosh"))
+                    if sfx_path and sfx_path.exists():
+                        sfx_events.append({
+                            "path": sfx_path,
+                            "timestamp": ts,
+                            "intensity": max(0.15, min(1.0, float(sfx.get("intensity", 0.6)))),
+                        })
 
         # Nothing extra to mix -> copy straight through
         if not music_path and not sfx_events:
